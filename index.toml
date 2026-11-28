@@ -2114,7 +2114,7 @@ hash = "22d6c11361749fbe86828c50669a485e08b2117036eb3f724a5346e66c706b5b"
 
 [[files]]
 file = "config/reliable_advancements_layout.json"
-hash = "8d8c1e616ed56633369b65561655eb3f7d66a0db48e2c63df39656376b09835e"
+hash = "9ae0415061af98e1f99bbde7045b4178da0cbfc663c51a6ff076abbe965f89e6"
 
 [[files]]
 file = "config/remi/remi.json"
@@ -2330,7 +2330,7 @@ hash = "a8a09363154cb398dacd5a3707f705ad8333d95b2ba8021abd9af7eb360fd7ef"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "cf7266edafa11c346bb9277c182905e00acb80d88e984cf1b0cdd14c4dec1968"
+hash = "aff1142d78b113a9a6ae87e9807de0bbbb0f0efc2862046b7388b37ac673d252"
 
 [[files]]
 file = "config/supplementaries-client.toml"
