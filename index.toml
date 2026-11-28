@@ -2877,6 +2877,11 @@ hash = "c0cb2bd911bed59edcc68e7c1e8e044acb51e791ff0d5f376138097def308cb6"
 metafile = true
 
 [[files]]
+file = "mods/create-redstone-link-gui.pw.toml"
+hash = "ad1f77e1c24b2b07474122e1f14113531cf8fe63b16668e1dbe237920cbf099c"
+metafile = true
+
+[[files]]
 file = "mods/create-shuffle-filter.pw.toml"
 hash = "2d2083fc8d2149da8c43947c9577f69dcd0d05abbddf7347e33e7bca3ca94e64"
 metafile = true
@@ -2889,6 +2894,11 @@ metafile = true
 [[files]]
 file = "mods/create-steam-n-rails-1.21.1.pw.toml"
 hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
+metafile = true
+
+[[files]]
+file = "mods/create-strict-links.pw.toml"
+hash = "b2f55ec21909c5c7c8ba4a4c462cae50f5aa858648802551578186623fe2624f"
 metafile = true
 
 [[files]]
@@ -2925,6 +2935,10 @@ hash = "09fc7c9337eff40d2af1a548998adbf29d3964793f3c65d8f0960ad1525e661b"
 [[files]]
 file = "mods/createplus-keybind-defaults-1.0.0.jar"
 hash = "9b28d712eab2d04f5480b6c398027c0cd9e263f895e8d0c2ba2b303e5930dd78"
+
+[[files]]
+file = "mods/createplus-mythsandlegends-compat-1.0.0.jar"
+hash = "4345f9f95665dd3189b1b775ff961ad6d43c88acf174064cd6bf114755d545fb"
 
 [[files]]
 file = "mods/createplus-sculksaur-loot-1.0.0.jar"
@@ -3435,6 +3449,11 @@ hash = "8f607abf7d744c7e2b28e100ee4b033da7aff88319a120af5be9d1965e2c1b1e"
 metafile = true
 
 [[files]]
+file = "mods/redstone-link-tablet.pw.toml"
+hash = "e80c7528a29f1f288819de55b004ec54e9cfea0492b2fffebd575655583dbc38"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "8690379014fbba53059759936c7deb4d62aabc7a2006da3d45929dc582b119b7"
 metafile = true
@@ -3659,6 +3678,11 @@ metafile = true
 [[files]]
 file = "mods/updating-world-icon.pw.toml"
 hash = "049242d53616cd1cafd66ef3f122ab9faa52c9e0713cb5ad751e1a9339ba94a1"
+metafile = true
+
+[[files]]
+file = "mods/vista.pw.toml"
+hash = "d57b36761ef46a2a0646820f8ee3bda0f235e76e21f3a889435eb02f56f6bc6a"
 metafile = true
 
 [[files]]

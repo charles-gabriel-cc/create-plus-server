@@ -1,0 +1,13 @@
+name = "Create: Strict Links"
+filename = "create_strict_links-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XqoROsGP/versions/GlDdwbBL/create_strict_links-neoforge-1.21.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "c3367d2b1a7040410950b4ef67db1ab62b8c7676dd42ebb8040b3e702f4fe9fcb9e912873beedfa8b6dafd6d02942ac43edebd6fe6493d180a614af3cd609c38"
+
+[update]
+[update.modrinth]
+mod-id = "XqoROsGP"
+version = "GlDdwbBL"
