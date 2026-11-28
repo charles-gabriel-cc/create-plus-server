@@ -4,7 +4,7 @@
   "pattern": [
     "AAA",
     "AHA",
-    "SNS"
+    "SMS"
   ],
   "key": {
     "A": {
@@ -16,8 +16,8 @@
     "S": {
       "item": "create:sturdy_sheet"
     },
-    "N": {
-      "item": "create:netherite_backtank"
+    "M": {
+      "item": "create:precision_mechanism"
     }
   },
   "result": {

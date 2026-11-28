@@ -3,21 +3,21 @@
   "category": "equipment",
   "pattern": [
     "A A",
-    "ABA",
+    "AIA",
     "CLC"
   ],
   "key": {
     "A": {
       "item": "create_adventurers_harness:andesite_harness_arm"
     },
-    "B": {
-      "item": "create:copper_backtank"
+    "I": {
+      "item": "minecraft:iron_chestplate"
     },
     "C": {
       "item": "create:copper_sheet"
     },
     "L": {
-      "item": "minecraft:leather_chestplate"
+      "item": "minecraft:leather"
     }
   },
   "result": {

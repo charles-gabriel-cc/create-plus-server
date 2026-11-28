@@ -66,14 +66,14 @@ HARDENED_RECIPES = {
         "category": "equipment",
         "pattern": [
             "A A",
-            "ABA",
+            "AIA",
             "CLC"
         ],
         "key": {
             "A": {"item": "create_adventurers_harness:andesite_harness_arm"},
-            "B": {"item": "create:copper_backtank"},
+            "I": {"item": "minecraft:iron_chestplate"},
             "C": {"item": "create:copper_sheet"},
-            "L": {"item": "minecraft:leather_chestplate"}
+            "L": {"item": "minecraft:leather"}
         },
         "result": {"id": "create_adventurers_harness:andesite_harness"}
     },
@@ -101,13 +101,13 @@ HARDENED_RECIPES = {
         "pattern": [
             "AAA",
             "AHA",
-            "SNS"
+            "SMS"
         ],
         "key": {
             "A": {"item": "create_adventurers_harness:brass_harness_arm"},
             "H": {"item": "create_adventurers_harness:andesite_harness"},
             "S": {"item": "create:sturdy_sheet"},
-            "N": {"item": "create:netherite_backtank"}
+            "M": {"item": "create:precision_mechanism"}
         },
         "result": {"id": "create_adventurers_harness:brass_harness"}
     },
