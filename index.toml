@@ -2234,7 +2234,7 @@ hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
 file = "config/sodium-options.json"
-hash = "afc7a43479b27942381dad3953bb369f26f5bfdd8c7dc26aa5a5cc9f0a14df12"
+hash = "a29a8191025fe83f456d96bd22736326a336a489cf7befaea45c53d04c8843f0"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -2883,6 +2883,11 @@ hash = "1712e7b8e3cba95301e8264a0cd71824e01756e6dcbd0a7aa6e391e37b115acb"
 [[files]]
 file = "mods/createplus-sky-throttle-1.0.0.jar"
 hash = "86be7f8e2991323ada3f495498a12b0f707361983277f16d6b2bc9de121c0ed5"
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "2484b38bf65c7eceef1902fa2a1c3de97333a18d220dab213390da887c4141ee"
+metafile = true
 
 [[files]]
 file = "mods/curios.pw.toml"
