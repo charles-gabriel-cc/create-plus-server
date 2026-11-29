@@ -2306,7 +2306,7 @@ hash = "30825086ffb4a9ac645a4fc6fdac756d3968b710a182bd65c8485dca759194eb"
 
 [[files]]
 file = "config/super_resolution/config.toml"
-hash = "77cb10885ec40b7248dab7a05898d5e6037913a757b34d8ae6132dea147e3651"
+hash = "6372bb8265c8150f94bcacc2e127f68f9dcd13222452e6334c61672cc84d0f49"
 
 [[files]]
 file = "config/supplementaries-client.toml"
