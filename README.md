@@ -35,7 +35,6 @@
 | :--- | :--- |
 | ⚙️ **Engenharia & Indústria** | **Create** e ecossistema completo: ferrovias e rotas (*Create Railways Navigator*), energia e fissão (*Create: Nuclear*), automação logística, aeronáutica/física (*Sable / Aeronautics*), submarinos (*Create: Deep Seas*), artilharia e radares (*Create Big Cannons*, *Create Radar*). |
 | 💚 **Create: Lanterns 20.63** | Anéis energéticos, roda de construções (até 1024–8192 blocos com custo reduzido), roda de poderes (`Alt Esquerdo + B`), **Create: Lanterns - Additions**, **Baterias Centrais** nos planetas das Tropas (Oa, Korugar, Odym, Okaara, Ryut, Ysmault e Zamaron) e suporte espacial integrado ao Cosmonautics. |
-| ⚡ **Cobblemon** | **Cobblemon 1.8.4** com *CobbleInstincts*, *Fight or Flight*, *Myths and Legends*, *Cobbleworkers*, *Cobblemon: Create Industries* e ícones no minimapa (*E19 Cobblemon Minimap Icons*). |
 | ⚔️ **Combate & Chefes** | **Better Combat**, **Better Mob Combat: Reimagined**, **Punchy Moves**, **L_Ender's Cataclysm**, **Mowzie's Mobs**, **Bosses of Mass Destruction** e **Deeper and Darker**. |
 | 🌍 **Exploração & Dimensões** | Novos biomas, estruturas, oceanos vivos (*Hybrid Aquatic*, *Create: Deep Seas*), *The Otherside* (*Deeper and Darker*), exploração espacial (*Cosmonautics* + *Planetary Expansion*) e os 7 planetas das Tropas dos Lanternas. |
 | 🍲 **Gastronomia & Economia** | **Farmer's Delight** e expansões culinárias + moeda oficial com **Create: Numismatics**. |
@@ -137,13 +136,12 @@ Para evitar conflitos com os atalhos do **Create: Lanterns**, o modpack já apli
 ## 🎨 Resource Packs & Shaders Inclusos
 
 <details>
-<summary><b>📦 Resource Packs (10)</b></summary>
+<summary><b>📦 Resource Packs (9)</b></summary>
 
 - `FreshAnimations_v1.10.4.zip` + `FA+Quivers-v2.2.zip`
 - `HyperPunchy-v2.8.zip`
 - `Modded Swords x Punchy! 1.21.1 v1.3.2.zip`
 - `Drigo 3D Lantern's x Punchy.zip`
-- `E19 Cobblemon Minimap Icons.zip`
 - `Fluid & Foolish 1.0.1.zip`
 - `Visual Effects+.zip`
 - `Better-Leaves-9.6.zip`

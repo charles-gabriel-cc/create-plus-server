@@ -16457,6 +16457,14 @@
     "maxWaterDepth": 81,
     "implosionChance": 0.28040898
   },
+  "linktablet:swivel_mount": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
+  "linktablet:tablet": {
+    "maxWaterDepth": 40,
+    "implosionChance": 0.5344535
+  },
   "loconautics:andesite_framed_boiler_body": {
     "maxWaterDepth": 82,
     "implosionChance": 0.27459225
@@ -34224,6 +34232,22 @@
   "tmtcobfarm:stove_campfire": {
     "maxWaterDepth": 40,
     "implosionChance": 0.39013878
+  },
+  "vista:mirror": {
+    "maxWaterDepth": 28,
+    "implosionChance": 0.55876356
+  },
+  "vista:television": {
+    "maxWaterDepth": 37,
+    "implosionChance": 0.43337092
+  },
+  "vista:viewfinder": {
+    "maxWaterDepth": 52,
+    "implosionChance": 0.43337092
+  },
+  "vista:wave_gate": {
+    "maxWaterDepth": 72,
+    "implosionChance": 0.30540898
   },
   "visualworkbench:minecraft/crafting_table": {
     "maxWaterDepth": 45,
