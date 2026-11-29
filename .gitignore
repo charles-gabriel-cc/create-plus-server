@@ -77,10 +77,6 @@
 /config/rocketnautics-server.toml
 /config/thaumaturge-server.toml
 /config/visualworkbench-server.toml
-/config/super_resolution/libraries/
-/config/super_resolution/shader_caches/
-/config/super_resolution/error_logs/
-/config/super_resolution/debug/
 
 # Global datapacks installed by the server deploy.
 !/moonlight-global-datapacks/
