@@ -1,0 +1,13 @@
+# Super Resolution configuration (RTX 3060 / 2560x1080 + Iris)
+enable_upscale = true
+upscale_algo = "dlss"
+upscale_ratio = 1.5
+sharpness = 0.5
+enable_iris_extension = true
+enable_unstable_incompatible_shader_support = true
+
+[special.dlss]
+render_preset = "K"
+
+[frame_generation]
+mode = "OFF"

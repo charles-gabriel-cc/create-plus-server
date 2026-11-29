@@ -2305,6 +2305,10 @@ file = "config/submarine_hull.json"
 hash = "30825086ffb4a9ac645a4fc6fdac756d3968b710a182bd65c8485dca759194eb"
 
 [[files]]
+file = "config/super_resolution/config.toml"
+hash = "77cb10885ec40b7248dab7a05898d5e6037913a757b34d8ae6132dea147e3651"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "f10f58bfca926aff0703db5c58c21f638cc7eac55a00322bd7f4bfcc64ebddbf"
 
@@ -3111,11 +3115,6 @@ hash = "78e2e32e9d0414ed1ce3e156006202bd6a259c66e61c486aa55540b8fe82e90c"
 metafile = true
 
 [[files]]
-file = "mods/gputape.pw.toml"
-hash = "772ca226b885e1dd59f2ad34501727798be4edcc8fcf151e3b8c2a0943c59d19"
-metafile = true
-
-[[files]]
 file = "mods/handson-delight.pw.toml"
 hash = "f4bd317d6781995c6ea89566dbb997652d77af53d842a9451563f60a323deca3"
 metafile = true
@@ -3555,6 +3554,11 @@ metafile = true
 [[files]]
 file = "mods/strut-your-stuff.pw.toml"
 hash = "aa89e067824ca42d818a81a6d02ce5296ce662d834c35dd2ff0d81189d3bc3f9"
+metafile = true
+
+[[files]]
+file = "mods/superresolution.pw.toml"
+hash = "a344284cf2ba5cb95f10943e979531c96aacbbd4ed36dbe9d006eedd8107292f"
 metafile = true
 
 [[files]]
