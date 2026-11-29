@@ -1397,6 +1397,10 @@ file = "config/cutthrough-client.toml"
 hash = "16bc1f998738810cae793b1dc272122dde8b246bffa408f227357803e16ba692"
 
 [[files]]
+file = "config/cwb.json"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+
+[[files]]
 file = "config/deeperdarker-common.toml"
 hash = "6fc0146c17f0e2c53509f79dd77a6d1d8e6a50a122ceee0bd0cd24befc4e2e26"
 
@@ -3166,6 +3170,16 @@ hash = "3ce90635273fb1111b038524c91c25c5d734c3cbd0fe1af1c081b0afbca04175"
 metafile = true
 
 [[files]]
+file = "mods/jade-sable-compat.pw.toml"
+hash = "673bc79f4d42c7de3343a8e2933a3fbd355ba34e8a7ca06ffdae659bd57a8231"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+metafile = true
+
+[[files]]
 file = "mods/kerria-opt.pw.toml"
 hash = "378be0568f13e7366ecac6d2501f63afbee8548abbd9d25e0a72270eabe4bfa1"
 metafile = true
@@ -3546,6 +3560,11 @@ metafile = true
 [[files]]
 file = "mods/spectral_hub-v4.jar"
 hash = "654a91376c32c45fcea482ff577e79ef94925481af960347c109943883a36677"
+
+[[files]]
+file = "mods/ssrd.pw.toml"
+hash = "902b9f7cae33327dfb12e7a2dd454b20625644ce3c760d21b985e75e18a57e7c"
+metafile = true
 
 [[files]]
 file = "mods/status-effect-bars-reforged.pw.toml"
