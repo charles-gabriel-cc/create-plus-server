@@ -1610,7 +1610,7 @@ hash = "e236ec86219100c4d003a5eb9b76f9445fd8c8af064d4c12b9b368bbfbfe3745"
 
 [[files]]
 file = "config/flywheel-client.toml"
-hash = "4331a7885fe5049d578461d13aaf3358706fc112952f8734f38d74aef1a442e3"
+hash = "2c72e5869747201cb519c4a260ff11a4f4e49d03acc8b7f4d441aa697830928b"
 
 [[files]]
 file = "config/fml.toml"
