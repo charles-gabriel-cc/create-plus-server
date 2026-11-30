@@ -121,6 +121,10 @@ file = "config/aileron.json"
 hash = "df5ae243f289a2ad1321c288d88a7bdbe85371983ae9daf5fdad4571cc42bb4c"
 
 [[files]]
+file = "config/alexscaves_biome_generation/abyssal_chasm.json"
+hash = "ad87eb7348f0e755dce8159a7db29475b2dc2ab0ab6034aa90b472f9c685485b"
+
+[[files]]
 file = "config/alexsmobs/alligator_snapping_turtle_spawns.json"
 hash = "b2c962e1ec2f65014b97c16621dc6cb8820caac55e993f2db5f826fa87e7dbe0"
 
@@ -2468,6 +2472,10 @@ metafile = true
 file = "mods/alexs-mobs-continued.pw.toml"
 hash = "c7fc68946b3f81f8e002024efea49a08b243665637e0c0313e02e399c5366a53"
 metafile = true
+
+[[files]]
+file = "mods/alexscaves-neoforge-1.21.1-2.0.2.jar"
+hash = "2a585374550117fbd736e176cab22ff241f0cfdac536e5503f0d5754ce1c91de"
 
 [[files]]
 file = "mods/amendments.pw.toml"
