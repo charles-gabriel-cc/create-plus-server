@@ -1398,7 +1398,7 @@ hash = "16bc1f998738810cae793b1dc272122dde8b246bffa408f227357803e16ba692"
 
 [[files]]
 file = "config/cwb.json"
-hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+hash = "f32b4b2393e6c45ef71fcce3486dda23733a49c250ba0c998783e5c222587393"
 
 [[files]]
 file = "config/deeperdarker-common.toml"
@@ -1546,7 +1546,7 @@ hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
 
 [[files]]
 file = "config/euphoria_patcher/.data.json"
-hash = "9e4742ef4d74e6bfc320b955442f38998de90c4caa4ba617876fd8132a9cb78e"
+hash = "25abaed6d1d798b068294a0664ec09aee430781cf6d672f6fb9905e2e0e5f18f"
 
 [[files]]
 file = "config/euphoria_patcher/settings.toml"
@@ -1733,6 +1733,10 @@ file = "config/gpu_booster_config.txt"
 hash = "1acae2efaa53ddb3f8f785ef69586b305e1a1d40804622af9d7b0b9501b459da"
 
 [[files]]
+file = "config/handson_delight-book.properties"
+hash = "0aa2235c96976c2edb2c717ae2d65ba117b4c3f8be24863b6366b22429843f19"
+
+[[files]]
 file = "config/ichunutil/ichunutil-client.toml"
 hash = "b8e97dd79596924cb27f68e792cc8daa30812a88f10775eb5fbf182f38050fb8"
 
@@ -1815,6 +1819,26 @@ hash = "b4bef9c640b01cebf7d8c1883b612d4b56b624df7438e2d718773a8321030de0"
 [[files]]
 file = "config/ixeris.toml"
 hash = "1a3a9a49ed9d246c0fcc62da8d6d89092eb4161cf6e6cfed72b048c63bd91628"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "5754114a0a663b321793a61f741bafa70c2a6dd649657260cdc096600763ad94"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "5289d153244b65a9205e31f20275073cf3e4620b01a578611227bd7f0ab4fec4"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "e6e9401dbf14eae1284b3ac3ca103b78129f2d6ff215e7242637358cf73a1473"
 
 [[files]]
 file = "config/joc-client.toml"
@@ -2149,6 +2173,10 @@ file = "config/sable_beyond/other.json"
 hash = "95b9125baae3805e22c852b1105e965980c3c9d2bdb7bdbe2ca8c77444c403d6"
 
 [[files]]
+file = "config/sablejade-client.toml"
+hash = "0f067984036cb0006cc207e601436a28c29e5b55b19d3456ad70c881b5ce5c40"
+
+[[files]]
 file = "config/scholar-client.toml"
 hash = "799f7520359aa1751d518111da9cc77f8217442eabfbb6f21c7cc23b1619a7e1"
 
@@ -2293,6 +2321,10 @@ file = "config/spelunkery-common.toml"
 hash = "d0e58947a3b9803a3cea95fa1e0f1b567c595f18fb262969f40973aeda2eca54"
 
 [[files]]
+file = "config/ssrd-common.toml"
+hash = "b0141984d6c5584e17577eddf2df4d6105014b5e12ed4ca220371a551ed1ea2b"
+
+[[files]]
 file = "config/statuseffectbars-common.toml"
 hash = "fe14b885cf058a592c424ece361c8c64178e5ccf932404f263fb8e409edd3b9e"
 
@@ -2390,7 +2422,7 @@ hash = "463b2a2eae356e13dd63e76ee18d6a948e8f4f7efcd61c5c9ec1887addcda856"
 
 [[files]]
 file = "config/voxy-config.json"
-hash = "153afab3c698f9e45bae66030549746c1b460c3d5372963489532280eb4cfdf7"
+hash = "058f5141b2dfc06861c19d4bba13ac1e005721186d1241d80e454a7e90207f7f"
 
 [[files]]
 file = "config/yacl.json5"
@@ -3743,6 +3775,21 @@ metafile = true
 [[files]]
 file = "mods/zume.pw.toml"
 hash = "165466fe8e528309d95875396f2a5e13c0bab7bcb0c1134d1fd5f3a935d488f5"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bare-bones-x-fresh-animations.pw.toml"
+hash = "e54f7162d09224ecdb8b391c4525a22f6bc960c8876ff7c08b8d6308650c0a79"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bare-bones-x-mods.pw.toml"
+hash = "dcfc37e7884e1bb13bb294ded0c760ea7f60e91108891dc4fd73f11bcf9214ee"
+metafile = true
+
+[[files]]
+file = "resourcepacks/bare-bones.pw.toml"
+hash = "4e07890bec25eadb6a671528dce288e5017f427191b178cb8d6373df192c4d6e"
 metafile = true
 
 [[files]]

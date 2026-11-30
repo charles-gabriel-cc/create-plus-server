@@ -1,0 +1,13 @@
+name = "Bare Bones x Mods"
+filename = "Bare Bones x Mods.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ip29bgWM/versions/hVhmg2md/Bare%20Bones%20x%20Mods.zip"
+hash-format = "sha512"
+hash = "fdd80c0d5a06cd6c8f9e551f229e23bd78e732364db357a80c09b1293f85196d70730ca74e70df80facb93c481b21805d9fabbe5a9fb8f49e4da08c216dde3eb"
+
+[update]
+[update.modrinth]
+mod-id = "Ip29bgWM"
+version = "hVhmg2md"

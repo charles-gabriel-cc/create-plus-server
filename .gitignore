@@ -13,6 +13,9 @@
 !/index.toml
 !/.packwizignore
 !/README.md
+!/docs/
+/docs/*
+!/docs/MODS_PLANEJADOS.md
 !/sincronizar-github.bat
 !/packwiz-installer-bootstrap.jar
 !/atualizar-mods.bat
