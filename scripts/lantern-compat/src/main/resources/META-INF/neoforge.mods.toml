@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "createplus_lantern_compat"
+version = "1.0.0"
+displayName = "Create+ Lantern Compat"
+description = "Powers Hard Light Adventurer's Harnesses and Create Backtanks directly from the Lantern ring and applies Hard Light visuals to worn harnesses and arms."
+
+[[mixins]]
+config = "createplus_lantern_compat.mixins.json"
+
+[[dependencies.createplus_lantern_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.createplus_lantern_compat]]
+modId = "createlanterns"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

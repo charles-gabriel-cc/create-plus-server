@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.createplus.lanterncompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "HarnessFuelMixin",
+    "BacktankUtilMixin"
+  ],
+  "client": [
+    "client.HarnessBodyLayerMixin",
+    "client.WarriorCoreLayerMixin",
+    "client.ArmRendererMixin"
+  ]
+}
