@@ -5,12 +5,17 @@ import dev.ftb.mods.ftbessentials.api.TeleportDestination;
 import dev.ftb.mods.ftbessentials.api.event.SavedTeleportEvent;
 import dev.ftb.mods.ftbessentials.api.event.TeleportImmediateEvent;
 import dev.ryanhcode.sable.Sable;
+import dev.ryanhcode.sable.api.sublevel.SubLevelContainer;
 import dev.ryanhcode.sable.companion.math.JOMLConversion;
 import dev.ryanhcode.sable.mixinterface.player_freezing.PlayerFreezeExtension;
 import dev.ryanhcode.sable.network.packets.tcp.ClientboundFreezePlayerPacket;
 import dev.ryanhcode.sable.sublevel.ServerSubLevel;
 import dev.ryanhcode.sable.sublevel.SubLevel;
 import dev.ryanhcode.sable.sublevel.tracking_points.SubLevelTrackingPointSavedData;
+import java.lang.reflect.Constructor;
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+import java.util.Iterator;
 import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
@@ -26,11 +31,13 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.entity.player.PlayerEvent;
 import net.neoforged.neoforge.event.server.ServerStartedEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
+import net.neoforged.neoforge.event.tick.ServerTickEvent;
 import org.joml.Vector3d;
 import org.joml.Vector3dc;
 import org.slf4j.Logger;
@@ -50,13 +57,31 @@ public final class SableHomes {
         int createdTick
     ) {}
 
+    private record WarmupAnchor(
+        long when,
+        Object teleportPos,
+        UUID subLevelId,
+        Vector3d localInitialPos
+    ) {}
+
     private static volatile MinecraftServer currentServer;
     private static final Map<UUID, PendingTeleport> PENDING_TELEPORTS = new ConcurrentHashMap<>();
+    private static final Map<UUID, WarmupAnchor> WARMUP_ANCHORS = new ConcurrentHashMap<>();
+
+    private static volatile boolean warmupReflectionInit = false;
+    private static Map<UUID, Object> ftbeWarmupsMap;
+    private static Map<UUID, Object> ftbePendingAdditionsMap;
+    private static Constructor<?> warmupCtor;
+    private static Method warmupWhenMethod;
+    private static Method warmupTeleporterMethod;
+    private static Method warmupInitialPosMethod;
+    private static Method warmupTeleportPosMethod;
 
     public SableHomes() {
         NeoForge.EVENT_BUS.addListener(SableHomes::onServerStarted);
         NeoForge.EVENT_BUS.addListener(SableHomes::onServerStopped);
         NeoForge.EVENT_BUS.addListener(SableHomes::onPlayerLoggedOut);
+        NeoForge.EVENT_BUS.addListener(EventPriority.HIGHEST, SableHomes::onServerTickPost);
 
         SavedTeleportEvent.ADDED.register(new SavedTeleportEvent() {
             @Override
@@ -90,15 +115,138 @@ public final class SableHomes {
     private static void onServerStarted(ServerStartedEvent event) {
         currentServer = event.getServer();
         PENDING_TELEPORTS.clear();
+        WARMUP_ANCHORS.clear();
     }
 
     private static void onServerStopped(ServerStoppedEvent event) {
         PENDING_TELEPORTS.clear();
+        WARMUP_ANCHORS.clear();
         currentServer = null;
     }
 
     private static void onPlayerLoggedOut(PlayerEvent.PlayerLoggedOutEvent event) {
-        PENDING_TELEPORTS.remove(event.getEntity().getUUID());
+        UUID id = event.getEntity().getUUID();
+        PENDING_TELEPORTS.remove(id);
+        WARMUP_ANCHORS.remove(id);
+    }
+
+    private static void onServerTickPost(ServerTickEvent.Post event) {
+        syncWarmupAnchors(event.getServer());
+    }
+
+    @SuppressWarnings("unchecked")
+    private static boolean ensureWarmupReflection() {
+        if (warmupReflectionInit) {
+            return ftbeWarmupsMap != null && ftbePendingAdditionsMap != null && warmupCtor != null;
+        }
+        warmupReflectionInit = true;
+        try {
+            Class<?> teleporterClass = Class.forName("dev.ftb.mods.ftbessentials.util.WarmupCooldownTeleporter");
+            Class<?> warmupClass = Class.forName("dev.ftb.mods.ftbessentials.util.WarmupCooldownTeleporter$Warmup");
+            Class<?> teleportPosClass = Class.forName("dev.ftb.mods.ftbessentials.util.TeleportPos");
+
+            Field warmupsField = teleporterClass.getDeclaredField("WARMUPS");
+            warmupsField.setAccessible(true);
+            Field pendingField = teleporterClass.getDeclaredField("pendingAdditions");
+            pendingField.setAccessible(true);
+
+            ftbeWarmupsMap = (Map<UUID, Object>) warmupsField.get(null);
+            ftbePendingAdditionsMap = (Map<UUID, Object>) pendingField.get(null);
+
+            warmupCtor = warmupClass.getDeclaredConstructor(long.class, teleporterClass, Vec3.class, teleportPosClass);
+            warmupCtor.setAccessible(true);
+            warmupWhenMethod = warmupClass.getDeclaredMethod("when");
+            warmupWhenMethod.setAccessible(true);
+            warmupTeleporterMethod = warmupClass.getDeclaredMethod("teleporter");
+            warmupTeleporterMethod.setAccessible(true);
+            warmupInitialPosMethod = warmupClass.getDeclaredMethod("initialPos");
+            warmupInitialPosMethod.setAccessible(true);
+            warmupTeleportPosMethod = warmupClass.getDeclaredMethod("teleportPos");
+            warmupTeleportPosMethod.setAccessible(true);
+            return true;
+        } catch (ReflectiveOperationException e) {
+            LOGGER.warn("Could not initialize FTB Essentials warmup reflection; Sable warmup compensation disabled", e);
+            ftbeWarmupsMap = null;
+            ftbePendingAdditionsMap = null;
+            warmupCtor = null;
+            return false;
+        }
+    }
+
+    private static void syncWarmupAnchors(MinecraftServer server) {
+        if (!ensureWarmupReflection()) {
+            return;
+        }
+        if (ftbeWarmupsMap.isEmpty() && ftbePendingAdditionsMap.isEmpty()) {
+            if (!WARMUP_ANCHORS.isEmpty()) {
+                WARMUP_ANCHORS.clear();
+            }
+            return;
+        }
+
+        syncWarmupMap(server, ftbePendingAdditionsMap);
+        syncWarmupMap(server, ftbeWarmupsMap);
+
+        Iterator<UUID> it = WARMUP_ANCHORS.keySet().iterator();
+        while (it.hasNext()) {
+            UUID playerId = it.next();
+            if (!ftbeWarmupsMap.containsKey(playerId) && !ftbePendingAdditionsMap.containsKey(playerId)) {
+                it.remove();
+            }
+        }
+    }
+
+    private static void syncWarmupMap(MinecraftServer server, Map<UUID, Object> map) {
+        if (map.isEmpty()) {
+            return;
+        }
+        for (Map.Entry<UUID, Object> entry : map.entrySet()) {
+            UUID playerId = entry.getKey();
+            Object warmup = entry.getValue();
+            if (warmup == null) {
+                continue;
+            }
+            ServerPlayer player = server.getPlayerList().getPlayer(playerId);
+            if (player == null) {
+                continue;
+            }
+            try {
+                long when = (long) warmupWhenMethod.invoke(warmup);
+                Object teleportPos = warmupTeleportPosMethod.invoke(warmup);
+                WarmupAnchor anchor = WARMUP_ANCHORS.get(playerId);
+
+                if (anchor == null || anchor.when() != when || anchor.teleportPos() != teleportPos) {
+                    SubLevel subLevel = Sable.HELPER.getTrackingSubLevel(player);
+                    if (subLevel instanceof ServerSubLevel serverSubLevel) {
+                        Vec3 initialPos = (Vec3) warmupInitialPosMethod.invoke(warmup);
+                        Vector3d localInitial = serverSubLevel.logicalPose().transformPositionInverse(
+                            JOMLConversion.toJOML(initialPos)
+                        );
+                        anchor = new WarmupAnchor(when, teleportPos, serverSubLevel.getUniqueId(), localInitial);
+                    } else {
+                        anchor = new WarmupAnchor(when, teleportPos, null, null);
+                    }
+                    WARMUP_ANCHORS.put(playerId, anchor);
+                }
+
+                if (anchor.subLevelId() == null || anchor.localInitialPos() == null) {
+                    continue;
+                }
+
+                SubLevel subLevel = SubLevelContainer.getContainer(player.serverLevel()).getSubLevel(anchor.subLevelId());
+                if (subLevel == null || subLevel.isRemoved()) {
+                    continue;
+                }
+
+                Vector3d movedInitial = subLevel.logicalPose().transformPosition(new Vector3d(anchor.localInitialPos()));
+                Vec3 updatedInitialPos = JOMLConversion.toMojang(movedInitial);
+                Object teleporter = warmupTeleporterMethod.invoke(warmup);
+                Object updatedWarmup = warmupCtor.newInstance(when, teleporter, updatedInitialPos, teleportPos);
+                entry.setValue(updatedWarmup);
+            } catch (ReflectiveOperationException ignored) {
+                // Skip silently if FTB Essentials internals change
+            }
+        }
     }
 
     private static String makeKey(String name, UUID owningPlayer) {
