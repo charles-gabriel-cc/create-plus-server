@@ -32,6 +32,7 @@ LIBRARIES = (
 
 MOD_GLOBS = (
     "geckolib-neoforge-1.21.1-*.jar",
+    "tacz-neoforge-1.21.1-1.2.0-hotfix.jar",
 )
 
 
@@ -137,8 +138,9 @@ def generate_stone_3d_textures(tex_dir: Path) -> None:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build Create+ Infinity Stones (GeckoLib 3D) with JDK 21.")
+    parser = argparse.ArgumentParser(description="Build Create+ Infinity Stones with JDK 21.")
     parser.add_argument("--output", type=Path, default=PROFILE / "mods/createplus-infinity-1.0.0.jar")
+    parser.add_argument("--check", action="store_true", help="Exercise the packaged models and clips with TACZ.")
     args = parser.parse_args()
     libraries = PROFILE.parents[1] / "meta/libraries"
     mods_dir = PROFILE / "mods"
@@ -177,6 +179,27 @@ def main():
                 for path in sorted(folder.rglob("*")):
                     if path.is_file():
                         jar.write(path, path.relative_to(folder).as_posix())
+        if args.check:
+            with ZipFile(mod_deps[-1]) as tacz:
+                embedded = next(name for name in tacz.namelist()
+                    if name.startswith("META-INF/jarjar/simplebedrockmodel-") and name.endswith(".jar"))
+                bedrock_library = build / Path(embedded).name
+                bedrock_library.write_bytes(tacz.read(embedded))
+            checks = deps + [artifact,
+                bedrock_library,
+                libraries / "com/mojang/logging/1.2.7/logging-1.2.7.jar",
+                libraries / "org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar",
+                libraries / "org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar",
+                libraries / "org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar",
+                libraries / "org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar",
+                libraries / "io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar",
+            ]
+            log_config = build / "test-log4j.xml"
+            log_config.write_text('<Configuration status="OFF"><Loggers><Root level="off"/></Loggers></Configuration>')
+            subprocess.run([
+                "java", f"-Dlog4j.configurationFile={log_config}", "-cp", os.pathsep.join(map(str, checks)),
+                str(SOURCE / "src/test/java/TaczRelicAssetsCheck.java"), str(artifact),
+            ], check=True)
         artifact.replace(args.output)
     print(f"Built {args.output}")
 

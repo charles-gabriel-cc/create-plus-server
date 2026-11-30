@@ -65,7 +65,23 @@ Configurável em `config/createplus_infinity-server.toml`:
 
 ---
 
-## 5. Visual 3D & Animações (GeckoLib 4.9.5)
+## 5. Visual 3D e animações
+
+**Roda de habilidades.** Pressione **J** segurando uma joia ou a manopla. Uma joia avulsa abre suas três habilidades. A manopla abre primeiro a roda de joias, incluindo o Estalo, e depois as habilidades da joia escolhida. Use o mouse ou as teclas **1–7**. O botão direito volta à roda de joias enquanto o menu está aberto. Depois da seleção, o clique direito no jogo ativa a habilidade. A última escolha de cada joia é guardada no item.
+
+| Joia | Habilidades |
+|---|---|
+| Espaço | Portal, Marcar âncora, Retornar |
+| Poder | Feixe, Impacto, Sobrecarga |
+| Tempo | Cúpula, Rebobinar, Acelerar |
+| Realidade | Distorção, Escudo rubi, Desvanecer |
+| Alma | Dreno, Restaurar, Proteção |
+| Mente | Controle, Levitar, Revelar |
+
+
+A manopla e as joias usam o TACZ 1.2.0-hotfix em primeira pessoa, incluindo os ossos que posicionam a mão do jogador e movimentam a câmera. O GeckoLib 4.9.5 renderiza os itens no inventário, no chão e em terceira pessoa. Os dois mods estão no Packwiz.
+
+Os projetos editáveis da manopla e das joias ficam em `scripts/infinity-stones/blockbench/`. Ao exportar do Blockbench, use geometria e animação Bedrock (.geo.json e .animation.json). A joia usa um modelo com seis variações de textura e seis clipes de ativação. Para compilar e conferir se o TACZ lê os clipes do JAR, rode `python scripts/infinity-stones/build.py --check`.
 
 * **Já implementado (`v1.0.0`):**
   * Modelo 3D articulado da Manopla (punho dourado + 5 dedos articulados + 6 Joias 3D) e das 6 Joias facetadas com shards orbitando.

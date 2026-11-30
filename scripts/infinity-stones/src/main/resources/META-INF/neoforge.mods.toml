@@ -28,3 +28,10 @@ type = "required"
 versionRange = "[4.7,)"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.createplus_infinity]]
+modId = "tacz"
+type = "required"
+versionRange = "[1.2.0-hotfix]"
+ordering = "AFTER"
+side = "BOTH"

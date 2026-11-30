@@ -4,37 +4,27 @@ import com.createplus.infinity.InfinityGauntletItem;
 import com.createplus.infinity.InfinityNetwork;
 import com.createplus.infinity.InfinityNetwork.CycleGauntletPayload;
 import com.createplus.infinity.InfinityNetwork.VfxPayload;
-import com.createplus.infinity.InfinityStoneItem;
+import com.createplus.infinity.StoneAbility;
 import com.createplus.infinity.StoneType;
-import com.mojang.blaze3d.platform.GlStateManager;
-import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.vertex.BufferBuilder;
-import com.mojang.blaze3d.vertex.BufferUploader;
-import com.mojang.blaze3d.vertex.DefaultVertexFormat;
-import com.mojang.blaze3d.vertex.MeshData;
-import com.mojang.blaze3d.vertex.PoseStack;
-import com.mojang.blaze3d.vertex.Tesselator;
-import com.mojang.blaze3d.vertex.VertexFormat;
-import com.mojang.math.Axis;
 import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
-import net.minecraft.client.renderer.GameRenderer;
+import net.minecraft.server.packs.resources.ResourceManagerReloadListener;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.InputEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
+import net.neoforged.neoforge.client.event.RegisterClientReloadListenersEvent;
 import net.neoforged.neoforge.client.event.RenderGuiEvent;
-import net.neoforged.neoforge.client.event.RenderHandEvent;
 import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import net.neoforged.neoforge.client.event.ViewportEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.network.PacketDistributor;
-import org.joml.Matrix4f;
 import org.lwjgl.glfw.GLFW;
 
 public final class InfinityClient {
@@ -44,22 +34,28 @@ public final class InfinityClient {
         "key.categories.createplus_infinity"
     );
 
+    private static final KeyMapping WHEEL_KEY = new KeyMapping(
+        "key.createplus_infinity.ability_wheel",
+        GLFW.GLFW_KEY_J,
+        "key.categories.createplus_infinity"
+    );
+
     private static float shakeIntensity = 0.0f;
     private static float flashAlpha = 0.0f;
     private static int flashColor = 0xFFFFFF;
-    private static float handCastAnim = 0.0f;
-    private static int handCastColor = 0xFFD54F;
 
     private InfinityClient() {
     }
 
     public static void init(IEventBus modBus) {
         InfinityNetwork.setClientVfxHandler(InfinityClient::handleVfx);
+        InfinityNetwork.setClientRelicAnimationHandler(TaczRelicRenderer::play);
         modBus.addListener(InfinityClient::onRegisterKeys);
+        modBus.addListener(InfinityClient::onRegisterReloadListeners);
 
         NeoForge.EVENT_BUS.addListener(InfinityClient::onClientTick);
         NeoForge.EVENT_BUS.addListener(InfinityClient::onRenderLevel);
-        NeoForge.EVENT_BUS.addListener(InfinityClient::onRenderHand);
+        NeoForge.EVENT_BUS.addListener(EventPriority.HIGH, TaczRelicRenderer::render);
         NeoForge.EVENT_BUS.addListener(InfinityClient::onCameraShake);
         NeoForge.EVENT_BUS.addListener(InfinityClient::onRenderGui);
         NeoForge.EVENT_BUS.addListener(InfinityClient::onMouseScroll);
@@ -68,6 +64,11 @@ public final class InfinityClient {
 
     private static void onRegisterKeys(RegisterKeyMappingsEvent event) {
         event.register(CYCLE_KEY);
+        event.register(WHEEL_KEY);
+    }
+
+    private static void onRegisterReloadListeners(RegisterClientReloadListenersEvent event) {
+        event.registerReloadListener((ResourceManagerReloadListener) resources -> TaczRelicRenderer.clear());
     }
 
     private static void handleVfx(VfxPayload payload) {
@@ -78,10 +79,6 @@ public final class InfinityClient {
         if (payload.flashAlpha() > flashAlpha) {
             flashAlpha = payload.flashAlpha();
             flashColor = payload.colorRgb();
-        }
-        if (payload.triggerHandCast()) {
-            handCastAnim = 1.0f;
-            handCastColor = payload.colorRgb();
         }
     }
 
@@ -95,13 +92,20 @@ public final class InfinityClient {
         if (flashAlpha < 0.008f) {
             flashAlpha = 0.0f;
         }
-        handCastAnim *= 0.82f;
-        if (handCastAnim < 0.01f) {
-            handCastAnim = 0.0f;
-        }
-
         Minecraft mc = Minecraft.getInstance();
         if (mc.player != null && mc.screen == null) {
+            if (WHEEL_KEY.consumeClick() && !mc.player.isSpectator()) {
+                InteractionHand hand = InteractionHand.MAIN_HAND;
+                ItemStack stack = mc.player.getItemInHand(hand);
+                if (StoneAbility.forItem(stack) == null) {
+                    hand = InteractionHand.OFF_HAND;
+                    stack = mc.player.getItemInHand(hand);
+                }
+                if (StoneAbility.forItem(stack) != null) {
+                    mc.setScreen(new RelicWheelScreen(hand, stack));
+                    return;
+                }
+            }
             while (CYCLE_KEY.consumeClick()) {
                 if (isHoldingGauntlet(mc.player)) {
                     PacketDistributor.sendToServer(new CycleGauntletPayload(1));
@@ -114,7 +118,7 @@ public final class InfinityClient {
         VfxManager.clear();
         shakeIntensity = 0.0f;
         flashAlpha = 0.0f;
-        handCastAnim = 0.0f;
+        TaczRelicRenderer.clear();
     }
 
     private static void onMouseScroll(InputEvent.MouseScrollingEvent event) {
@@ -140,32 +144,8 @@ public final class InfinityClient {
         VfxManager.renderAll(event.getPoseStack(), event.getCamera(), partial);
     }
 
-    private static void onRenderHand(RenderHandEvent event) {
-        ItemStack stack = event.getItemStack();
-        StoneType stone = null;
-        if (stack.getItem() instanceof InfinityGauntletItem) {
-            stone = InfinityGauntletItem.getActiveStone(stack);
-        } else if (stack.getItem() instanceof InfinityStoneItem stoneItem) {
-            stone = stoneItem.stoneType();
-        }
-        if (stone == null) {
-            return;
-        }
-
-        PoseStack pose = event.getPoseStack();
-        float partial = event.getPartialTick();
-        Minecraft mc = Minecraft.getInstance();
-        float time = mc.level != null ? (mc.level.getGameTime() + partial) * 0.12f : 0.0f;
-
-        // Subtle recoil on individual stones; Gauntlet uses its own GeckoLib bone animations
-        if (stack.getItem() instanceof InfinityStoneItem && handCastAnim > 0.01f) {
-            float punch = (float) Math.sin(handCastAnim * Math.PI);
-            pose.translate(0.0f, punch * 0.08f, -punch * 0.14f);
-            pose.mulPose(Axis.XP.rotationDegrees(punch * 18.0f));
-        }
-    }
-
     private static void onCameraShake(ViewportEvent.ComputeCameraAngles event) {
+        TaczRelicRenderer.applyCamera(event);
         if (shakeIntensity <= 0.01f) {
             return;
         }
@@ -199,6 +179,18 @@ public final class InfinityClient {
         }
         ItemStack gauntlet = getHeldGauntlet(player);
         if (gauntlet.isEmpty()) {
+            ItemStack relic = player.getMainHandItem();
+            StoneType stone = StoneAbility.forItem(relic);
+            if (stone == null) {
+                relic = player.getOffhandItem();
+                stone = StoneAbility.forItem(relic);
+            }
+            if (stone != null) {
+                StoneAbility selected = StoneAbility.selected(relic, stone);
+                String label = selected == null ? stone.displayName : selected.label;
+                gg.drawCenteredString(mc.font, label + "  [" + WHEEL_KEY.getTranslatedKeyMessage().getString() + "]",
+                    gg.guiWidth() / 2, gg.guiHeight() - 54, 0xFF000000 | stone.colorRgb);
+            }
             return;
         }
         StoneType active = InfinityGauntletItem.getActiveStone(gauntlet);
@@ -226,7 +218,9 @@ public final class InfinityClient {
             }
         }
 
-        String label = active.displayName + "  [R / Shift+Scroll]";
+        StoneAbility selected = StoneAbility.selected(gauntlet, active);
+        String label = active.displayName + (selected == null ? "" : " · " + selected.label)
+            + "  [" + WHEEL_KEY.getTranslatedKeyMessage().getString() + "]";
         int labelW = mc.font.width(label);
         gg.drawString(mc.font, label, (width - labelW) / 2, y - 14, active.colorRgb, true);
     }

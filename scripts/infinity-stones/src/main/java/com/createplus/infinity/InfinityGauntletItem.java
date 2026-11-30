@@ -51,13 +51,18 @@ public class InfinityGauntletItem extends Item implements GeoItem {
 
     public static StoneType cycleStone(ItemStack stack, int delta) {
         StoneType next = getActiveStone(stack).next(delta);
-        CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> tag.putInt(TAG_MODE, next.ordinal()));
+        setActiveStone(stack, next);
         return next;
     }
 
-    public void playGauntletAnim(ServerPlayer player, ItemStack stack, String animName) {
+    public static void setActiveStone(ItemStack stack, StoneType stone) {
+        CustomData.update(DataComponents.CUSTOM_DATA, stack, tag -> tag.putInt(TAG_MODE, stone.ordinal()));
+    }
+
+    public void playGauntletAnim(ServerPlayer player, ItemStack stack, InteractionHand hand, String animName) {
         long id = GeoItem.getOrAssignId(stack, player.serverLevel());
         this.triggerAnim(player, id, "main", animName);
+        InfinityNetwork.playRelicAnimation(player, stack, hand, animName);
     }
 
     @Override
@@ -101,7 +106,7 @@ public class InfinityGauntletItem extends Item implements GeoItem {
             .withStyle(ChatFormatting.GRAY)
             .append(Component.literal(active.displayName).withStyle(Style.EMPTY.withColor(active.colorRgb).withBold(true))));
         tooltip.add(Component.literal(active.description).withStyle(ChatFormatting.DARK_GRAY));
-        tooltip.add(Component.literal("Tecla [R] ou [Shift + Scroll] para trocar de Joia").withStyle(ChatFormatting.YELLOW));
+        tooltip.add(Component.literal("Roda de habilidades nas teclas do Create+").withStyle(ChatFormatting.YELLOW));
     }
 
     @Override
@@ -109,8 +114,8 @@ public class InfinityGauntletItem extends Item implements GeoItem {
         ItemStack stack = player.getItemInHand(hand);
         StoneType active = getActiveStone(stack);
         if (!level.isClientSide() && player instanceof ServerPlayer serverPlayer) {
-            if (InfinityPowers.activate(serverPlayer, active, player.isShiftKeyDown(), true)) {
-                playGauntletAnim(serverPlayer, stack, active == StoneType.SNAP ? "snap" : "cast_fist");
+            if (InfinityPowers.activate(serverPlayer, active, StoneAbility.selected(stack, active), player.isShiftKeyDown(), true)) {
+                playGauntletAnim(serverPlayer, stack, hand, active == StoneType.SNAP ? "snap" : "cast_fist");
                 player.getCooldowns().addCooldown(this, Math.max(12, active.cooldownTicks / 2));
                 return InteractionResultHolder.success(stack);
             }

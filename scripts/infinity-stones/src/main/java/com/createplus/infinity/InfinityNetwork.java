@@ -2,8 +2,10 @@ package com.createplus.infinity;
 
 import io.netty.buffer.ByteBuf;
 import java.util.function.Consumer;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
+import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
 import net.minecraft.resources.ResourceLocation;
@@ -94,6 +96,85 @@ public final class InfinityNetwork {
         }
     }
 
+    public record RelicAnimationPayload(InteractionHand hand, ResourceLocation itemId, String clip)
+        implements CustomPacketPayload {
+        public static final Type<RelicAnimationPayload> TYPE = new Type<>(
+            ResourceLocation.fromNamespaceAndPath(InfinityMod.MOD_ID, "relic_animation")
+        );
+
+        public static final StreamCodec<ByteBuf, RelicAnimationPayload> STREAM_CODEC = StreamCodec.composite(
+            ByteBufCodecs.BOOL.map(offHand -> offHand ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND,
+                hand -> hand == InteractionHand.OFF_HAND), RelicAnimationPayload::hand,
+            ResourceLocation.STREAM_CODEC, RelicAnimationPayload::itemId,
+            ByteBufCodecs.stringUtf8(32), RelicAnimationPayload::clip,
+            RelicAnimationPayload::new
+        );
+
+        @Override
+        public Type<? extends CustomPacketPayload> type() {
+            return TYPE;
+        }
+    }
+
+    private static Consumer<RelicAnimationPayload> clientRelicAnimationHandler = cue -> {};
+
+    public static void setClientRelicAnimationHandler(Consumer<RelicAnimationPayload> handler) {
+        clientRelicAnimationHandler = handler;
+    }
+
+    public static void playRelicAnimation(ServerPlayer player, ItemStack stack, InteractionHand hand, String clip) {
+        PacketDistributor.sendToPlayer(player,
+            new RelicAnimationPayload(hand, BuiltInRegistries.ITEM.getKey(stack.getItem()), clip));
+    }
+
+    public record SelectAbilityPayload(InteractionHand hand, ResourceLocation itemId, int stoneIndex, String ability)
+        implements CustomPacketPayload {
+        public static final Type<SelectAbilityPayload> TYPE = new Type<>(
+            ResourceLocation.fromNamespaceAndPath(InfinityMod.MOD_ID, "select_ability")
+        );
+
+        public static final StreamCodec<ByteBuf, SelectAbilityPayload> STREAM_CODEC = StreamCodec.composite(
+            ByteBufCodecs.BOOL.map(offHand -> offHand ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND,
+                hand -> hand == InteractionHand.OFF_HAND), SelectAbilityPayload::hand,
+            ResourceLocation.STREAM_CODEC, SelectAbilityPayload::itemId,
+            ByteBufCodecs.VAR_INT, SelectAbilityPayload::stoneIndex,
+            ByteBufCodecs.stringUtf8(32), SelectAbilityPayload::ability,
+            SelectAbilityPayload::new
+        );
+
+        @Override
+        public Type<? extends CustomPacketPayload> type() {
+            return TYPE;
+        }
+    }
+
+    private static void selectAbility(ServerPlayer player, SelectAbilityPayload payload) {
+        StoneType[] stones = StoneType.values();
+        if (player.isSpectator() || !player.isAlive() || payload.stoneIndex() < 0 || payload.stoneIndex() >= stones.length) {
+            return;
+        }
+        ItemStack stack = player.getItemInHand(payload.hand());
+        if (!BuiltInRegistries.ITEM.getKey(stack.getItem()).equals(payload.itemId())) {
+            return;
+        }
+        StoneType stone = stones[payload.stoneIndex()];
+        boolean gauntlet = stack.getItem() instanceof InfinityGauntletItem;
+        if (!gauntlet && StoneAbility.forItem(stack) != stone) {
+            return;
+        }
+        StoneAbility ability = StoneAbility.resolve(stone, payload.ability());
+        if (ability == null) {
+            return;
+        }
+        ability.select(stack);
+        if (gauntlet && InfinityGauntletItem.getActiveStone(stack) != stone) {
+            InfinityGauntletItem.setActiveStone(stack, stone);
+            ((InfinityGauntletItem) stack.getItem()).playGauntletAnim(player, stack, payload.hand(), "switch_stone");
+        }
+        player.displayClientMessage(Component.literal(stone.displayName + " · " + ability.label)
+            .withStyle(Style.EMPTY.withColor(stone.colorRgb)), true);
+    }
+
     public record CycleGauntletPayload(int delta) implements CustomPacketPayload {
         public static final Type<CycleGauntletPayload> TYPE = new Type<>(
             ResourceLocation.fromNamespaceAndPath(InfinityMod.MOD_ID, "cycle_gauntlet")
@@ -118,7 +199,17 @@ public final class InfinityNetwork {
     }
 
     public static void register(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("1");
+        PayloadRegistrar registrar = event.registrar("3");
+        registrar.playToServer(SelectAbilityPayload.TYPE, SelectAbilityPayload.STREAM_CODEC, (payload, ctx) ->
+            ctx.enqueueWork(() -> {
+                if (ctx.player() instanceof ServerPlayer player) {
+                    selectAbility(player, payload);
+                }
+            })
+        );
+        registrar.playToClient(RelicAnimationPayload.TYPE, RelicAnimationPayload.STREAM_CODEC, (payload, ctx) ->
+            ctx.enqueueWork(() -> clientRelicAnimationHandler.accept(payload))
+        );
         registrar.playToClient(VfxPayload.TYPE, VfxPayload.STREAM_CODEC, (payload, ctx) ->
             ctx.enqueueWork(() -> clientVfxHandler.accept(payload))
         );
@@ -127,16 +218,18 @@ public final class InfinityNetwork {
                 if (!(ctx.player() instanceof ServerPlayer player)) {
                     return;
                 }
-                ItemStack stack = player.getItemInHand(InteractionHand.MAIN_HAND);
+                InteractionHand hand = InteractionHand.MAIN_HAND;
+                ItemStack stack = player.getItemInHand(hand);
                 if (!(stack.getItem() instanceof InfinityGauntletItem)) {
-                    stack = player.getItemInHand(InteractionHand.OFF_HAND);
+                    hand = InteractionHand.OFF_HAND;
+                    stack = player.getItemInHand(hand);
                 }
                 if (!(stack.getItem() instanceof InfinityGauntletItem gauntletItem)) {
                     return;
                 }
                 int dir = payload.delta() >= 0 ? 1 : -1;
                 StoneType active = InfinityGauntletItem.cycleStone(stack, dir);
-                gauntletItem.playGauntletAnim(player, stack, "switch_stone");
+                gauntletItem.playGauntletAnim(player, stack, hand, "switch_stone");
                 player.displayClientMessage(
                     Component.literal("✦ ").withStyle(Style.EMPTY.withColor(active.colorRgb))
                         .append(Component.literal(active.displayName).withStyle(Style.EMPTY.withColor(active.colorRgb).withBold(true))),

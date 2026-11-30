@@ -78,16 +78,17 @@ public class InfinityStoneItem extends Item implements GeoItem {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
         tooltip.add(Component.literal(stoneType.description).withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.literal("Relíquia Cósmica 3D").withStyle(Style.EMPTY.withColor(stoneType.colorRgb)));
+        tooltip.add(Component.literal("Roda de habilidades nas teclas do Create+").withStyle(Style.EMPTY.withColor(stoneType.colorRgb)));
     }
 
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
         if (!level.isClientSide() && player instanceof ServerPlayer serverPlayer) {
-            if (InfinityPowers.activate(serverPlayer, stoneType, player.isShiftKeyDown(), false)) {
+            if (InfinityPowers.activate(serverPlayer, stoneType, StoneAbility.selected(stack, stoneType), player.isShiftKeyDown(), false)) {
                 long id = GeoItem.getOrAssignId(stack, serverPlayer.serverLevel());
                 this.triggerAnim(serverPlayer, id, "main", "cast");
+                InfinityNetwork.playRelicAnimation(serverPlayer, stack, hand, "cast_" + stoneType.id);
                 player.getCooldowns().addCooldown(this, stoneType.cooldownTicks);
                 return InteractionResultHolder.success(stack);
             }

@@ -24,6 +24,7 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.TamableAnimal;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.entity.projectile.Projectile;
@@ -66,7 +67,10 @@ public final class InfinityPowers {
     private InfinityPowers() {
     }
 
-    public static boolean activate(ServerPlayer player, StoneType stone, boolean sneaking, boolean fromGauntlet) {
+    public static boolean activate(ServerPlayer player, StoneType stone, StoneAbility choice, boolean sneaking, boolean fromGauntlet) {
+        if (choice != null && choice.stone == stone) {
+            return castSelected(player, choice, fromGauntlet);
+        }
         return switch (stone) {
             case SPACE -> castSpace(player, sneaking);
             case POWER -> castPower(player, fromGauntlet);
@@ -76,6 +80,136 @@ public final class InfinityPowers {
             case MIND -> castMind(player);
             case SNAP -> castSnap(player);
         };
+    }
+
+    private static boolean castSelected(ServerPlayer player, StoneAbility choice, boolean fromGauntlet) {
+        return switch (choice) {
+            case PORTAL -> castSpace(player, false);
+            case MARK_ANCHOR -> markAnchor(player);
+            case RETURN_ANCHOR -> returnAnchor(player);
+            case BEAM -> castPower(player, fromGauntlet);
+            case BURST -> powerBurst(player, fromGauntlet);
+            case OVERCHARGE -> selfBuff(player, choice,
+                new MobEffectInstance(MobEffects.DAMAGE_BOOST, 180, 2),
+                new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 140, 0));
+            case DOME -> castTime(player, false);
+            case REWIND -> castTime(player, true);
+            case ACCELERATE -> selfBuff(player, choice,
+                new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 200, 2),
+                new MobEffectInstance(MobEffects.DIG_SPEED, 240, 2));
+            case DISTORT -> castReality(player);
+            case RUBY_SHIELD -> selfBuff(player, choice,
+                new MobEffectInstance(MobEffects.ABSORPTION, 240, 2),
+                new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE, 180, 1));
+            case PHASE -> selfBuff(player, choice,
+                new MobEffectInstance(MobEffects.INVISIBILITY, 140, 0),
+                new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 140, 1));
+            case DRAIN -> castSoul(player);
+            case RESTORE -> restoreAllies(player);
+            case GUARD_SOUL -> selfBuff(player, choice,
+                new MobEffectInstance(MobEffects.FIRE_RESISTANCE, 400, 0),
+                new MobEffectInstance(MobEffects.REGENERATION, 160, 1),
+                new MobEffectInstance(MobEffects.ABSORPTION, 200, 1));
+            case CONTROL -> castMind(player);
+            case LIFT -> liftTarget(player);
+            case REVEAL -> revealEnemies(player);
+            case SNAP -> castSnap(player);
+        };
+    }
+
+    private static boolean markAnchor(ServerPlayer player) {
+        SPACE_ANCHORS.put(player.getUUID(), new Anchor(player.level().dimension(), player.position()));
+        pulse(player, StoneType.SPACE, VfxKind.PORTAL, 2.5f);
+        player.displayClientMessage(Component.literal("Âncora espacial salva."), true);
+        return true;
+    }
+
+    private static boolean returnAnchor(ServerPlayer player) {
+        Anchor anchor = SPACE_ANCHORS.get(player.getUUID());
+        if (anchor == null || !anchor.dimension.equals(player.level().dimension())) {
+            player.displayClientMessage(Component.literal("Marque uma âncora nesta dimensão primeiro."), true);
+            return false;
+        }
+        pulse(player, StoneType.SPACE, VfxKind.PORTAL, 2.5f);
+        player.teleportTo(player.serverLevel(), anchor.pos.x, anchor.pos.y, anchor.pos.z, player.getYRot(), player.getXRot());
+        player.resetFallDistance();
+        pulse(player, StoneType.SPACE, VfxKind.PORTAL, 2.5f);
+        return true;
+    }
+
+    private static boolean selfBuff(ServerPlayer player, StoneAbility ability, MobEffectInstance... effects) {
+        for (MobEffectInstance effect : effects) {
+            player.addEffect(effect);
+        }
+        pulse(player, ability.stone, VfxKind.SHOCKWAVE, 4.0f);
+        return true;
+    }
+
+    private static boolean powerBurst(ServerPlayer player, boolean fromGauntlet) {
+        float radius = fromGauntlet ? 9.0f : 7.0f;
+        Vec3 center = player.position();
+        ServerLevel level = player.serverLevel();
+        for (LivingEntity enemy : level.getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(radius),
+            target -> target instanceof Enemy && target.isAlive() && target.distanceToSqr(center) <= radius * radius)) {
+            enemy.hurt(level.damageSources().indirectMagic(player, player), fromGauntlet ? 14.0f : 10.0f);
+            Vec3 away = enemy.position().subtract(center);
+            Vec3 push = new Vec3(away.x, 0, away.z).normalize().scale(1.5);
+            enemy.push(push.x, 0.55, push.z);
+            enemy.hurtMarked = true;
+        }
+        pulse(player, StoneType.POWER, VfxKind.SHOCKWAVE, radius);
+        return true;
+    }
+
+    private static boolean restoreAllies(ServerPlayer player) {
+        player.heal(8.0f);
+        for (LivingEntity ally : player.serverLevel().getEntitiesOfClass(
+            LivingEntity.class, player.getBoundingBox().inflate(9.0),
+            target -> target != player && target.isAlive()
+                && (player.isAlliedTo(target) || target instanceof TamableAnimal pet && pet.isOwnedBy(player)))) {
+            ally.heal(6.0f);
+        }
+        pulse(player, StoneType.SOUL, VfxKind.SHOCKWAVE, 9.0f);
+        return true;
+    }
+
+    private static boolean liftTarget(ServerPlayer player) {
+        Vec3 eye = player.getEyePosition();
+        Vec3 end = eye.add(player.getLookAngle().scale(18));
+        LivingEntity nearest = null;
+        double distance = 18.0 * 18.0;
+        for (LivingEntity target : player.serverLevel().getEntitiesOfClass(
+            LivingEntity.class, new AABB(eye, end).inflate(0.5), target -> target != player && target.isAlive())) {
+            var hit = target.getBoundingBox().inflate(0.35).clip(eye, end);
+            if (hit.isPresent() && eye.distanceToSqr(hit.get()) < distance && player.hasLineOfSight(target)) {
+                nearest = target;
+                distance = eye.distanceToSqr(hit.get());
+            }
+        }
+        if (nearest == null) {
+            player.displayClientMessage(Component.literal("Mire em uma criatura para levitar."), true);
+            return false;
+        }
+        nearest.addEffect(new MobEffectInstance(MobEffects.LEVITATION, 60, 1));
+        nearest.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 140, 0));
+        pulse(player, StoneType.MIND, VfxKind.MIND_WAVE, 8.0f);
+        return true;
+    }
+
+    private static boolean revealEnemies(ServerPlayer player) {
+        for (Mob mob : player.serverLevel().getEntitiesOfClass(Mob.class, player.getBoundingBox().inflate(24.0),
+            target -> target instanceof Enemy && target.isAlive() && target.distanceToSqr(player) <= 24 * 24)) {
+            mob.addEffect(new MobEffectInstance(MobEffects.GLOWING, 240, 0, false, false));
+        }
+        pulse(player, StoneType.MIND, VfxKind.MIND_WAVE, 24.0f);
+        return true;
+    }
+
+    private static void pulse(ServerPlayer player, StoneType stone, VfxKind effect, float radius) {
+        InfinityNetwork.broadcastVfx(player.serverLevel(), player, effect, player.getX(), player.getY() + 0.9,
+            player.getZ(), 0, 1, 0, stone.colorRgb, radius, 24, 0.28f, 0.12f);
+        player.serverLevel().playSound(null, player.blockPosition(), SoundEvents.AMETHYST_BLOCK_CHIME,
+            SoundSource.PLAYERS, 0.8f, 0.9f + stone.ordinal() * 0.09f);
     }
 
     private static boolean castSpace(ServerPlayer player, boolean sneaking) {
