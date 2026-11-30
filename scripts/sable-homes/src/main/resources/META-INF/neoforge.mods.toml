@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "createplus_sable_homes"
+version = "1.0.0"
+displayName = "Create+ Sable Homes"
+description = "Integra /sethome, /home, /delhome e warps do FTB Essentials com construcoes moveis (sublevels) do Sable."
+displayTest = "IGNORE_SERVER_VERSION"
+
+[[dependencies.createplus_sable_homes]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.createplus_sable_homes]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "SERVER"
+
+[[dependencies.createplus_sable_homes]]
+modId = "ftbessentials"
+type = "required"
+versionRange = "[2101.0.0,)"
+ordering = "AFTER"
+side = "SERVER"
