@@ -61,22 +61,22 @@ def generate_gauntlet_textures(tex_dir: Path) -> None:
     base = [(214, 162, 46, 255)] * (w * w)
     glow = [(0, 0, 0, 0)] * (w * w)
 
-    # Metallic Uru-gold shading across armor regions (0..47, 0..47)
-    def gold_plate(dx, dy, rw, rh):
-        edge = dx == 0 or dy == 0 or dx == rw - 1 or dy == rh - 1
-        inner = dx == 1 or dy == 1
-        stripe = ((dx + dy) % 5 == 0)
-        if edge:
-            return (118, 76, 16, 255)
-        if inner:
-            return (255, 224, 118, 255)
-        if stripe:
-            return (192, 138, 32, 255)
-        return (226, 174, 54, 255)
-
-    for bx in range(0, 48, 8):
-        for by in range(0, 48, 8):
-            fill_rect(base, w, bx, by, 8, 8, gold_plate)
+    # Smooth brushed Uru-gold metallic shading (no tiled checkerboard)
+    for y in range(w):
+        for x in range(48):
+            # Subtle brushed vertical metallic gradient + warm bronze shadows
+            band = abs(((x * 7 + y * 3) % 32) - 16) / 16.0
+            r = int(172 + band * 68)
+            g = int(124 + band * 62)
+            b = int(32 + band * 34)
+            # Dark bronze trim bands for armor plates (y=18..25) and bezels (x=24..34, y=24..30)
+            if 18 <= y <= 25:
+                r = int(r * 0.78)
+                g = int(g * 0.75)
+                b = int(b * 0.68)
+            if 24 <= x <= 34 and 24 <= y <= 31:
+                r, g, b = 108, 72, 20
+            base[y * w + x] = (min(255, r), min(255, g), min(255, b), 255)
 
     # Subtle glowing golden filigree veins on palm/cuff
     for x in range(26, 40):

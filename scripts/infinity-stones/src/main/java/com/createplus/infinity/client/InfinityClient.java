@@ -157,59 +157,12 @@ public final class InfinityClient {
         Minecraft mc = Minecraft.getInstance();
         float time = mc.level != null ? (mc.level.getGameTime() + partial) * 0.12f : 0.0f;
 
-        // Smooth raise & thrust recoil animation when casting
-        if (handCastAnim > 0.01f) {
+        // Subtle recoil on individual stones; Gauntlet uses its own GeckoLib bone animations
+        if (stack.getItem() instanceof InfinityStoneItem && handCastAnim > 0.01f) {
             float punch = (float) Math.sin(handCastAnim * Math.PI);
-            pose.translate(0.0f, punch * 0.10f, -punch * 0.16f);
-            pose.mulPose(Axis.XP.rotationDegrees(punch * 22.0f));
+            pose.translate(0.0f, punch * 0.08f, -punch * 0.14f);
+            pose.mulPose(Axis.XP.rotationDegrees(punch * 18.0f));
         }
-
-        // Subtle glowing 3D energy ring around the held stone / gauntlet
-        pose.pushPose();
-        boolean mainHand = event.getHand() == InteractionHand.MAIN_HAND;
-        float side = mainHand ? 0.52f : -0.52f;
-        pose.translate(side, -0.42f, -0.78f);
-        pose.mulPose(Axis.ZP.rotation(time * 1.3f));
-        pose.mulPose(Axis.XP.rotationDegrees(35.0f + (float) Math.sin(time) * 10.0f));
-
-        float ringScale = 0.15f + handCastAnim * 0.14f;
-        int color = handCastAnim > 0.05f ? handCastColor : stone.colorRgb;
-        float r = ((color >> 16) & 0xFF) / 255.0f;
-        float g = ((color >> 8) & 0xFF) / 255.0f;
-        float b = (color & 0xFF) / 255.0f;
-        float alpha = 0.42f + handCastAnim * 0.48f;
-
-        RenderSystem.enableBlend();
-        RenderSystem.blendFunc(GlStateManager.SourceFactor.SRC_ALPHA, GlStateManager.DestFactor.ONE);
-        RenderSystem.disableCull();
-        RenderSystem.depthMask(false);
-        RenderSystem.setShader(GameRenderer::getPositionColorShader);
-
-        BufferBuilder buf = Tesselator.getInstance().begin(VertexFormat.Mode.QUADS, DefaultVertexFormat.POSITION_COLOR);
-        Matrix4f mat = pose.last().pose();
-        int segs = 24;
-        float innerR = ringScale * 0.78f;
-        float outerR = ringScale;
-        for (int i = 0; i < segs; i++) {
-            float a0 = (float) (i * 2.0 * Math.PI / segs);
-            float a1 = (float) ((i + 1) * 2.0 * Math.PI / segs);
-            float c0 = (float) Math.cos(a0), s0 = (float) Math.sin(a0);
-            float c1 = (float) Math.cos(a1), s1 = (float) Math.sin(a1);
-            buf.addVertex(mat, c0 * innerR, s0 * innerR, 0).setColor(r, g, b, alpha);
-            buf.addVertex(mat, c1 * innerR, s1 * innerR, 0).setColor(r, g, b, alpha);
-            buf.addVertex(mat, c1 * outerR, s1 * outerR, 0).setColor(1.0f, 1.0f, 1.0f, alpha * 0.9f);
-            buf.addVertex(mat, c0 * outerR, s0 * outerR, 0).setColor(1.0f, 1.0f, 1.0f, alpha * 0.9f);
-        }
-        MeshData mesh = buf.build();
-        if (mesh != null) {
-            BufferUploader.drawWithShader(mesh);
-        }
-
-        RenderSystem.depthMask(true);
-        RenderSystem.enableCull();
-        RenderSystem.defaultBlendFunc();
-        RenderSystem.disableBlend();
-        pose.popPose();
     }
 
     private static void onCameraShake(ViewportEvent.ComputeCameraAngles event) {
