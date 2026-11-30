@@ -12,14 +12,14 @@
       "scale": [1.18, 1.18, 1.18]
     },
     "thirdperson_righthand": {
-      "rotation": [78, 180, 0],
-      "translation": [0, 1.5, 1.8],
-      "scale": [0.72, 0.72, 0.72]
+      "rotation": [-90, 0, 0],
+      "translation": [-1, -2, 4.5],
+      "scale": [0.73, 0.55, 0.84]
     },
     "thirdperson_lefthand": {
-      "rotation": [78, 180, 0],
-      "translation": [0, 1.5, 1.8],
-      "scale": [0.72, 0.72, 0.72]
+      "rotation": [-90, 0, 0],
+      "translation": [-1, -2, 4.5],
+      "scale": [-0.73, 0.55, 0.84]
     },
     "gui": {
       "rotation": [26, 142, -16],

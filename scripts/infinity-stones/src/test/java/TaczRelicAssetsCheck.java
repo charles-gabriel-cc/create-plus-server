@@ -1,5 +1,8 @@
 import com.google.gson.GsonBuilder;
+import com.google.gson.JsonObject;
 import com.mojang.blaze3d.vertex.PoseStack;
+import com.mojang.math.Axis;
+import net.minecraft.client.renderer.block.model.ItemTransform;
 import org.joml.Vector3f;
 import com.tacz.guns.api.client.animation.Animations;
 import com.tacz.guns.client.model.BedrockAnimatedModel;
@@ -24,6 +27,7 @@ class TaczRelicAssetsCheck {
         checkAbilityCatalog();
         checkFirstPersonPlacement();
         try (var jar = new ZipFile(Path.of(args[0]).toFile())) {
+            checkThirdPersonPlacement(jar, gson);
             check(jar, gson);
         }
     }
@@ -76,6 +80,38 @@ class TaczRelicAssetsCheck {
             }
         }
         System.out.println("TACZ first-person origin and thumb direction verified for both hands");
+    }
+
+    private static void checkThirdPersonPlacement(ZipFile jar, com.google.gson.Gson gson) throws Exception {
+        var display = gson.fromJson(read(jar, "models/item/infinity_gauntlet.json"), JsonObject.class)
+            .getAsJsonObject("display");
+        var constructor = Class.forName(ItemTransform.class.getName() + "$Deserializer").getDeclaredConstructor();
+        constructor.setAccessible(true);
+        var transforms = new GsonBuilder().registerTypeAdapter(ItemTransform.class, constructor.newInstance()).create();
+        for (boolean left : new boolean[]{false, true}) {
+            var item = transforms.fromJson(display.get(left ? "thirdperson_lefthand" : "thirdperson_righthand"),
+                ItemTransform.class);
+            var pose = new PoseStack();
+            // Minecraft's held-item layer starts at the arm pivot. GeckoLib recenters the item model.
+            pose.mulPose(Axis.XP.rotationDegrees(-90));
+            pose.mulPose(Axis.YP.rotationDegrees(180));
+            pose.translate((left ? -1 : 1) / 16f, 0.125f, -0.625f);
+            item.apply(left, pose);
+            pose.translate(-0.5f, -0.5f, -0.5f);
+            pose.translate(0.5f, 0.51f, 0.5f);
+            var matrix = pose.last().pose();
+            var fingers = matrix.transformDirection(new Vector3f(0, 1, 0));
+            var backOfHand = matrix.transformDirection(new Vector3f(0, 0, 1));
+            var thumb = matrix.transformDirection(new Vector3f(-1, 0, 0));
+            var palm = matrix.transformPosition(new Vector3f(0, 5.5f / 16, 0));
+            if (fingers.y < 0.5f || backOfHand.z > -0.7f || (left ? thumb.x >= 0 : thumb.x <= 0)) {
+                throw new AssertionError("Third-person gauntlet points away from its arm for left=" + left);
+            }
+            if (Math.abs(palm.x) > 0.01f || Math.abs(palm.z) > 0.01f || palm.y < 0.5f || palm.y > 0.6f) {
+                throw new AssertionError("Third-person gauntlet palm outside wrist: " + palm);
+            }
+        }
+        System.out.println("Third-person gauntlet aligned at the wrist for both arms");
     }
 
     private static String read(ZipFile jar, String path) throws Exception {
