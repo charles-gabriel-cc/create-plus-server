@@ -8,39 +8,32 @@
 	}
 	id: "20D92E649FC99D14"
 	images: [ ]
-	order_index: 2
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [ "329F874B7F63B35F" ]
+			dependencies: ["329F874B7F63B35F"]
 			icon: {
 				id: "create:blaze_burner"
 			}
 			id: "372BC7A8F987A244"
-			rewards: [
-				{
-					id: "54081466ED30268F"
-					type: "xp"
-					xp: 65
-				}
-			]
+			rewards: [{
+				id: "54081466ED30268F"
+				type: "xp"
+				xp: 65
+			}]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "456119F0FF0C9162"
-					item: {
-						count: 1
-						id: "create:blaze_burner"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "456119F0FF0C9162"
+				item: { count: 1, id: "create:blaze_burner" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "372BC7A8F987A244" ]
+			dependencies: ["372BC7A8F987A244"]
 			icon: {
 				id: "create:brass_ingot"
 			}
@@ -63,79 +56,60 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					count: 8L
-					id: "49F02E68E95E799E"
-					item: {
-						count: 1
-						id: "create:brass_ingot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "49F02E68E95E799E"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "399ADAE63BCD1A99" ]
+			dependencies: ["399ADAE63BCD1A99"]
 			icon: {
 				id: "create:precision_mechanism"
 			}
 			id: "3D392D8543B0DE7F"
-			rewards: [
-				{
-					id: "5A9015B8F7FBEFFC"
-					type: "xp"
-					xp: 85
-				}
-			]
+			rewards: [{
+				id: "5A9015B8F7FBEFFC"
+				type: "xp"
+				xp: 85
+			}]
 			shape: "hexagon"
 			size: 1.25d
-			tasks: [
-				{
-					id: "49C88116CCB49BA8"
-					item: {
-						count: 1
-						id: "create:precision_mechanism"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "49C88116CCB49BA8"
+				item: { count: 1, id: "create:precision_mechanism" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "399ADAE63BCD1A99" ]
+			dependencies: ["399ADAE63BCD1A99"]
 			icon: {
 				id: "create:steam_engine"
 			}
 			id: "36906318E58384DA"
 			optional: true
-			rewards: [
-				{
-					id: "5DC58241147899C8"
-					type: "xp"
-					xp: 75
-				}
-			]
+			rewards: [{
+				id: "5DC58241147899C8"
+				type: "xp"
+				xp: 75
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "41FF11A601C10D94"
-					item: {
-						count: 1
-						id: "create:steam_engine"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "41FF11A601C10D94"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: -2.0d
 		}
 		{
-			dependencies: [ "3D392D8543B0DE7F" ]
+			dependencies: ["3D392D8543B0DE7F"]
 			icon: {
 				id: "create:packager"
 			}
@@ -158,50 +132,38 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "43E883EA3773E96A"
-					item: {
-						count: 1
-						id: "create:packager"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "43E883EA3773E96A"
+				item: { count: 1, id: "create:packager" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: -1.0d
 		}
 		{
-			dependencies: [ "3EBCD6AF371DB48D" ]
+			dependencies: ["3EBCD6AF371DB48D"]
 			icon: {
 				id: "create:stock_ticker"
 			}
 			id: "332FAEB70F8DC5C8"
 			optional: true
-			rewards: [
-				{
-					id: "5B73656F5327F5CB"
-					type: "xp"
-					xp: 85
-				}
-			]
+			rewards: [{
+				id: "5B73656F5327F5CB"
+				type: "xp"
+				xp: 85
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4ECA3C5A9A6F99D6"
-					item: {
-						count: 1
-						id: "create:stock_ticker"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4ECA3C5A9A6F99D6"
+				item: { count: 1, id: "create:stock_ticker" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: -1.0d
 		}
 		{
-			dependencies: [ "3D392D8543B0DE7F" ]
+			dependencies: ["3D392D8543B0DE7F"]
 			icon: {
 				id: "create:track"
 			}
@@ -225,22 +187,17 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					count: 16L
-					id: "44A4211819B9042D"
-					item: {
-						count: 1
-						id: "create:track"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "44A4211819B9042D"
+				item: { count: 1, id: "create:track" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 1.5d
 		}
 		{
-			dependencies: [ "3573C18380ED49F2" ]
+			dependencies: ["3573C18380ED49F2"]
 			icon: {
 				id: "create:track_station"
 			}
@@ -263,16 +220,11 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4060C1010AC64367"
-					item: {
-						count: 1
-						id: "create:track_station"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4060C1010AC64367"
+				item: { count: 1, id: "create:track_station" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 1.5d
 		}

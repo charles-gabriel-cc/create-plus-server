@@ -8,11 +8,11 @@
 	}
 	id: "2E35D8E3F04B38AF"
 	images: [ ]
-	order_index: 6
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [ "3EB3A4C619FB7563" ]
+			dependencies: ["3EB3A4C619FB7563"]
 			icon: {
 				id: "farmersdelight:cutting_board"
 			}
@@ -34,49 +34,37 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4F3FAAD4078B0C75"
-					item: {
-						count: 1
-						id: "farmersdelight:cutting_board"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4F3FAAD4078B0C75"
+				item: { count: 1, id: "farmersdelight:cutting_board" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "320DD687168CCA8C" ]
+			dependencies: ["320DD687168CCA8C"]
 			icon: {
 				id: "farmersdelight:stove"
 			}
 			id: "3E78C5A6FD4ABCF7"
-			rewards: [
-				{
-					id: "5559B6CADE8F14F7"
-					type: "xp"
-					xp: 40
-				}
-			]
+			rewards: [{
+				id: "5559B6CADE8F14F7"
+				type: "xp"
+				xp: 40
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "49D90355215F77DA"
-					item: {
-						count: 1
-						id: "farmersdelight:stove"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "49D90355215F77DA"
+				item: { count: 1, id: "farmersdelight:stove" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "3E78C5A6FD4ABCF7" ]
+			dependencies: ["3E78C5A6FD4ABCF7"]
 			icon: {
 				id: "farmersdelight:cooking_pot"
 			}
@@ -99,74 +87,55 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "47BC5BA1CB4FF58A"
-					item: {
-						count: 1
-						id: "farmersdelight:cooking_pot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "47BC5BA1CB4FF58A"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "320DD687168CCA8C" ]
+			dependencies: ["320DD687168CCA8C"]
 			icon: {
 				id: "farmersdelight:organic_compost"
 			}
 			id: "350C9FBEC2A0A39D"
 			optional: true
-			rewards: [
-				{
-					id: "589834DE28579DB1"
-					type: "xp"
-					xp: 45
-				}
-			]
+			rewards: [{
+				id: "589834DE28579DB1"
+				type: "xp"
+				xp: 45
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "47750FFA1B7E0B84"
-					item: {
-						count: 1
-						id: "farmersdelight:organic_compost"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "47750FFA1B7E0B84"
+				item: { count: 1, id: "farmersdelight:organic_compost" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 2.0d
 		}
 		{
-			dependencies: [ "34A61285C6437D07" ]
+			dependencies: ["34A61285C6437D07"]
 			icon: {
 				id: "farmersdelight:beef_stew"
 			}
 			id: "3C7DE2F1B840CDD0"
 			optional: true
-			rewards: [
-				{
-					id: "5A5EC37CC8037757"
-					type: "xp"
-					xp: 60
-				}
-			]
+			rewards: [{
+				id: "5A5EC37CC8037757"
+				type: "xp"
+				xp: 60
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4436D79D9A7A464E"
-					item: {
-						count: 1
-						id: "farmersdelight:beef_stew"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4436D79D9A7A464E"
+				item: { count: 1, id: "farmersdelight:beef_stew" }
+				type: "item"
+			}]
 			x: 7.5d
 			y: 0.0d
 		}

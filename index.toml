@@ -1734,55 +1734,55 @@ hash = "27d381216ff17f42eb7b3792c782d4291560d9223d827037e9e5c8dc893842e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_guia_rapido.snbt"
-hash = "f84649a17ee53945f0584dc37483d5462fb03f133c0904953cf3c41c5acf889f"
+hash = "6ae641fefa91e4cb1dd0ff88a88f6278fa8b7363df8e309aca7b0b57454099d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_create_basico.snbt"
-hash = "74655a18256dc90faded6f331212793dcd0747f1f6c8cf39dff79a8315fd0b9a"
+hash = "629a8cf7ea3b9289e0c37a9aee145d0ecacc04d13fbac0f33f2bdb39ef363b84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_latao_logistica_trens.snbt"
-hash = "1ac87d66f802c70360069a13c4434912971b502effa67998b12df4259bb82308"
+hash = "3ec3fbcc613a9891dcf7116d3097e8d5e68c6471989c306e5ca7989d88c32deb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_energia_pesada.snbt"
-hash = "12b3075eb99ecba85573e92096bc1dc5ed01e57f04240a729b8386e3ad8145fb"
+hash = "f36fbb1ccc8718c351ed6cbcf494c3a5a69cda3d06d52da67c7a016b627a0f94"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/05_veiculos_ar_e_mar.snbt"
-hash = "674335a9f57d3eed88cc9fb0effcc77c3e0d000f697235e1ce3852f56415c5e1"
+hash = "1c7ae14c8a946761c0346446df903b6b9500d33c0d1aa515f39056d2029b12c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06_artilharia_e_radares.snbt"
-hash = "b14ac56cb93c143d39ae5db768f79aba069c0f899d1e1bd58c7227810e33534f"
+hash = "e7063b9cce40d11b78f128c0ff40bcca497a3bfa33e459f93472ad1eeed12012"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/07_cozinha_e_fazendas.snbt"
-hash = "7cd777c840cb8927656d615b290faf3e17600c2bd7083af63eae476db740ff04"
+hash = "5cc6d9b1c082eb60a11b1b0313a735ea40d717cac45e50db19f178e03a9be132"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/08_economia_e_lojas.snbt"
-hash = "bf96f363815fc08232ce772c65725dc83ef60c79b55e3450f72c54105840a4c2"
+hash = "c452d6888797b7ee97ec2b71ba537c813c71244e77d19985d52093be498b3765"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/09_construcao_e_decoracao.snbt"
-hash = "3d6eb253fe3ac3e12e22d43e33ace6fefa5f80cf6479c46271928a3f2e618758"
+hash = "bae47b77940b7a098d55578a0d84efbe27b631d98319ad81f16cdb9546877945"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/10_encantamentos_industriais.snbt"
-hash = "18e646c990c0c60e7944da6f0e451420369f209a3d351ed1f15d41a2b10138d6"
+hash = "c80a6540776e2061bf1414a6744be320d184eeeb71970f9c517027f8ba2e66c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/11_create_lanterns.snbt"
-hash = "46a7d6c7e0f228bcba11f5cea64640523bd35e194920cf4f2b11441f900a53f0"
+hash = "699ffc0b25a3b9a6d9dd57a107f76874a4d4b3b2df2dbb200f7350ae639ce94a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/12_exploracao_e_chefes.snbt"
-hash = "ba964d30ac142edca50e5c587463569fe0b052383919158af21534d546e6ddb8"
+hash = "a5c3e8be42b59905724412794e6c9233000ba99502e1d4bb87152eb3e2beac4a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "5c6af00b8b5f814954bd82b6f92d9f0c2c05ef03993948a5700a778cd4ce9366"
+hash = "14a0b2f2528d39f6e7c330c97626092aba9ebd08d64d9ebe9aaab51f32ba134f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -2326,7 +2326,7 @@ hash = "5acf3ff77b4420677b5923071f303facaba7a9273a346284a667a275df325146"
 
 [[files]]
 file = "config/smartblockplacement.properties"
-hash = "d997457b4a0edb70adef89d5981f4dca1c70914da702879f6c8795ce83bbc8b8"
+hash = "85770db2aba4cafd44a5f806f1dc3f693694a0275d1578d07a9766d25be1759d"
 
 [[files]]
 file = "config/smarterfarmers-common.toml"
@@ -3022,6 +3022,10 @@ hash = "2472d82d807a2592b1c0e8adc9a3814abc67607ac854be4763a63230b2f89247"
 [[files]]
 file = "mods/createplus-harness-recipes-1.0.0.jar"
 hash = "09fc7c9337eff40d2af1a548998adbf29d3964793f3c65d8f0960ad1525e661b"
+
+[[files]]
+file = "mods/createplus-infinity-1.0.0.jar"
+hash = "4a3b95ab51683da48d8055614a12bb0ec9e4ab92cb6998eaa73de10149a700a8"
 
 [[files]]
 file = "mods/createplus-keybind-defaults-1.0.0.jar"

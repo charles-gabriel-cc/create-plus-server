@@ -34,17 +34,15 @@
 			]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [
-				{
-					id: "462BB9BD52219938"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "462BB9BD52219938"
+				type: "checkmark"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "309E9C99266E0F23" ]
+			dependencies: ["309E9C99266E0F23"]
 			icon: {
 				id: "minecraft:compass"
 			}
@@ -67,17 +65,15 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4ECF1B41EEAC57EC"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "4ECF1B41EEAC57EC"
+				type: "checkmark"
+			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "323A8E93D793A9B1" ]
+			dependencies: ["323A8E93D793A9B1"]
 			icon: {
 				id: "create:goggles"
 			}
@@ -100,17 +96,15 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "475A2945E8CFCACA"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "475A2945E8CFCACA"
+				type: "checkmark"
+			}]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "32B6E732D0CB8505" ]
+			dependencies: ["32B6E732D0CB8505"]
 			icon: {
 				id: "minecraft:spyglass"
 			}
@@ -133,17 +127,15 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4CC49BB6DA135AD4"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "4CC49BB6DA135AD4"
+				type: "checkmark"
+			}]
 			x: 6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "37EAF6A47CE672EB" ]
+			dependencies: ["37EAF6A47CE672EB"]
 			icon: {
 				id: "sophisticatedbackpacks:backpack"
 			}
@@ -166,21 +158,16 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "47EB03472AD2D6B9"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:backpack"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "47EB03472AD2D6B9"
+				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "3186689D4375ACF5" ]
+			dependencies: ["3186689D4375ACF5"]
 			icon: {
 				id: "minecraft:iron_ingot"
 			}
@@ -203,74 +190,55 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					id: "474F53DA37D34534"
-					item: {
-						count: 1
-						id: "minecraft:iron_ingot"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "474F53DA37D34534"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
 			x: 10.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "3186689D4375ACF5" ]
+			dependencies: ["3186689D4375ACF5"]
 			icon: {
 				id: "sophisticatedbackpacks:iron_backpack"
 			}
 			id: "3B0F6F1196928E90"
 			optional: true
-			rewards: [
-				{
-					id: "54AAECF36B640A5C"
-					type: "xp"
-					xp: 45
-				}
-			]
+			rewards: [{
+				id: "54AAECF36B640A5C"
+				type: "xp"
+				xp: 45
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4A3DAFC3CBB5DBB0"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:iron_backpack"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4A3DAFC3CBB5DBB0"
+				item: { count: 1, id: "sophisticatedbackpacks:iron_backpack" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: 2.0d
 		}
 		{
-			dependencies: [ "3186689D4375ACF5" ]
+			dependencies: ["3186689D4375ACF5"]
 			icon: {
 				id: "sophisticatedbackpacks:pickup_upgrade"
 			}
 			id: "38D708F3E8EC670E"
 			optional: true
-			rewards: [
-				{
-					id: "56DC44E77CA19BFD"
-					type: "xp"
-					xp: 45
-				}
-			]
+			rewards: [{
+				id: "56DC44E77CA19BFD"
+				type: "xp"
+				xp: 45
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4769483A68431DEE"
-					item: {
-						count: 1
-						id: "sophisticatedbackpacks:pickup_upgrade"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4769483A68431DEE"
+				item: { count: 1, id: "sophisticatedbackpacks:pickup_upgrade" }
+				type: "item"
+			}]
 			x: 9.0d
 			y: 2.0d
 		}

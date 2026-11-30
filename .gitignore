@@ -16,6 +16,7 @@
 !/docs/
 /docs/*
 !/docs/MODS_PLANEJADOS.md
+!/docs/PLANO_JOIAS_DO_INFINITO.md
 !/sincronizar-github.bat
 !/packwiz-installer-bootstrap.jar
 !/atualizar-mods.bat

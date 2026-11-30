@@ -8,7 +8,7 @@
 	}
 	id: "2B12840514F8295A"
 	images: [ ]
-	order_index: 1
+	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
@@ -34,22 +34,17 @@
 			]
 			shape: "hexagon"
 			size: 1.3d
-			tasks: [
-				{
-					count: 8L
-					id: "499F98A048BF7B65"
-					item: {
-						count: 1
-						id: "create:andesite_alloy"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "499F98A048BF7B65"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "3E21B88C2B6DCA05" ]
+			dependencies: ["3E21B88C2B6DCA05"]
 			icon: {
 				id: "create:wrench"
 			}
@@ -71,21 +66,16 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4E9389AE8296EBB4"
-					item: {
-						count: 1
-						id: "create:wrench"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4E9389AE8296EBB4"
+				item: { count: 1, id: "create:wrench" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: -1.5d
 		}
 		{
-			dependencies: [ "3E21B88C2B6DCA05" ]
+			dependencies: ["3E21B88C2B6DCA05"]
 			icon: {
 				id: "create:water_wheel"
 			}
@@ -108,21 +98,16 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "460B8C6958063B77"
-					item: {
-						count: 1
-						id: "create:water_wheel"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "460B8C6958063B77"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 0.5d
 		}
 		{
-			dependencies: [ "3CDF50862AD6CA39" ]
+			dependencies: ["3CDF50862AD6CA39"]
 			icon: {
 				id: "create:mechanical_press"
 			}
@@ -145,21 +130,16 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4C4B27263FA8D228"
-					item: {
-						count: 1
-						id: "create:mechanical_press"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4C4B27263FA8D228"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
 			x: 4.5d
 			y: 0.5d
 		}
 		{
-			dependencies: [ "3B73728DB3CA8972" ]
+			dependencies: ["3B73728DB3CA8972"]
 			icon: {
 				id: "create:mechanical_mixer"
 			}
@@ -181,21 +161,16 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4D927F7EC621B1B9"
-					item: {
-						count: 1
-						id: "create:mechanical_mixer"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4D927F7EC621B1B9"
+				item: { count: 1, id: "create:mechanical_mixer" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: 0.5d
 		}
 		{
-			dependencies: [ "3CDF50862AD6CA39" ]
+			dependencies: ["3CDF50862AD6CA39"]
 			icon: {
 				id: "create:belt_connector"
 			}
@@ -219,45 +194,33 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4ADC179A89850150"
-					item: {
-						count: 1
-						id: "create:belt_connector"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4ADC179A89850150"
+				item: { count: 1, id: "create:belt_connector" }
+				type: "item"
+			}]
 			x: 4.5d
 			y: 2.5d
 		}
 		{
-			dependencies: [ "3B73728DB3CA8972" ]
+			dependencies: ["3B73728DB3CA8972"]
 			icon: {
 				id: "create:mechanical_saw"
 			}
 			id: "372A9C4118B48C44"
 			optional: true
-			rewards: [
-				{
-					id: "56B78B1B8742297B"
-					type: "xp"
-					xp: 50
-				}
-			]
+			rewards: [{
+				id: "56B78B1B8742297B"
+				type: "xp"
+				xp: 50
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "480D6AA05F886AD2"
-					item: {
-						count: 1
-						id: "create:mechanical_saw"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "480D6AA05F886AD2"
+				item: { count: 1, id: "create:mechanical_saw" }
+				type: "item"
+			}]
 			x: 7.0d
 			y: 2.5d
 		}

@@ -8,11 +8,11 @@
 	}
 	id: "2555D900D8625F6E"
 	images: [ ]
-	order_index: 8
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [ "3EB3A4C619FB7563" ]
+			dependencies: ["3EB3A4C619FB7563"]
 			icon: {
 				id: "copycats:copycat_block"
 			}
@@ -36,74 +36,55 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4D03866BCED1455C"
-					item: {
-						count: 1
-						id: "copycats:copycat_block"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4D03866BCED1455C"
+				item: { count: 1, id: "copycats:copycat_block" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "3EB3A4C619FB7563" ]
+			dependencies: ["3EB3A4C619FB7563"]
 			icon: {
 				id: "another_furniture:oak_chair"
 			}
 			id: "3EA7DF89ABC95568"
 			optional: true
-			rewards: [
-				{
-					id: "537A8A9C60E54B91"
-					type: "xp"
-					xp: 35
-				}
-			]
+			rewards: [{
+				id: "537A8A9C60E54B91"
+				type: "xp"
+				xp: 35
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4D5062783F280204"
-					item: {
-						count: 1
-						id: "another_furniture:oak_chair"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4D5062783F280204"
+				item: { count: 1, id: "another_furniture:oak_chair" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "3EB3A4C619FB7563" ]
+			dependencies: ["3EB3A4C619FB7563"]
 			icon: {
 				id: "supplementaries:globe"
 			}
 			id: "33A01C01B5DC98C6"
 			optional: true
-			rewards: [
-				{
-					id: "54D2B1B661C9FCE2"
-					type: "xp"
-					xp: 40
-				}
-			]
+			rewards: [{
+				id: "54D2B1B661C9FCE2"
+				type: "xp"
+				xp: 40
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "4B66A8BE0DD13DD9"
-					item: {
-						count: 1
-						id: "supplementaries:globe"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4B66A8BE0DD13DD9"
+				item: { count: 1, id: "supplementaries:globe" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
