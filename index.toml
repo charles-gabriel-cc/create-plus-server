@@ -970,7 +970,7 @@ hash = "84fb94d093a477f2a32993eb47417ae34ce9516a0fee0349af873dffd9f058a8"
 
 [[files]]
 file = "config/createlanterns-server.toml"
-hash = "09a3a5b95151159a33731fe9f38ebfe9717e25c1f8503e245480155469189c07"
+hash = "2007d5f41439de2f56df2b5192ea2e21238c75ef1b17c311ca86506a547b0955"
 
 [[files]]
 file = "config/createlanterns/recipes/README.md"
