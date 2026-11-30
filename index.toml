@@ -130,7 +130,7 @@ hash = "496e0dc3aae66369be68a810f9bb3a24c84c335aad2157d595a6bdb9e49765b0"
 
 [[files]]
 file = "config/alexscaves-general.toml"
-hash = "e76efb453c522d9a1659d34e43e6089449f81b3ea1c65d74559c0f4b2490b35a"
+hash = "4d019d55412c5db22c45836efce0d84d7d403d76f2d567939807be15e8e55ee7"
 
 [[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"

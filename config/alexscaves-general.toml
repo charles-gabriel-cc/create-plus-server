@@ -16,7 +16,7 @@
 	# Range: 0.0 ~ 1.0
 	cave_biome_spacing_randomness = 0.45
 	#Whether to warn users when a server starts if an incompatible generation mod is detected.
-	warn_generation_incompatibility = true
+	warn_generation_incompatibility = false
 
 [mob-spawning]
 	#Cave Creatures (All dinosaurs, raycats, etc) spawn at this frequency. Their cap is calculated by multiplying this number with the default mob cap for surface animals.
