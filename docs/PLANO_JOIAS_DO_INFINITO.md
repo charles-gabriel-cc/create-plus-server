@@ -67,7 +67,9 @@ Configurável em `config/createplus_infinity-server.toml`:
 
 ## 5. Visual 3D e animações
 
-**Roda de habilidades.** Pressione **J** segurando uma joia ou a manopla. Uma joia avulsa abre suas três habilidades. A manopla abre primeiro a roda de joias, incluindo o Estalo, e depois as habilidades da joia escolhida. Use o mouse ou as teclas **1–7**. O botão direito volta à roda de joias enquanto o menu está aberto. Depois da seleção, o clique direito no jogo ativa a habilidade. A última escolha de cada joia é guardada no item.
+**Encaixar e retirar módulos.** A manopla começa vazia, inclusive nas versões que ainda não guardavam módulos. Segure a manopla em uma mão e a joia na outra. Use **Shift + clique direito** para encaixar. A joia fica guardada na manopla, com seus dados originais. Para recuperar a joia, abra a roda, escolha a joia e selecione **Retirar**. A outra mão recebe a joia se estiver livre. Caso contrário, é preciso ter espaço no inventário.
+
+**Roda de habilidades.** Pressione **J** segurando uma joia ou a manopla. Uma joia avulsa abre suas três habilidades. A manopla abre a roda com as joias instaladas e libera o Estalo quando todos os seis encaixes estão ocupados. Na segunda roda, escolha a habilidade da joia. O botão direito volta à roda de joias enquanto o menu está aberto. Depois da seleção, o clique direito no jogo ativa a habilidade. A última escolha de cada joia é guardada no item.
 
 | Joia | Habilidades |
 |---|---|
@@ -78,18 +80,17 @@ Configurável em `config/createplus_infinity-server.toml`:
 | Alma | Dreno, Restaurar, Proteção |
 | Mente | Controle, Levitar, Revelar |
 
-
 A manopla e as joias usam o TACZ 1.2.0-hotfix em primeira pessoa, incluindo os ossos que posicionam a mão do jogador e movimentam a câmera. O GeckoLib 4.9.5 renderiza os itens no inventário, no chão e em terceira pessoa. Os dois mods estão no Packwiz.
 
 Os projetos editáveis da manopla e das joias ficam em `scripts/infinity-stones/blockbench/`. Ao exportar do Blockbench, use geometria e animação Bedrock (.geo.json e .animation.json). A joia usa um modelo com seis variações de textura e seis clipes de ativação. Para compilar e conferir se o TACZ lê os clipes do JAR, rode `python scripts/infinity-stones/build.py --check`.
 
 * **Já implementado (`v1.0.0`):**
-  * Modelo 3D articulado da Manopla (punho dourado + 5 dedos articulados + 6 Joias 3D) e das 6 Joias facetadas com shards orbitando.
+  * Manopla articulada com punho de bronze e ouro, placas dos dedos e seis encaixes separados. Cada joia entra e sai com seu próprio clipe no TACZ.
   * Camada emissiva (`AutoGlowingGeoLayer` + `_glowmask.png`).
   * Animações por keyframes: `idle`, `switch_stone`, `cast_fist`, `snap` e `cast` das Joias.
   * Efeitos 3D emissivos únicos por Joia (portal com rachaduras, feixe em dupla hélice, relógio místico na cúpula, 18 fragmentos rubi de Éter, fluxos senoidais da Alma, mandala hexagonal da Mente e supernova de 6 anéis coloridos no Estalo).
 * **Melhorias planejadas:**
-  * Refinar os modelos `.geo.json` no Blockbench (se quiser ainda mais detalhe geométrico) e destacar o brilho **apenas da Joia ativa** na Manopla.
+  * Destacar o brilho da joia ativa na manopla.
   * Modelo 3D animado do **Pedestal Cósmico** (com a Joia encaixada levitando e girando acima dele).
   * Sons customizados `.ogg` para o Estalo, abertura de portal e troca de Joia.
 

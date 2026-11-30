@@ -1,5 +1,6 @@
 package com.createplus.infinity.client;
 
+import com.createplus.infinity.GauntletSockets;
 import com.createplus.infinity.InfinityGauntletItem;
 import com.createplus.infinity.InfinityNetwork;
 import com.createplus.infinity.InfinityNetwork.CycleGauntletPayload;
@@ -97,11 +98,11 @@ public final class InfinityClient {
             if (WHEEL_KEY.consumeClick() && !mc.player.isSpectator()) {
                 InteractionHand hand = InteractionHand.MAIN_HAND;
                 ItemStack stack = mc.player.getItemInHand(hand);
-                if (StoneAbility.forItem(stack) == null) {
+                if (!(stack.getItem() instanceof InfinityGauntletItem) && StoneAbility.forItem(stack) == null) {
                     hand = InteractionHand.OFF_HAND;
                     stack = mc.player.getItemInHand(hand);
                 }
-                if (StoneAbility.forItem(stack) != null) {
+                if (stack.getItem() instanceof InfinityGauntletItem || StoneAbility.forItem(stack) != null) {
                     mc.setScreen(new RelicWheelScreen(hand, stack));
                     return;
                 }
@@ -194,7 +195,12 @@ public final class InfinityClient {
             return;
         }
         StoneType active = InfinityGauntletItem.getActiveStone(gauntlet);
-        StoneType[] all = StoneType.values();
+        if (active == null) {
+            gg.drawCenteredString(mc.font, "Manopla vazia  [" + WHEEL_KEY.getTranslatedKeyMessage().getString() + "]",
+                gg.guiWidth() / 2, gg.guiHeight() - 54, 0xFFFFD54F);
+            return;
+        }
+        StoneType[] all = GauntletSockets.available(GauntletSockets.installedMask(gauntlet)).toArray(StoneType[]::new);
         int boxSize = 14;
         int gap = 5;
         int totalW = all.length * boxSize + (all.length - 1) * gap;

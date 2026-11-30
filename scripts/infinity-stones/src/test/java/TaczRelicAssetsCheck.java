@@ -3,8 +3,10 @@ import com.google.gson.JsonObject;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import net.minecraft.client.renderer.block.model.ItemTransform;
+import net.minecraft.nbt.CompoundTag;
 import org.joml.Vector3f;
 import com.tacz.guns.api.client.animation.Animations;
+import com.tacz.guns.api.client.animation.ObjectAnimationChannel.ChannelType;
 import com.tacz.guns.client.model.BedrockAnimatedModel;
 import com.tacz.guns.client.resource.pojo.animation.bedrock.AnimationKeyframes;
 import com.tacz.guns.client.resource.pojo.animation.bedrock.BedrockAnimationFile;
@@ -25,6 +27,7 @@ class TaczRelicAssetsCheck {
             .registerTypeAdapter(AnimationKeyframes.class, new AnimationKeyframesSerializer())
             .create();
         checkAbilityCatalog();
+        checkSocketRules();
         checkFirstPersonPlacement();
         try (var jar = new ZipFile(Path.of(args[0]).toFile())) {
             checkThirdPersonPlacement(jar, gson);
@@ -54,6 +57,48 @@ class TaczRelicAssetsCheck {
             if (resolve.invoke(null, stone, "unknown") != null) throw new AssertionError("Unknown ability accepted");
         }
         System.out.println("Ability catalog verified for all six stones and Snap");
+    }
+
+    private static void checkSocketRules() throws Exception {
+        var stoneType = Class.forName("com.createplus.infinity.StoneType");
+        var sockets = Class.forName("com.createplus.infinity.GauntletSockets");
+        var mask = sockets.getMethod("installedMask", CompoundTag.class);
+        var available = sockets.getMethod("available", int.class);
+        var active = sockets.getMethod("active", int.class, int.class);
+        var legacy = new CompoundTag();
+        legacy.putInt("ActiveStone", 6);
+        if (!available.invoke(null, mask.invoke(null, legacy)).equals(java.util.List.of())) {
+            throw new AssertionError("A legacy gauntlet without actual gems unlocked a power");
+        }
+
+        var gems = new CompoundTag();
+        var stash = new CompoundTag();
+        stash.putString("id", "createplus_infinity:power_stone");
+        stash.putInt("count", 1);
+        gems.put("power", stash);
+        legacy.put("Sockets", gems);
+        var stones = stoneType.getEnumConstants();
+        if (!available.invoke(null, mask.invoke(null, legacy)).equals(java.util.List.of(stones[1]))) {
+            throw new AssertionError("A single module must expose only its own stone");
+        }
+        var invalid = new CompoundTag();
+        invalid.putString("id", "minecraft:stick");
+        invalid.putInt("count", 1);
+        gems.put("mind", invalid);
+        if (!available.invoke(null, mask.invoke(null, legacy)).equals(java.util.List.of(stones[1]))) {
+            throw new AssertionError("An unrelated saved item must not unlock a socket");
+        }
+        if (active.invoke(null, 2, 6) != stones[1] || active.invoke(null, 0, 6) != null) {
+            throw new AssertionError("The selected power needs to track currently installed stones");
+        }
+        if (((java.util.List<?>) available.invoke(null, 63)).size() != 7
+            || ((java.util.List<?>) available.invoke(null, 31)).contains(stones[6])) {
+            throw new AssertionError("Snap must require all six installed gems");
+        }
+        if (available.invoke(null, 64).equals(java.util.List.of(stones[6]))) {
+            throw new AssertionError("A stray Snap bit must not create a socket or unlock Snap");
+        }
+        System.out.println("Socket availability, legacy empty state and Snap gating verified");
     }
 
     private static void checkFirstPersonPlacement() throws Exception {
@@ -127,6 +172,22 @@ class TaczRelicAssetsCheck {
             Set<String> clips = new HashSet<>();
             for (var animation : Animations.createAnimationFromBedrock(gson.fromJson(json, BedrockAnimationFile.class))) {
                 clips.add(animation.name);
+                if (animation.name.startsWith("install_") || animation.name.startsWith("remove_")) {
+                    boolean installs = animation.name.startsWith("install_");
+                    String gem = animation.name.substring(installs ? 8 : 7);
+                    var motion = animation.getChannels().get("stone_" + gem).stream()
+                        .filter(channel -> channel.type == ChannelType.TRANSLATION).findFirst().orElseThrow();
+                    var first = motion.getResult(0);
+                    var last = motion.getResult(animation.getMaxEndTimeS());
+                    float[] seated = installs ? last : first;
+                    float[] free = installs ? first : last;
+                    if (new Vector3f(seated).length() > 0.01f || new Vector3f(free).length() < 0.3f) {
+                        throw new AssertionError("Gem must travel between the other hand and the socket: " + animation.name);
+                    }
+                    if (model.getNode("fit_hand_" + gem) == null || model.getNode("socket_" + gem) == null) {
+                        throw new AssertionError("Fitting rig needs a separate hand and socket for " + gem);
+                    }
+                }
                 animation.applyAnimationListeners(model);
                 model.cleanAnimationTransform();
                 model.cleanCameraAnimationTransform();
@@ -142,6 +203,13 @@ class TaczRelicAssetsCheck {
                 ? Set.of("idle", "switch_stone", "cast_fist", "snap")
                 : Set.of("idle", "cast_space", "cast_power", "cast_time", "cast_reality", "cast_soul", "cast_mind");
             if (!clips.containsAll(required)) throw new AssertionError("Missing clips: " + clips + " expected " + required);
+            if (name.equals("infinity_gauntlet")) {
+                for (var gem : new String[]{"space", "power", "time", "reality", "soul", "mind"}) {
+                    if (!clips.contains("install_" + gem) || !clips.contains("remove_" + gem)) {
+                        throw new AssertionError("Missing TACZ install or removal clip for " + gem);
+                    }
+                }
+            }
             if (model.getNode("hand_anchor") == null) throw new AssertionError(name + " missing player arm anchor");
             System.out.println(name + " TACZ loaded " + clips.size() + " clips");
         }

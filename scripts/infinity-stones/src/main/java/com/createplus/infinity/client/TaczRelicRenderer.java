@@ -1,15 +1,18 @@
 package com.createplus.infinity.client;
 
+import com.createplus.infinity.GauntletSockets;
 import com.createplus.infinity.InfinityGauntletItem;
 import com.createplus.infinity.InfinityMod;
 import com.createplus.infinity.InfinityNetwork.RelicAnimationPayload;
 import com.createplus.infinity.InfinityStoneItem;
+import com.createplus.infinity.StoneType;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import com.tacz.guns.api.client.animation.Animations;
 import com.tacz.guns.api.client.animation.ObjectAnimation;
 import com.tacz.guns.api.client.animation.ObjectAnimationRunner;
 import com.tacz.guns.client.model.BedrockAnimatedModel;
+import com.tacz.guns.client.model.IFunctionalRenderer;
 import com.tacz.guns.client.model.functional.LeftHandRender;
 import com.tacz.guns.client.model.functional.RightHandRender;
 import com.tacz.guns.client.resource.ClientAssetsManager;
@@ -71,11 +74,22 @@ final class TaczRelicRenderer {
         if (player == null) {
             return;
         }
+        InteractionHand opposite = event.getHand() == InteractionHand.MAIN_HAND
+            ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND;
+        HeldRelic otherRelic = HANDS.get(opposite);
+        if (otherRelic != null && otherRelic.fitting != null
+            && player.getItemInHand(opposite).getItem() == otherRelic.item) {
+            event.setCanceled(true);
+            return;
+        }
         HeldRelic relic = hand(event.getHand(), player, event.getItemStack());
         if (relic == null || relic.model == null) {
             return;
         }
         relic.update();
+        if (relic.gauntlet) {
+            relic.model.updateSockets(GauntletSockets.installedMask(event.getItemStack()), relic.fitting);
+        }
         event.setCanceled(true);
 
         boolean right = relic.arm == HumanoidArm.RIGHT;
@@ -154,11 +168,29 @@ final class TaczRelicRenderer {
 
     private static final class HandModel extends BedrockAnimatedModel {
         private boolean renderHand;
+        private StoneType fitting;
 
         HandModel(BedrockModelPOJO model, HumanoidArm arm) {
             super(model, BedrockVersion.NEW);
-            setFunctionalRenderer("hand_anchor", bone -> arm == HumanoidArm.RIGHT
-                ? new RightHandRender(this) : new LeftHandRender(this));
+            IFunctionalRenderer heldArm = arm == HumanoidArm.RIGHT ? new RightHandRender(this) : new LeftHandRender(this);
+            IFunctionalRenderer freeArm = arm == HumanoidArm.RIGHT ? new LeftHandRender(this) : new RightHandRender(this);
+            setFunctionalRenderer("hand_anchor", bone -> heldArm);
+            for (StoneType stone : GauntletSockets.GEMS) {
+                if (getNode(GauntletSockets.installHandBone(stone)) != null) {
+                    setFunctionalRenderer(GauntletSockets.installHandBone(stone), bone ->
+                        fitting == stone && renderHand ? freeArm : null);
+                }
+            }
+        }
+
+        void updateSockets(int installed, StoneType animatedGem) {
+            fitting = animatedGem;
+            for (StoneType stone : GauntletSockets.GEMS) {
+                var gem = getNode(GauntletSockets.gemBone(stone));
+                if (gem != null) {
+                    gem.visible = GauntletSockets.allows(installed, stone) || fitting == stone;
+                }
+            }
         }
 
         @Override
@@ -176,6 +208,7 @@ final class TaczRelicRenderer {
         final Map<String, ObjectAnimation> clips = new HashMap<>();
         HandModel model;
         ObjectAnimationRunner runner;
+        StoneType fitting;
 
         HeldRelic(Item item, HumanoidArm arm) {
             this.item = item;
@@ -206,6 +239,7 @@ final class TaczRelicRenderer {
         }
 
         void play(String clip) {
+            fitting = GauntletSockets.fittingStone(clip);
             runner = new ObjectAnimationRunner(clips.get(clip));
             runner.run();
         }

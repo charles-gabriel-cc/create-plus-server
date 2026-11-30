@@ -678,7 +678,7 @@ public final class InfinityPowers {
             return false;
         }
         if (stack.getItem() instanceof InfinityGauntletItem) {
-            return true;
+            return GauntletSockets.allows(GauntletSockets.installedMask(stack), stone);
         }
         return stack.getItem() instanceof InfinityStoneItem stoneItem && stoneItem.stoneType() == stone;
     }

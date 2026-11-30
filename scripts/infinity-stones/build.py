@@ -79,9 +79,12 @@ def generate_gauntlet_textures(tex_dir: Path) -> None:
                 r, g, b = 108, 72, 20
             base[y * w + x] = (min(255, r), min(255, g), min(255, b), 255)
 
-    # Subtle glowing golden filigree veins on palm/cuff
+    # Forged bronze for the frame, polished gold for the rims and dark socket floors.
+    fill_rect(base, w, 12, 44, 20, 14, lambda x, y, rw, rh: (82 + x * 3, 51 + x * 2, 22 + x, 255))
+    fill_rect(base, w, 21, 47, 10, 9, lambda x, y, rw, rh: (47 + x * 2, 36 + x, 22 + y, 255))
+    fill_rect(base, w, 34, 43, 12, 10, lambda x, y, rw, rh: (221 + x * 3, 165 + x * 5, 64 + x * 4, 255))
     for x in range(26, 40):
-        glow[14 * w + x] = (255, 200, 70, 110)
+        glow[14 * w + x] = (255, 190, 62, 85)
 
     # 6 Stone UV regions at x=48..63
     stone_boxes = [

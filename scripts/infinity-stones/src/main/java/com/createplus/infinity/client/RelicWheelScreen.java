@@ -1,7 +1,8 @@
 package com.createplus.infinity.client;
 
+import com.createplus.infinity.GauntletSockets;
 import com.createplus.infinity.InfinityGauntletItem;
-import com.createplus.infinity.InfinityNetwork.SelectAbilityPayload;
+import com.createplus.infinity.InfinityNetwork.RelicWheelPayload;
 import com.createplus.infinity.StoneAbility;
 import com.createplus.infinity.StoneType;
 import com.mojang.blaze3d.systems.RenderSystem;
@@ -25,13 +26,13 @@ import org.lwjgl.glfw.GLFW;
 
 final class RelicWheelScreen extends Screen {
     private static final double TURN = Math.PI * 2.0;
-    private static final StoneType[] GEMS = StoneType.values();
     private static final String[] GEM_LABELS = {"Espaço", "Poder", "Tempo", "Realidade", "Alma", "Mente", "Estalo"};
 
     private final InteractionHand hand;
     private final ResourceLocation itemId;
     private final boolean gauntlet;
     private StoneType stone;
+    private List<StoneType> gems;
 
     RelicWheelScreen(InteractionHand hand, ItemStack stack) {
         super(Component.literal("Roda das Joias"));
@@ -39,6 +40,7 @@ final class RelicWheelScreen extends Screen {
         this.itemId = BuiltInRegistries.ITEM.getKey(stack.getItem());
         this.gauntlet = stack.getItem() instanceof InfinityGauntletItem;
         this.stone = gauntlet ? null : StoneAbility.forItem(stack);
+        this.gems = gauntlet ? GauntletSockets.available(GauntletSockets.installedMask(stack)) : List.of();
     }
 
     @Override
@@ -51,6 +53,13 @@ final class RelicWheelScreen extends Screen {
         if (minecraft.player == null || !minecraft.player.isAlive()
             || !BuiltInRegistries.ITEM.getKey(minecraft.player.getItemInHand(hand).getItem()).equals(itemId)) {
             onClose();
+            return;
+        }
+        if (gauntlet) {
+            gems = GauntletSockets.available(GauntletSockets.installedMask(minecraft.player.getItemInHand(hand)));
+            if (stone != null && !gems.contains(stone)) {
+                stone = null;
+            }
         }
     }
 
@@ -71,14 +80,18 @@ final class RelicWheelScreen extends Screen {
     }
 
     private int choices() {
-        return stone == null ? GEMS.length : StoneAbility.forStone(stone).size();
+        return stone == null ? gems.size() : StoneAbility.forStone(stone).size() + (canRemove() ? 1 : 0);
+    }
+
+    private boolean canRemove() {
+        return gauntlet && stone != null && stone != StoneType.SNAP;
     }
 
     private int at(double mouseX, double mouseY) {
         double dx = mouseX - centerX();
         double dy = mouseY - centerY();
         double distance = Math.hypot(dx, dy);
-        if (distance < innerRadius() || distance > radius()) {
+        if (choices() == 0 || distance < innerRadius() || distance > radius()) {
             return -1;
         }
         double angle = Math.atan2(dy, dx) + Math.PI * 0.5 + Math.PI / choices();
@@ -117,11 +130,12 @@ final class RelicWheelScreen extends Screen {
 
     private void choose(int index) {
         if (stone == null) {
-            stone = GEMS[index];
+            stone = gems.get(index);
             return;
         }
-        StoneAbility ability = StoneAbility.forStone(stone).get(index);
-        PacketDistributor.sendToServer(new SelectAbilityPayload(hand, itemId, stone.ordinal(), ability.name()));
+        List<StoneAbility> abilities = StoneAbility.forStone(stone);
+        String action = index < abilities.size() ? abilities.get(index).name() : RelicWheelPayload.REMOVE;
+        PacketDistributor.sendToServer(new RelicWheelPayload(hand, itemId, stone.ordinal(), action));
         onClose();
     }
 
@@ -132,6 +146,12 @@ final class RelicWheelScreen extends Screen {
         int cy = centerY();
         int outer = radius();
         int inner = innerRadius();
+        if (choices() == 0) {
+            gui.drawCenteredString(font, "Manopla vazia", cx, cy - 18, 0xFFF6F2E6);
+            gui.drawCenteredString(font, "Segure uma joia na outra mão.", cx, cy + 1, 0xFFE8EDF3);
+            gui.drawCenteredString(font, "Use Shift + clique direito para encaixar.", cx, cy + 15, 0xFFE8EDF3);
+            return;
+        }
         int selected = at(mouseX, mouseY);
         double span = TURN / choices();
         List<StoneAbility> abilities = stone == null ? List.of() : StoneAbility.forStone(stone);
@@ -147,7 +167,7 @@ final class RelicWheelScreen extends Screen {
         for (int i = 0; i < choices(); i++) {
             double angle = -Math.PI / 2.0 + span * i;
             double gap = choices() > 1 ? 0.022 : 0.0;
-            int color = (stone == null ? GEMS[i] : stone).colorRgb;
+            int color = (stone == null ? gems.get(i) : stone).colorRgb;
             int tint = (i == selected ? 0xC0000000 : 0x43000000) | color;
             ring(mesh, transform, cx, cy, inner + 1, outer, angle - span / 2 + gap, angle + span / 2 - gap, 0xF0131924);
             ring(mesh, transform, cx, cy, inner + 1, outer, angle - span / 2 + gap, angle + span / 2 - gap, tint);
@@ -163,7 +183,8 @@ final class RelicWheelScreen extends Screen {
             double labelRadius = inner + (outer - inner) * 0.58;
             int x = (int) Math.round(cx + Math.cos(middle) * labelRadius);
             int y = (int) Math.round(cy + Math.sin(middle) * labelRadius);
-            String label = stone == null ? GEM_LABELS[i] : abilities.get(i).label;
+            String label = stone == null ? GEM_LABELS[gems.get(i).ordinal()]
+                : i < abilities.size() ? abilities.get(i).label : "Retirar";
             int maxWidth = Math.max(40, outer - inner + 14);
             gui.drawCenteredString(font, font.plainSubstrByWidth(label, maxWidth), x, y - 4, 0xFFF8F9FB);
         }
@@ -171,9 +192,10 @@ final class RelicWheelScreen extends Screen {
         gui.drawCenteredString(font, stone == null ? "Escolha a joia" : stone.displayName,
             cx, Math.max(7, cy - outer - 17), 0xFFF6F2E6);
         if (selected >= 0 && stone != null) {
-            StoneAbility hovered = abilities.get(selected);
+            String description = selected < abilities.size() ? abilities.get(selected).description
+                : "Retira a joia da manopla e devolve ao inventário.";
             int y = cy + outer + 7;
-            for (var line : font.split(Component.literal(hovered.description), Math.max(90, width - 32))) {
+            for (var line : font.split(Component.literal(description), Math.max(90, width - 32))) {
                 gui.drawCenteredString(font, line, cx, y, 0xFFE8EDF3);
                 y += font.lineHeight;
             }

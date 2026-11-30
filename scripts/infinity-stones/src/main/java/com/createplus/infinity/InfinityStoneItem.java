@@ -84,6 +84,13 @@ public class InfinityStoneItem extends Item implements GeoItem {
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
+        InteractionHand otherHand = hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND;
+        if (player.isShiftKeyDown() && player.getItemInHand(otherHand).getItem() instanceof InfinityGauntletItem gauntlet) {
+            if (player instanceof ServerPlayer serverPlayer) {
+                gauntlet.installFromOtherHand(serverPlayer, otherHand);
+            }
+            return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+        }
         if (!level.isClientSide() && player instanceof ServerPlayer serverPlayer) {
             if (InfinityPowers.activate(serverPlayer, stoneType, StoneAbility.selected(stack, stoneType), player.isShiftKeyDown(), false)) {
                 long id = GeoItem.getOrAssignId(stack, serverPlayer.serverLevel());

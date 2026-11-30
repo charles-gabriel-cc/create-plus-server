@@ -127,19 +127,20 @@ public final class InfinityNetwork {
             new RelicAnimationPayload(hand, BuiltInRegistries.ITEM.getKey(stack.getItem()), clip));
     }
 
-    public record SelectAbilityPayload(InteractionHand hand, ResourceLocation itemId, int stoneIndex, String ability)
+    public record RelicWheelPayload(InteractionHand hand, ResourceLocation itemId, int stoneIndex, String ability)
         implements CustomPacketPayload {
-        public static final Type<SelectAbilityPayload> TYPE = new Type<>(
-            ResourceLocation.fromNamespaceAndPath(InfinityMod.MOD_ID, "select_ability")
+        public static final String REMOVE = "remove_stone";
+        public static final Type<RelicWheelPayload> TYPE = new Type<>(
+            ResourceLocation.fromNamespaceAndPath(InfinityMod.MOD_ID, "relic_wheel")
         );
 
-        public static final StreamCodec<ByteBuf, SelectAbilityPayload> STREAM_CODEC = StreamCodec.composite(
+        public static final StreamCodec<ByteBuf, RelicWheelPayload> STREAM_CODEC = StreamCodec.composite(
             ByteBufCodecs.BOOL.map(offHand -> offHand ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND,
-                hand -> hand == InteractionHand.OFF_HAND), SelectAbilityPayload::hand,
-            ResourceLocation.STREAM_CODEC, SelectAbilityPayload::itemId,
-            ByteBufCodecs.VAR_INT, SelectAbilityPayload::stoneIndex,
-            ByteBufCodecs.stringUtf8(32), SelectAbilityPayload::ability,
-            SelectAbilityPayload::new
+                hand -> hand == InteractionHand.OFF_HAND), RelicWheelPayload::hand,
+            ResourceLocation.STREAM_CODEC, RelicWheelPayload::itemId,
+            ByteBufCodecs.VAR_INT, RelicWheelPayload::stoneIndex,
+            ByteBufCodecs.stringUtf8(32), RelicWheelPayload::ability,
+            RelicWheelPayload::new
         );
 
         @Override
@@ -148,7 +149,7 @@ public final class InfinityNetwork {
         }
     }
 
-    private static void selectAbility(ServerPlayer player, SelectAbilityPayload payload) {
+    private static void selectAbility(ServerPlayer player, RelicWheelPayload payload) {
         StoneType[] stones = StoneType.values();
         if (player.isSpectator() || !player.isAlive() || payload.stoneIndex() < 0 || payload.stoneIndex() >= stones.length) {
             return;
@@ -159,7 +160,14 @@ public final class InfinityNetwork {
         }
         StoneType stone = stones[payload.stoneIndex()];
         boolean gauntlet = stack.getItem() instanceof InfinityGauntletItem;
-        if (!gauntlet && StoneAbility.forItem(stack) != stone) {
+        if (gauntlet ? !GauntletSockets.allows(GauntletSockets.installedMask(stack), stone)
+                     : StoneAbility.forItem(stack) != stone) {
+            return;
+        }
+        if (RelicWheelPayload.REMOVE.equals(payload.ability())) {
+            if (stack.getItem() instanceof InfinityGauntletItem gauntletItem) {
+                gauntletItem.removeModule(player, stack, payload.hand(), stone);
+            }
             return;
         }
         StoneAbility ability = StoneAbility.resolve(stone, payload.ability());
@@ -199,8 +207,8 @@ public final class InfinityNetwork {
     }
 
     public static void register(RegisterPayloadHandlersEvent event) {
-        PayloadRegistrar registrar = event.registrar("3");
-        registrar.playToServer(SelectAbilityPayload.TYPE, SelectAbilityPayload.STREAM_CODEC, (payload, ctx) ->
+        PayloadRegistrar registrar = event.registrar("4");
+        registrar.playToServer(RelicWheelPayload.TYPE, RelicWheelPayload.STREAM_CODEC, (payload, ctx) ->
             ctx.enqueueWork(() -> {
                 if (ctx.player() instanceof ServerPlayer player) {
                     selectAbility(player, payload);
@@ -229,6 +237,9 @@ public final class InfinityNetwork {
                 }
                 int dir = payload.delta() >= 0 ? 1 : -1;
                 StoneType active = InfinityGauntletItem.cycleStone(stack, dir);
+                if (active == null) {
+                    return;
+                }
                 gauntletItem.playGauntletAnim(player, stack, hand, "switch_stone");
                 player.displayClientMessage(
                     Component.literal("✦ ").withStyle(Style.EMPTY.withColor(active.colorRgb))
