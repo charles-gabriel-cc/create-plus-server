@@ -461,7 +461,7 @@
 	#If the ring can't pay, the copy fades.
 	# Default: 0.05
 	# Range: 0.0 ~ 1000.0
-	itemWearCost = 0.05
+	itemWearCost = 0.25
 	#Items hard light can never copy, on top of the ones the mod already keeps out (rings, anything that is already
 	#hard light, and the item tag createlanterns:not_in_constructs, which holds TaCZ's ammo boxes and rounds). Each
 	#entry's an id (minecraft:elytra), a tag (#minecraft:swords), or every item of a mod (create:*).
