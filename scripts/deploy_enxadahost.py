@@ -357,7 +357,10 @@ def main():
                     with open(local_cfg, "rb") as f:
                         client.write_file_bytes(f"/{rel_norm}", f.read())
 
+    ssrd_command = "gamerule ssrdMaxRenderDistance 32"
+    print(f"SSRD server rule: {ssrd_command}")
     if not dry_run:
+        client.send_command(ssrd_command).raise_for_status()
         if server_mods_changed or datapacks_changed:
             print("Server mods or datapacks changed -> Sending 'automodpack generate' and restarting server...")
             client.send_command("automodpack generate")
