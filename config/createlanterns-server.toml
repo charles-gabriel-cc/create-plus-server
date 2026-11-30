@@ -415,12 +415,12 @@
 	#before a stronger bearer pays less).
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
-	formCost = 0.5
+	formCost = 1.0
 	#What a construct costs to keep out, compared to the default (1 is 0.005 a second for each
 	#block).
 	# Default: 1.0
 	# Range: 0.0 ~ 100.0
-	upkeepCost = 0.5
+	upkeepCost = 1.0
 	#How many pages of constructs a bearer gets. Each page is a wheel of slotsPerPage. Constructs on pages
 	#past these are kept, but you can't reach them until the world has those pages again.
 	# Default: 4
@@ -446,7 +446,7 @@
 	#less.
 	# Default: 0.2
 	# Range: 0.0 ~ 1000.0
-	machineFuelCost = 0.1
+	machineFuelCost = 0.2
 	#If true, a construct's fires (campfires, magma, fire, lava, hot-air burners) set fire to whatever
 	#touches them, burning in the light of the ring that made it. If false, they just burn what's in them.
 	fireSetsAlight = true
