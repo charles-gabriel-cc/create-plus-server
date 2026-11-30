@@ -1,0 +1,167 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "08_economia_e_lojas"
+	group: "17CD2441F7D04BF2"
+	icon: {
+		id: "numismatics:bank_terminal"
+	}
+	id: "2AB0472E6B2001A8"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "3EB3A4C619FB7563" ]
+			icon: {
+				id: "numismatics:spur"
+			}
+			id: "3D2980BB6B5AD2A2"
+			rewards: [
+				{
+					id: "5CE2F7CD5ED565AF"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 2
+					id: "565001868C588A19"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "43B06B3D77F3DAA1"
+					item: {
+						count: 1
+						id: "numismatics:spur"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3D2980BB6B5AD2A2" ]
+			icon: {
+				id: "numismatics:bank_terminal"
+			}
+			id: "33831C4AA70A4352"
+			rewards: [
+				{
+					id: "538DCBC1DA0C00C6"
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4C87F13F9E9ED872"
+					item: {
+						count: 1
+						id: "numismatics:bank_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "33831C4AA70A4352" ]
+			icon: {
+				id: "numismatics:white_card"
+			}
+			id: "3F5D9A60EFB43B9C"
+			optional: true
+			rewards: [
+				{
+					id: "5649166DDF085085"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "49FDF979905C12DA"
+					item: {
+						count: 1
+						id: "numismatics:white_card"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [ "33831C4AA70A4352" ]
+			icon: {
+				id: "numismatics:vendor"
+			}
+			id: "34E360CFEFCB21FE"
+			optional: true
+			rewards: [
+				{
+					id: "57F09CFB60F9B7BA"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [
+				{
+					id: "40AC8FD6B0B0DB08"
+					item: {
+						count: 1
+						id: "numismatics:vendor"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "33831C4AA70A4352" ]
+			icon: {
+				id: "numismatics:andesite_depositor"
+			}
+			id: "3249090B24288C62"
+			optional: true
+			rewards: [
+				{
+					id: "520C6EA12CB4CB80"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "442612A3D36BF9FB"
+					item: {
+						count: 1
+						id: "numismatics:andesite_depositor"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 2.0d
+		}
+	]
+}

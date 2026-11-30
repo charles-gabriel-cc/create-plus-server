@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "04_energia_pesada"
+	group: "134E8CD82A55EB32"
+	icon: {
+		id: "createdieselgenerators:diesel_engine"
+	}
+	id: "21FAD575DC426E3F"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "399ADAE63BCD1A99" ]
+			icon: {
+				id: "createdieselgenerators:distillation_controller"
+			}
+			id: "3B842373118934BF"
+			optional: true
+			rewards: [
+				{
+					id: "5882BE13EDB714DD"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4F1EBF0142E65F70"
+					item: {
+						count: 1
+						id: "createdieselgenerators:distillation_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3B842373118934BF" ]
+			icon: {
+				id: "createdieselgenerators:diesel_engine"
+			}
+			id: "349C04850E329454"
+			optional: true
+			rewards: [
+				{
+					id: "5E0D9CBC8D356C72"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "48780C8DB8B7DED9"
+					item: {
+						count: 1
+						id: "createdieselgenerators:diesel_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3D392D8543B0DE7F" ]
+			icon: {
+				id: "createnuclear:reactor_controller"
+			}
+			id: "3641390A9A98630D"
+			optional: true
+			rewards: [
+				{
+					id: "5C9F5952FA1CB2EA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "4DD384F644234E15"
+					item: {
+						count: 1
+						id: "createnuclear:reactor_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

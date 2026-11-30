@@ -1,0 +1,73 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "10_encantamentos_industriais"
+	group: "15B95E6D8C72FAAF"
+	icon: {
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+	id: "20E5FF287C689332"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "372BC7A8F987A244" ]
+			icon: {
+				id: "create_enchantment_industry:blaze_enchanter"
+			}
+			id: "30A5FD7AF0743420"
+			optional: true
+			rewards: [
+				{
+					id: "57B8B900C566A62F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "401E476D3C50146C"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_enchanter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "30A5FD7AF0743420" ]
+			icon: {
+				id: "create_enchantment_industry:blaze_forger"
+			}
+			id: "34743E9EC866235D"
+			optional: true
+			rewards: [
+				{
+					id: "50B665496D3B740F"
+					type: "xp"
+					xp: 85
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "47E724B8F66CD227"
+					item: {
+						count: 1
+						id: "create_enchantment_industry:blaze_forger"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+	]
+}

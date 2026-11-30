@@ -89,6 +89,10 @@ file = "config/adventurers_harness-client.toml"
 hash = "51717ebee58e85e9b4af977fc107095fe4018ca71188401983c381adc2823150"
 
 [[files]]
+file = "config/adventurers_harness-server.toml"
+hash = "ea31eeb71a03d8cc53a22c068acb4e04497836b3ce9b0cb0aaa3e447d6a5841e"
+
+[[files]]
 file = "config/aero_cam_sync-client.toml"
 hash = "43c766c084c6919984fbc5975c47e8565297781dd7f661503f59829cd3fc00fb"
 
@@ -121,8 +125,36 @@ file = "config/aileron.json"
 hash = "df5ae243f289a2ad1321c288d88a7bdbe85371983ae9daf5fdad4571cc42bb4c"
 
 [[files]]
+file = "config/alexscaves-client.toml"
+hash = "496e0dc3aae66369be68a810f9bb3a24c84c335aad2157d595a6bdb9e49765b0"
+
+[[files]]
+file = "config/alexscaves-general.toml"
+hash = "e76efb453c522d9a1659d34e43e6089449f81b3ea1c65d74559c0f4b2490b35a"
+
+[[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"
 hash = "ad87eb7348f0e755dce8159a7db29475b2dc2ab0ab6034aa90b472f9c685485b"
+
+[[files]]
+file = "config/alexscaves_biome_generation/candy_cavity.json"
+hash = "02120d68d535ce346b1d66d42a039a0683ee4432b8537d70fbb2f1bf59c4d364"
+
+[[files]]
+file = "config/alexscaves_biome_generation/forlorn_hollows.json"
+hash = "5eea375f709ff5d7096b51fdc32b671952e1d2aed9f48c9bd9bc8e50ec2cb7f7"
+
+[[files]]
+file = "config/alexscaves_biome_generation/magnetic_caves.json"
+hash = "cf811ff0e46881d7993eb4910d9891ff6472554b613d3b3940deb0c6f1e0a779"
+
+[[files]]
+file = "config/alexscaves_biome_generation/primordial_caves.json"
+hash = "f0e2da7cf5d77abef1bd270cb7c288e3f57c001005fe41e11d545d948b06474d"
+
+[[files]]
+file = "config/alexscaves_biome_generation/toxic_caves.json"
+hash = "d6d7d5becfd20cca48dabcb838021694740bd874fba80a259b05d37bcc720a43"
 
 [[files]]
 file = "config/alexsmobs/alligator_snapping_turtle_spawns.json"
@@ -529,6 +561,10 @@ file = "config/armorstatues-client.toml"
 hash = "02fa62a5e5de124174d2fe1e363d47e451d1b2969f7d8c228f36aba6dd329bd3"
 
 [[files]]
+file = "config/arts_and_crafts-common.toml"
+hash = "2e81af83f9b5d86fa16392c879cc55384e045a7332f3490d4a0785f33b3ada54"
+
+[[files]]
 file = "config/astemirlib_re/client.json"
 hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
@@ -773,6 +809,10 @@ file = "config/clanternsadditions-common.toml"
 hash = "040bb9a621301e04d3331e0cea6978ffe527bb3811bd3b048c26f39d50bfc649"
 
 [[files]]
+file = "config/clanternsadditions-server.toml"
+hash = "74ea6976d3bda44d1e77ba6a4b93989028c00952bfde453caa5522e07d1448d9"
+
+[[files]]
 file = "config/codxlib.json"
 hash = "9bbcd79887fd495801e28733a5c4e59b6ba7a1a51c45c6782d03804e6557abef"
 
@@ -835,6 +875,10 @@ hash = "6996d95c1df2028b0fd06517fa22afb63507e8036cc54ebcd36a3bb7c6db1bd1"
 [[files]]
 file = "config/create_adventurers_harness-client.toml"
 hash = "c631c3d5b49c868340a2bd4ef7ff4cd8de56b5cbe088bc7c359588c6db654fa3"
+
+[[files]]
+file = "config/create_adventurers_harness-server.toml"
+hash = "06dd760a5b24061c2c66a27afb8d7367555fd97e7740411cd10e46950c85942b"
 
 [[files]]
 file = "config/create_aeronautics_automated_logistics-client.toml"
@@ -901,6 +945,10 @@ file = "config/create_high_seas-client.toml"
 hash = "b9f4d44210733ee498ddcca37808d971d40fcd444415a256817ddfbd4eb4ddec"
 
 [[files]]
+file = "config/create_high_seas-server.toml"
+hash = "84797dede4708beaf53549ed9d55ef55abbac8418c7aa4a6317b932d3556672d"
+
+[[files]]
 file = "config/create_optical-client.toml"
 hash = "d0bc89392f5ef00512bc1fecdb208a7510277d39c78ed5adea3b241f69731491"
 
@@ -918,7 +966,11 @@ hash = "817347288c8082b0a2da18e381d80548b6c6b86ffcb2b820ffdd54f600205d83"
 
 [[files]]
 file = "config/create_radar-server.toml"
-hash = "895466c8745c84ae0791231ca18c2cde7a3676cf0a058f74b76bec87a92c35e7"
+hash = "77410ec67bb90fa15d0d0801ca0695ba2cc1c7825a2d289d1843df290d183066"
+
+[[files]]
+file = "config/create_strict_links-server.toml"
+hash = "b8337da9d313276e349c6c06105eca2ff9a64d4914028f07b3725347e38d068d"
 
 [[files]]
 file = "config/create_submarine-client.toml"
@@ -930,7 +982,7 @@ hash = "2006c2386eb1b281d3b2e64aeaf73f9970a84a680d0c15d54cf9b134e4c29b15"
 
 [[files]]
 file = "config/create_submarine-server.toml"
-hash = "51253ab0a90355a32b78d846ac38d323e4bdb97e7af7c00e52d65537f00f2e7a"
+hash = "da7db6a00bd0de1108277ef62c1f0deceb867bcc17690dec2550fbd4114f14c8"
 
 [[files]]
 file = "config/create_submarine-vortex.toml"
@@ -941,12 +993,28 @@ file = "config/create_submarine_client_state.json"
 hash = "ed4ac1a0d823839c176b28023a3a133870fe3cb93a09b68ca8d50dbea4466c13"
 
 [[files]]
+file = "config/create_thaumaturgy-client.toml"
+hash = "a5938f417cc661204409d5151dadb211b8d1f1d6c579c3bee670b457f29550ed"
+
+[[files]]
+file = "config/create_thaumaturgy-common.toml"
+hash = "c9b7a3bd68c5c5ec21d40ce442cbab4b3293bc57edff9db2ff14cef459d29405"
+
+[[files]]
+file = "config/create_thaumaturgy-server.toml"
+hash = "27030e6f0061cca430effaa2411516905af92e39ff2ef187a30c1920643ecf29"
+
+[[files]]
 file = "config/createbigcannons-client.toml"
 hash = "8378cf8e5036ae7ed39c381931f339c99b44132c8a1472ef14485fdd37ffc8cd"
 
 [[files]]
 file = "config/createbigcannons-server.toml"
 hash = "e2144a02f5959e6b2ab662d04963e1d2b75fe6ee872881fcf381e8f790f237a0"
+
+[[files]]
+file = "config/createcasing-common.toml"
+hash = "a646f37484093f28a9745969f63e434558191d78192194e411c1de5b7050b794"
 
 [[files]]
 file = "config/createdieselgenerators-client.toml"
@@ -958,7 +1026,7 @@ hash = "be7551d5b0d7f454c5fb33539429e3a389343f80eb2af6de95bde442a13b9c92"
 
 [[files]]
 file = "config/createdieselgenerators-server.toml"
-hash = "674cc1290b257251ed29107ce56e5059152ee7f75f8d13d5739d61a34db58486"
+hash = "ec2f368264e8c9a32d7c16c27b10007109c30ed502271d5cedea175bc9879c26"
 
 [[files]]
 file = "config/createharmonics-client.toml"
@@ -974,7 +1042,7 @@ hash = "84fb94d093a477f2a32993eb47417ae34ce9516a0fee0349af873dffd9f058a8"
 
 [[files]]
 file = "config/createlanterns-server.toml"
-hash = "2007d5f41439de2f56df2b5192ea2e21238c75ef1b17c311ca86506a547b0955"
+hash = "e5d77612a4d4e59060b39bbbe06c18130f605052701195f5a11b71e711e881c1"
 
 [[files]]
 file = "config/createlanterns/recipes/README.md"
@@ -1313,6 +1381,10 @@ file = "config/createnuclear-common.toml"
 hash = "ef9b50ce5f607ca8cd2ee3ad7335c120857b1da899d260efacf97a43622bce64"
 
 [[files]]
+file = "config/createnuclear-server.toml"
+hash = "89fba436253fe8463baac8a71a69e3f4ed1d673197d535eaba0e5f216d0cea4f"
+
+[[files]]
 file = "config/createnuclear-telemetry-environment.toml"
 hash = "494f3fb386fc7f50ce95c28294fa4cddb769fd58cb9733eb4f1cd29005b0c15d"
 
@@ -1370,7 +1442,7 @@ hash = "353bcb98eeae849e3a22eded467e0bd234e5e41936c1e3c36319d94f2960e57d"
 
 [[files]]
 file = "config/createthrusters-server.toml"
-hash = "ba762658cb66887efef02ee095a6ead825d1b89b5a08dc4af02966633e08f65b"
+hash = "dd7232241d190f6daf19338d69a0b5617897c525271c73906559c4ff680ca31b"
 
 [[files]]
 file = "config/createthrusters-tablet-apps-server.toml"
@@ -1387,6 +1459,14 @@ hash = "9d9fdc01bd2fd5a0bd2ab2edfd584d9d9f1e9ced929cdaf6fa33228b443023be"
 [[files]]
 file = "config/critical_strike/server_config.json"
 hash = "b93dda8f51a2f916ee21eb8b46ca29f9e97283849c665fd13a94ccdafa8d0f47"
+
+[[files]]
+file = "config/crush_depth-client.toml"
+hash = "ad3563674a885a17df45612c24a0e882bcbd42786f024c06ce1cd5e29f3f1109"
+
+[[files]]
+file = "config/crush_depth-common.toml"
+hash = "bc155fd8f1f1671c09c0bdb5449c85e6a8baff23c0457047943b324fa2dc033b"
 
 [[files]]
 file = "config/curios-client.toml"
@@ -1633,6 +1713,10 @@ file = "config/frogport_overhaul-client.toml"
 hash = "ff948dae7d0099f110078808f880e64f8d6df4f9eecf8a1a8a403dfac5e9100b"
 
 [[files]]
+file = "config/frogport_overhaul-server.toml"
+hash = "91a87190bf8e6b08a7e25330895d308554ff73aaba435286e594a5aa609e2dc3"
+
+[[files]]
 file = "config/ftbessentials.snbt"
 hash = "114ae0f16a7b0995af7e2d8819dec02fd0ad53ca61034ea464af272b5903cc09"
 
@@ -1646,71 +1730,67 @@ hash = "1aad536e4bf4ac32fd3f994e43af2792e5347ac37e40d1f8430dde45c9468f5c"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "7d03a9e65db7f33be947a3f8b555a0543d23bf0442ad69a52db6c06cc49391c5"
+hash = "27d381216ff17f42eb7b3792c782d4291560d9223d827037e9e5c8dc893842e4"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/01_primeiros_passos.snbt"
-hash = "f8596061c97bbb2001f05a9b059783643d8a7ef0672835658540e9795147d31b"
+file = "config/ftbquests/quests/chapters/01_guia_rapido.snbt"
+hash = "f84649a17ee53945f0584dc37483d5462fb03f133c0904953cf3c41c5acf889f"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/02_create_era_andesito.snbt"
-hash = "47d3ea45567bcd1ed40257abf1871b568c892d2d3d0e1ef4634f09e616aac614"
+file = "config/ftbquests/quests/chapters/02_create_basico.snbt"
+hash = "74655a18256dc90faded6f331212793dcd0747f1f6c8cf39dff79a8315fd0b9a"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/03_create_era_latao_e_logistica.snbt"
-hash = "c683422352e0978a54d1e9fd94baf297bd633095f75585c91e8cb47ac891a1d0"
+file = "config/ftbquests/quests/chapters/03_latao_logistica_trens.snbt"
+hash = "1ac87d66f802c70360069a13c4434912971b502effa67998b12df4259bb82308"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/04_create_ferrovias_e_circuitos.snbt"
-hash = "d3b5a24087f4b2156fcc83b2896a8f0467690338cb7815fd5bcaa29ad0a7568b"
+file = "config/ftbquests/quests/chapters/04_energia_pesada.snbt"
+hash = "12b3075eb99ecba85573e92096bc1dc5ed01e57f04240a729b8386e3ad8145fb"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/05_create_energia_e_industria.snbt"
-hash = "0e69837bfc5d20de9ffbfd2686b53cb1394e1708b3da8737711626784e75ce35"
+file = "config/ftbquests/quests/chapters/05_veiculos_ar_e_mar.snbt"
+hash = "674335a9f57d3eed88cc9fb0effcc77c3e0d000f697235e1ce3852f56415c5e1"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/06_aeronautica_propulsao_e_fisica.snbt"
-hash = "014a260e08907406b1726891210efa47bddf25645c51942a5424e836455e9d38"
+file = "config/ftbquests/quests/chapters/06_artilharia_e_radares.snbt"
+hash = "b14ac56cb93c143d39ae5db768f79aba069c0f899d1e1bd58c7227810e33534f"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/07_artilharia_e_radares.snbt"
-hash = "2e3df77da8d596aa294765bbe1221fc102a0db8c01b288ba4359ea11604325a0"
+file = "config/ftbquests/quests/chapters/07_cozinha_e_fazendas.snbt"
+hash = "7cd777c840cb8927656d615b290faf3e17600c2bd7083af63eae476db740ff04"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/08_gastronomia_delight.snbt"
-hash = "37c748ba58026343fd5c2ff0db38903afe1e5f96f1ee590e6392a67b04603067"
+file = "config/ftbquests/quests/chapters/08_economia_e_lojas.snbt"
+hash = "bf96f363815fc08232ce772c65725dc83ef60c79b55e3450f72c54105840a4c2"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/09_arquitetura_decoracao_e_economia.snbt"
-hash = "a4b1f2186b9c7f4697db4715d79153e6c84dc8f56e9f5ff019a6aeeaa3586303"
+file = "config/ftbquests/quests/chapters/09_construcao_e_decoracao.snbt"
+hash = "3d6eb253fe3ac3e12e22d43e33ace6fefa5f80cf6479c46271928a3f2e618758"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/10_exploracao_biomas_e_estruturas.snbt"
-hash = "54dd9ba5d5e09a408162f56e42247d764acf2b67c4ff41475be2e73d74afea87"
+file = "config/ftbquests/quests/chapters/10_encantamentos_industriais.snbt"
+hash = "18e646c990c0c60e7944da6f0e451420369f209a3d351ed1f15d41a2b10138d6"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/11_catalogo_mods_parte_1.snbt"
-hash = "26cf69b5394407752575f234044454ab65707e6ea90458816a3e8ee9e9596275"
+file = "config/ftbquests/quests/chapters/11_create_lanterns.snbt"
+hash = "46a7d6c7e0f228bcba11f5cea64640523bd35e194920cf4f2b11441f900a53f0"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/12_catalogo_mods_parte_2.snbt"
-hash = "01f1995b6414a12ecba4d7d1b42f14d0c5bbf9a3d026c62fc232378a751c4093"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/13_chefes_e_expedicoes.snbt"
-hash = "8e555a5a99badfa8f40191c50071abaf9f5e159c02084f2fc0f225b6db561986"
+file = "config/ftbquests/quests/chapters/12_exploracao_e_chefes.snbt"
+hash = "ba964d30ac142edca50e5c587463569fe0b052383919158af21534d546e6ddb8"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "58367df75f1f0f9c25463d86c0aee2bfc0abce7e1004fbb933d9178e02d88bc7"
+hash = "5c6af00b8b5f814954bd82b6f92d9f0c2c05ef03993948a5700a778cd4ce9366"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2513ca5bf216b94addde7e68d20f824a289883d55f1a017ce8acddd0bd736931"
+hash = "aa5b86993b9a1c48451081c7a891fbba9c1c85df394c1283d6a6ad6ff929536a"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "2513ca5bf216b94addde7e68d20f824a289883d55f1a017ce8acddd0bd736931"
+hash = "aa5b86993b9a1c48451081c7a891fbba9c1c85df394c1283d6a6ad6ff929536a"
 
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
@@ -2069,8 +2149,12 @@ file = "config/pehkui-common.toml"
 hash = "22981c471442655695fab8120f105faa765a067b39782ef162743bfb7ec03b64"
 
 [[files]]
+file = "config/planetary_expansion-server.toml"
+hash = "c2f45de170ffc7c03b3667f1f8da1a8e2e4482a669f21833a3db201cf0dfa9e3"
+
+[[files]]
 file = "config/ponder-client.toml"
-hash = "57fe579bf4cdbcab6c6702dc0dad2727b899f07f28fea686bca1e4b25b20bbfb"
+hash = "3d42c864796437f2ea682fbba45d51d1c4f8dc24d27c032fe78fea160a9806a2"
 
 [[files]]
 file = "config/powergrid-client.toml"
@@ -2342,7 +2426,7 @@ hash = "a8a09363154cb398dacd5a3707f705ad8333d95b2ba8021abd9af7eb360fd7ef"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "30825086ffb4a9ac645a4fc6fdac756d3968b710a182bd65c8485dca759194eb"
+hash = "0ada5178c0fa6287cd7cc8df9d81c57ba7d79deeb465def909be0a9c6d0a6903"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2367,6 +2451,10 @@ hash = "27bcb77d1e3fcfc65e2cd48d389e19259c1d8f66ba4099e704f0eddc8a509349"
 [[files]]
 file = "config/thaumaturge-common.toml"
 hash = "5c959d5b99eca3f28d793f634b40b3c64ff3365a414c086d44fd143a28178c53"
+
+[[files]]
+file = "config/tipsmod.json"
+hash = "2e5e6b293b2251a6acdc55a9e5210c6a78b7fc176b0504f042d106c9350dfca1"
 
 [[files]]
 file = "config/tmrv_plugins.json5"
@@ -3672,6 +3760,11 @@ metafile = true
 [[files]]
 file = "mods/tiny-takeover-x-punchy.pw.toml"
 hash = "f977a6d2130808812b49d811f93a9242feadd1ca597ab97f2c2bb835b1f34218"
+metafile = true
+
+[[files]]
+file = "mods/tips.pw.toml"
+hash = "bd655a806614985f8ad7a36ccde31ca70426fc207d4d4b046dd6a377e8814f18"
 metafile = true
 
 [[files]]

@@ -1,0 +1,278 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "01_guia_rapido"
+	group: "1AE0315F6836BAA6"
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "2298DD12BE48C1E1"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "309E9C99266E0F23"
+			rewards: [
+				{
+					id: "508341A0DBB17257"
+					type: "xp"
+					xp: 30
+				}
+				{
+					count: 8
+					id: "50C79EF5AEF643F2"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "462BB9BD52219938"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "309E9C99266E0F23" ]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "323A8E93D793A9B1"
+			rewards: [
+				{
+					id: "5023BEF95267DE22"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 16
+					id: "572E59AECB83376C"
+					item: {
+						count: 1
+						id: "minecraft:torch"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4ECF1B41EEAC57EC"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "323A8E93D793A9B1" ]
+			icon: {
+				id: "create:goggles"
+			}
+			id: "32B6E732D0CB8505"
+			rewards: [
+				{
+					id: "59B372C50C56832E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 4
+					id: "5DD80B1D93077EB3"
+					item: {
+						count: 1
+						id: "minecraft:cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "475A2945E8CFCACA"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "32B6E732D0CB8505" ]
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "37EAF6A47CE672EB"
+			rewards: [
+				{
+					id: "55178BC4962C9005"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 2
+					id: "5C6981E52F249D61"
+					item: {
+						count: 1
+						id: "minecraft:lantern"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4CC49BB6DA135AD4"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "37EAF6A47CE672EB" ]
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "3186689D4375ACF5"
+			rewards: [
+				{
+					id: "5186346213A2757E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 4
+					id: "529E0470CD71144E"
+					item: {
+						count: 1
+						id: "minecraft:leather"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "47EB03472AD2D6B9"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3186689D4375ACF5" ]
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "3EB3A4C619FB7563"
+			rewards: [
+				{
+					id: "511CA9D03F51C806"
+					type: "xp"
+					xp: 40
+				}
+				{
+					count: 16
+					id: "5BF14B067E656924"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "474F53DA37D34534"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3186689D4375ACF5" ]
+			icon: {
+				id: "sophisticatedbackpacks:iron_backpack"
+			}
+			id: "3B0F6F1196928E90"
+			optional: true
+			rewards: [
+				{
+					id: "54AAECF36B640A5C"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4A3DAFC3CBB5DBB0"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:iron_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [ "3186689D4375ACF5" ]
+			icon: {
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			id: "38D708F3E8EC670E"
+			optional: true
+			rewards: [
+				{
+					id: "56DC44E77CA19BFD"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4769483A68431DEE"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:pickup_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 9.0d
+			y: 2.0d
+		}
+	]
+}

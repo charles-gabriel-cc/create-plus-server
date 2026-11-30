@@ -1,0 +1,337 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "12_exploracao_e_chefes"
+	group: "15B95E6D8C72FAAF"
+	icon: {
+		id: "minecraft:diamond_sword"
+	}
+	id: "2104E447FD1FC460"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "3EB3A4C619FB7563" ]
+			icon: {
+				id: "minecraft:ender_eye"
+			}
+			id: "3FAD16EA69A9869E"
+			rewards: [
+				{
+					id: "5E2D961203A16BFF"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 2
+					id: "520B603EB0DBD72E"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "43B28D61B4B927A3"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "30D93E580153A7A6"
+			optional: true
+			rewards: [
+				{
+					id: "54AB1AAEDF0B7570"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					dimension: "minecraft:the_nether"
+					id: "4C202D2329FA8689"
+					type: "dimension"
+				}
+			]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "30D93E580153A7A6" ]
+			icon: {
+				id: "minecraft:elytra"
+			}
+			id: "31D30978AF1DDBC8"
+			optional: true
+			rewards: [
+				{
+					id: "545DD8FC0565B8D1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					dimension: "minecraft:the_end"
+					id: "4154E8A974E352CF"
+					type: "dimension"
+				}
+			]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "31B4C36153EAC764"
+			optional: true
+			rewards: [
+				{
+					id: "52B2D359BA71DBC1"
+					type: "xp"
+					xp: 90
+				}
+			]
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [
+				{
+					dimension: "deeperdarker:otherside"
+					id: "442C2E6A195027A2"
+					type: "dimension"
+				}
+			]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "mowziesmobs:ice_crystal"
+			}
+			id: "3FEC279EF3B3D8A7"
+			optional: true
+			rewards: [
+				{
+					id: "5AF8924FB395C105"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_frostmaw"
+					id: "4768F42E5E4F3142"
+					type: "advancement"
+				}
+			]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "mowziesmobs:wrought_axe"
+			}
+			id: "34D502820D81D5E6"
+			optional: true
+			rewards: [
+				{
+					id: "506269689EF4ABBF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_ferrous_wroughtnaut"
+					id: "4E79009677AB7D81"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "mowziesmobs:sol_visage"
+			}
+			id: "338B0BC214B24C64"
+			optional: true
+			rewards: [
+				{
+					id: "5632FA2B36A0B264"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					advancement: "mowziesmobs:kill_umvuthi"
+					id: "45BD103BB40ED8D1"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "mowziesmobs:earthrend_gauntlet"
+			}
+			id: "314D3CB022F2F424"
+			optional: true
+			rewards: [
+				{
+					id: "5B4DDD4667BC724A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					advancement: "mowziesmobs:sculptor_challenge"
+					id: "433C8A77EA9CEFBD"
+					type: "advancement"
+				}
+			]
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "minecraft:wet_sponge"
+			}
+			id: "3B91D57577C8912C"
+			optional: true
+			rewards: [
+				{
+					id: "5180F75C1E5A7688"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					entity: "minecraft:elder_guardian"
+					id: "4A247301A8B8083B"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "hybrid_aquatic:karkinos_claw"
+			}
+			id: "36AB7DB879EEB602"
+			optional: true
+			rewards: [
+				{
+					id: "53D96D1F4F213D47"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					entity: "hybrid_aquatic:karkinos"
+					id: "4A293E215836EE28"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "cataclysm:tidal_claws"
+			}
+			id: "31DA2B9FC338C445"
+			optional: true
+			rewards: [
+				{
+					id: "560E947BD890E2C7"
+					type: "xp"
+					xp: 140
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					advancement: "cataclysm:kill_leviathan"
+					id: "49635CB968464C5B"
+					type: "advancement"
+				}
+			]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [ "3FAD16EA69A9869E" ]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			id: "377F9CA85AF4734C"
+			optional: true
+			rewards: [
+				{
+					id: "509C30A53246C75D"
+					type: "xp"
+					xp: 130
+				}
+			]
+			shape: "hexagon"
+			size: 1.15d
+			tasks: [
+				{
+					entity: "minecraft:warden"
+					id: "4F7E14E6C289FF08"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 8.5d
+			y: 3.0d
+		}
+	]
+}

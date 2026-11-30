@@ -1,0 +1,102 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "05_veiculos_ar_e_mar"
+	group: "134E8CD82A55EB32"
+	icon: {
+		id: "createpropulsion:thruster"
+	}
+	id: "2E8974EF0E3BC5CD"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "399ADAE63BCD1A99" ]
+			icon: {
+				id: "createpropulsion:thruster"
+			}
+			id: "360A7A51882FB9E2"
+			optional: true
+			rewards: [
+				{
+					id: "5531986D1B49D95C"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "466C5030BCBC504C"
+					item: {
+						count: 1
+						id: "createpropulsion:thruster"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "360A7A51882FB9E2" ]
+			icon: {
+				id: "createpropulsion:copycat_wing"
+			}
+			id: "37EAC79E6A693A66"
+			optional: true
+			rewards: [
+				{
+					id: "5620F314938BFA6F"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4542362D2645374E"
+					item: {
+						count: 1
+						id: "createpropulsion:copycat_wing"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "399ADAE63BCD1A99" ]
+			icon: {
+				id: "create_submarine:ballast_tank"
+			}
+			id: "34360C92E00758F1"
+			optional: true
+			rewards: [
+				{
+					id: "53DF80F8D21FACDE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "45378B63647740E5"
+					item: {
+						count: 1
+						id: "create_submarine:ballast_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

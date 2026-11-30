@@ -3,15 +3,7 @@
 	# Default: 1000.0
 	# Range: 10.0 ~ 1000000.0
 	capacity = 1000.0
-	#Energy it costs every time the ring's activated. A stronger bearer pays less.
-	# Default: 5.0
-	# Range: 0.0 ~ 1000000.0
-	activationCost = 5.0
-	#Energy an active ring burns each second just to stay on.
-	# Default: 0.2
-	# Range: 0.0 ~ 1000000.0
-	activeDrainPerSecond = 0.2
-	#The fraction of capacity an inactive ring slowly gets back from its bearer's emotion alone (willpower, fear, rage and so on).
+	#The fraction of capacity a ring slowly gets back from its bearer's emotion alone (willpower, fear, rage and so on) while it is not in use.
 	# Default: 0.15
 	# Range: 0.0 ~ 1.0
 	willReserve = 0.15
@@ -321,7 +313,7 @@
 	gearStep = 25
 
 #The Central Power Battery. It's a frame of brass casing, glass and one light's key block round a Power Core, and the only thing that refills a
-#Lantern (only on Oa, if the Lantern worlds are there). It charges the Lanterns and bearers' rings in its reach,
+#Lantern (where the Lantern worlds exist, only on Oa or its own light's homeworld). It charges the Lanterns and bearers' rings in its reach,
 #keeps the Blaze Burners there lit, and turns a drive under its core. All of that runs off the charge it holds.
 [centralBattery]
 	#How far (blocks) a small battery reaches from its core. A medium one reaches twice as far and the
@@ -788,7 +780,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.red.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -806,6 +798,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Raging Charge.
+		[lights.red.rampage]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Raging Charge: how hard it hits what it tears through, and how fast it eats at it after that (1 is 7 damage, then 1.5 a second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Plasma Burst.
+		[lights.red.napalm]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Plasma Burst: how hard it scalds what is near where it lands, and how fast it eats at it after that (1 is 6 damage, then 2 a second).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -881,7 +917,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.orange.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -899,6 +935,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Hoard.
+		[lights.orange.hoard]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 45.0
+			# Range: 0.0 ~ 100000.0
+			cost = 45.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 1200
+			# Range: 0 ~ 72000
+			cooldown = 1200
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 6
+			# Range: 0 ~ 200
+			windUp = 6
+			#How strong it is, compared to the default (1). Hoard: how long the mobs it brings back fight for their bearer (1 is 30 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Grasp.
+		[lights.orange.grasp]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 200
+			# Range: 0 ~ 72000
+			cooldown = 200
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 3
+			# Range: 0 ~ 200
+			windUp = 3
+			#How strong it is, compared to the default (1). Grasp: how far it reaches (1 is 24 blocks).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -974,7 +1054,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.yellow.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -992,6 +1072,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Dread Spikes.
+		[lights.yellow.spikes]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 35.0
+			# Range: 0.0 ~ 100000.0
+			cost = 35.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Dread Spikes: how hard each spike hits (1 is 7 damage).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Searing Fear.
+		[lights.yellow.torment]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Searing Fear: how long its target burns and runs in terror (1 is 6 seconds).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1045,7 +1169,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its second power on the power key, Fist.
+		#Its second power on the power key, Force Blast.
 		[lights.green.fist]
 			#If true, the power works on its key.
 			enabled = true
@@ -1062,12 +1186,12 @@
 			# Default: 4
 			# Range: 0 ~ 200
 			windUp = 4
-			#How strong it is, compared to the default (1). Fist: how hard it hits whatever it meets (1 is 12 damage).
+			#How strong it is, compared to the default (1). Force Blast: how hard it hits whatever it meets (1 is 12 damage).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.green.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -1085,6 +1209,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Aegis.
+		[lights.green.aegis]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 45.0
+			# Range: 0.0 ~ 100000.0
+			cost = 45.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 900
+			# Range: 0 ~ 72000
+			cooldown = 900
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 6
+			# Range: 0 ~ 200
+			windUp = 6
+			#How strong it is, compared to the default (1). Aegis: how much damage each shield takes before it shatters (1 is 8).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Ground Slam.
+		[lights.green.hammer]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 35.0
+			# Range: 0.0 ~ 100000.0
+			cost = 35.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Ground Slam: how hard it hits (1 is 10 damage).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1160,7 +1328,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.blue.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -1178,6 +1346,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Ward.
+		[lights.blue.ward]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 35.0
+			# Range: 0.0 ~ 100000.0
+			cost = 35.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Ward: how long it lasts (1 is 10 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Cleanse.
+		[lights.blue.cleanse]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 400
+			# Range: 0 ~ 72000
+			cooldown = 400
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Cleanse: how far it reaches (1 is 12 blocks).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1253,7 +1465,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.indigo.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -1271,6 +1483,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Rescue.
+		[lights.indigo.rescue]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 400
+			# Range: 0 ~ 72000
+			cooldown = 400
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Rescue: how far it reaches (1 is 32 blocks).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Solace.
+		[lights.indigo.solace]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 3
+			# Range: 0 ~ 200
+			windUp = 3
+			#How strong it is, compared to the default (1). Solace: how much it mends (1 is 10).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1346,7 +1602,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its third power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.violet.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -1364,6 +1620,50 @@
 			# Range: 0 ~ 200
 			windUp = 4
 			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Devotion.
+		[lights.violet.devotion]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 40.0
+			# Range: 0.0 ~ 100000.0
+			cost = 40.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 900
+			# Range: 0 ~ 72000
+			cooldown = 900
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Devotion: how long it lasts (1 is 15 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Embrace.
+		[lights.violet.embrace]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 35.0
+			# Range: 0.0 ~ 100000.0
+			cost = 35.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Embrace: how long the mending lasts (1 is 10 seconds).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1461,7 +1761,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its fourth power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.black.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -1483,7 +1783,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its fifth power on the power key, The Blackest Night. It's the light's ultimate.
+		#Its sixth power on the power key, The Blackest Night. It's the light's ultimate.
 		[lights.black.night]
 			#If true, the ultimate works on its key (while powers.ultimates is on).
 			enabled = true
@@ -1501,6 +1801,28 @@
 			# Range: 0 ~ 200
 			windUp = 40
 			#How strong it is, compared to the default (1). The Blackest Night: how much the night hurts the living caught in it (1 is 2 damage a second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Harvest.
+		[lights.black.harvest]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 40.0
+			# Range: 0.0 ~ 100000.0
+			cost = 40.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Harvest: how much it takes from each foe (1 is 4).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1598,7 +1920,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its fourth power on the power key, Shoulder Laser.
+		#Its fifth power on the power key, Shoulder Laser.
 		[lights.white.shoulder_laser]
 			#If true, the power works on its key.
 			enabled = true
@@ -1620,7 +1942,7 @@
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
 
-		#Its fifth power on the power key, The Brightest Day. It's the light's ultimate.
+		#Its sixth power on the power key, The Brightest Day. It's the light's ultimate.
 		[lights.white.day]
 			#If true, the ultimate works on its key (while powers.ultimates is on).
 			enabled = true
@@ -1638,6 +1960,713 @@
 			# Range: 0 ~ 200
 			windUp = 40
 			#How strong it is, compared to the default (1). The Brightest Day: how much it heals, and how hard it burns the dead (1 is 2 a second, and 12 straight away).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Radiance.
+		[lights.white.radiance]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 40.0
+			# Range: 0.0 ~ 100000.0
+			cost = 40.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 5
+			# Range: 0 ~ 200
+			windUp = 5
+			#How strong it is, compared to the default (1). Radiance: how long the undead sear (1 is 6 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+	#The xbox light: play.
+	[lights.xbox]
+		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
+		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
+		enabled = true
+		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		capacity = 1.0
+		#What constructs cost while a ring of this light is lit, compared to their normal cost (constructs.formCost and
+		#upkeepCost). It's one of the things the light does while lit. Will's the most versatile light and makes them a quarter cheaper.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		constructCost = 1.0
+		#How many deed points of this light's emotion a player needs
+		#before its ring comes looking, compared to calling.ringAt (1 is the same). Life's the rarest light and needs half as much again.
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		callBar = 1.0
+		#The most rings of this light the world makes. 0 means no limit (see calling.mostRings).
+		# Default: 0
+		# Range: 0 ~ 1000000
+		mostRings = 0
+		#If true, this light's passive effect works the whole time it's lit (see powers.passives).
+		passive = true
+
+		#Its first power on the power key, Achievement.
+		#(It keeps the name from back when the light only had one power.)
+		[lights.xbox.power]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Achievement: how long its reward lasts (1 is as long as the achievement says, 10 to 180 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its second power on the power key, Quick Resume.
+		[lights.xbox.quick_resume]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 2
+			# Range: 0 ~ 200
+			windUp = 2
+			#How strong it is, compared to the default (1). Quick Resume: how far back it takes its bearer (1 is 5 seconds, from 1 to 10).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Party Up.
+		[lights.xbox.party_up]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Party Up: how far it reaches (1 is 32 blocks).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Shoulder Laser.
+		[lights.xbox.shoulder_laser]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 20.0
+			# Range: 0.0 ~ 100000.0
+			cost = 20.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 40
+			# Range: 0 ~ 72000
+			cooldown = 40
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fifth power on the power key, Red Ring of Death. It's the light's ultimate.
+		[lights.xbox.red_ring_of_death]
+			#If true, the ultimate works on its key (while powers.ultimates is on).
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 400.0
+			# Range: 0.0 ~ 100000.0
+			cost = 400.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 6000
+			# Range: 0 ~ 72000
+			cooldown = 6000
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 40
+			# Range: 0 ~ 200
+			windUp = 40
+			#How strong it is, compared to the default (1). Red Ring of Death: how far it reaches (1 is 32 blocks, from 8 to 96).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+	#The playstation light: greatness.
+	[lights.playstation]
+		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
+		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
+		enabled = true
+		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		capacity = 1.0
+		#What constructs cost while a ring of this light is lit, compared to their normal cost (constructs.formCost and
+		#upkeepCost). It's one of the things the light does while lit. Will's the most versatile light and makes them a quarter cheaper.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		constructCost = 1.0
+		#How many deed points of this light's emotion a player needs
+		#before its ring comes looking, compared to calling.ringAt (1 is the same). Life's the rarest light and needs half as much again.
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		callBar = 1.0
+		#The most rings of this light the world makes. 0 means no limit (see calling.mostRings).
+		# Default: 0
+		# Range: 0 ~ 1000000
+		mostRings = 0
+		#If true, this light's passive effect works the whole time it's lit (see powers.passives).
+		passive = true
+
+		#Its first power on the power key, Rest Mode.
+		#(It keeps the name from back when the light only had one power.)
+		[lights.playstation.power]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Rest Mode: how far it reaches and how long hostile mobs sleep (1 is 12 blocks, and 10 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its second power on the power key, Haptic Feedback.
+		[lights.playstation.haptics]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 200
+			# Range: 0 ~ 72000
+			cooldown = 200
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 3
+			# Range: 0 ~ 200
+			windUp = 3
+			#How strong it is, compared to the default (1). Haptic Feedback: how far the rumble reaches and how hard it hits (1 is 8 blocks, and 10 damage).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Trophy.
+		[lights.playstation.trophy]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Trophy: how much damage the shield takes before it shatters (1 is 12).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Shoulder Laser.
+		[lights.playstation.shoulder_laser]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 20.0
+			# Range: 0.0 ~ 100000.0
+			cost = 20.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 40
+			# Range: 0 ~ 72000
+			cooldown = 40
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fifth power on the power key, Face Buttons. It's the light's ultimate.
+		[lights.playstation.face_buttons]
+			#If true, the ultimate works on its key (while powers.ultimates is on).
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 400.0
+			# Range: 0.0 ~ 100000.0
+			cost = 400.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 6000
+			# Range: 0 ~ 72000
+			cooldown = 6000
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 40
+			# Range: 0 ~ 200
+			windUp = 40
+			#How strong it is, compared to the default (1). Face Buttons: how far it reaches (1 is 32 blocks, from 8 to 96).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+	#The steam light: hype.
+	[lights.steam]
+		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
+		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
+		enabled = true
+		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		capacity = 1.0
+		#What constructs cost while a ring of this light is lit, compared to their normal cost (constructs.formCost and
+		#upkeepCost). It's one of the things the light does while lit. Will's the most versatile light and makes them a quarter cheaper.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		constructCost = 1.0
+		#How many deed points of this light's emotion a player needs
+		#before its ring comes looking, compared to calling.ringAt (1 is the same). Life's the rarest light and needs half as much again.
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		callBar = 1.0
+		#The most rings of this light the world makes. 0 means no limit (see calling.mostRings).
+		# Default: 0
+		# Range: 0 ~ 1000000
+		mostRings = 0
+		#If true, this light's passive effect works the whole time it's lit (see powers.passives).
+		passive = true
+
+		#Its first power on the power key, Steam Cloud.
+		#(It keeps the name from back when the light only had one power.)
+		[lights.steam.power]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Steam Cloud: how long the cloud lasts and how hard it scalds (1 is 10 seconds, and 3 damage a second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its second power on the power key, Refund.
+		[lights.steam.refund]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 400
+			# Range: 0 ~ 72000
+			cooldown = 400
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 2
+			# Range: 0 ~ 200
+			windUp = 2
+			#How strong it is, compared to the default (1). Refund: how far back it refunds (1 is 10 seconds, from 2 to 30).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Early Access.
+		[lights.steam.early_access]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 60.0
+			# Range: 0.0 ~ 100000.0
+			cost = 60.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 1800
+			# Range: 0 ~ 72000
+			cooldown = 1800
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Early Access: nothing: it readies every other power whatever its strength.
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Shoulder Laser.
+		[lights.steam.shoulder_laser]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 20.0
+			# Range: 0.0 ~ 100000.0
+			cost = 20.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 40
+			# Range: 0 ~ 72000
+			cooldown = 40
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fifth power on the power key, Summer Sale. It's the light's ultimate.
+		[lights.steam.summer_sale]
+			#If true, the ultimate works on its key (while powers.ultimates is on).
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 400.0
+			# Range: 0.0 ~ 100000.0
+			cost = 400.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 6000
+			# Range: 0 ~ 72000
+			cooldown = 6000
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 40
+			# Range: 0 ~ 200
+			windUp = 40
+			#How strong it is, compared to the default (1). Summer Sale: how far it reaches (1 is 32 blocks, from 8 to 96).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+	#The whatsapp light: connection.
+	[lights.whatsapp]
+		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
+		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
+		enabled = true
+		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		capacity = 1.0
+		#What constructs cost while a ring of this light is lit, compared to their normal cost (constructs.formCost and
+		#upkeepCost). It's one of the things the light does while lit. Will's the most versatile light and makes them a quarter cheaper.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		constructCost = 1.0
+		#How many deed points of this light's emotion a player needs
+		#before its ring comes looking, compared to calling.ringAt (1 is the same). Life's the rarest light and needs half as much again.
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		callBar = 1.0
+		#The most rings of this light the world makes. 0 means no limit (see calling.mostRings).
+		# Default: 0
+		# Range: 0 ~ 1000000
+		mostRings = 0
+		#If true, this light's passive effect works the whole time it's lit (see powers.passives).
+		passive = true
+
+		#Its first power on the power key, Blue Ticks.
+		#(It keeps the name from back when the light only had one power.)
+		[lights.whatsapp.power]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 400
+			# Range: 0 ~ 72000
+			cooldown = 400
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 3
+			# Range: 0 ~ 200
+			windUp = 3
+			#How strong it is, compared to the default (1). Blue Ticks: how far it reaches and how long what it reads stays seen (1 is 24 blocks, and 15 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its second power on the power key, Voice Call.
+		[lights.whatsapp.voice_call]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 400
+			# Range: 0 ~ 72000
+			cooldown = 400
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 3
+			# Range: 0 ~ 200
+			windUp = 3
+			#How strong it is, compared to the default (1). Voice Call: how far the call reaches (1 is 20 blocks).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Status Update.
+		[lights.whatsapp.status]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Status Update: how long it lasts (1 is 20 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Shoulder Laser.
+		[lights.whatsapp.shoulder_laser]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 20.0
+			# Range: 0.0 ~ 100000.0
+			cost = 20.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 40
+			# Range: 0 ~ 72000
+			cooldown = 40
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fifth power on the power key, Delete for Everyone. It's the light's ultimate.
+		[lights.whatsapp.delete_for_everyone]
+			#If true, the ultimate works on its key (while powers.ultimates is on).
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 400.0
+			# Range: 0.0 ~ 100000.0
+			cost = 400.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 6000
+			# Range: 0 ~ 72000
+			cooldown = 6000
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 40
+			# Range: 0 ~ 200
+			windUp = 40
+			#How strong it is, compared to the default (1). Delete for Everyone: how far it reaches (1 is 32 blocks, from 8 to 96).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+	#The miku light: song.
+	[lights.miku]
+		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
+		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
+		enabled = true
+		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		capacity = 1.0
+		#What constructs cost while a ring of this light is lit, compared to their normal cost (constructs.formCost and
+		#upkeepCost). It's one of the things the light does while lit. Will's the most versatile light and makes them a quarter cheaper.
+		# Default: 1.0
+		# Range: 0.0 ~ 10.0
+		constructCost = 1.0
+		#How many deed points of this light's emotion a player needs
+		#before its ring comes looking, compared to calling.ringAt (1 is the same). Life's the rarest light and needs half as much again.
+		# Default: 1.0
+		# Range: 0.1 ~ 100.0
+		callBar = 1.0
+		#The most rings of this light the world makes. 0 means no limit (see calling.mostRings).
+		# Default: 0
+		# Range: 0 ~ 1000000
+		mostRings = 0
+		#If true, this light's passive effect works the whole time it's lit (see powers.passives).
+		passive = true
+
+		#Its first power on the power key, Leek Spin.
+		#(It keeps the name from back when the light only had one power.)
+		[lights.miku.power]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 25.0
+			# Range: 0.0 ~ 100000.0
+			cost = 25.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 200
+			# Range: 0 ~ 72000
+			cooldown = 200
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 3
+			# Range: 0 ~ 200
+			windUp = 3
+			#How strong it is, compared to the default (1). Leek Spin: how far the leeks reach and how hard they hit (1 is 5 blocks, and 8 damage).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its second power on the power key, Thank You.
+		[lights.miku.thank_you]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 600
+			# Range: 0 ~ 72000
+			cooldown = 600
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Thank You: how much it heals and how long it keeps healing (1 is 8 health, and 10 seconds).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its third power on the power key, Miku Miku Beam.
+		[lights.miku.miku_beam]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 30.0
+			# Range: 0.0 ~ 100000.0
+			cost = 30.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 300
+			# Range: 0 ~ 72000
+			cooldown = 300
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Miku Miku Beam: how hard it hits (1 is 10 damage).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fourth power on the power key, Shoulder Laser.
+		[lights.miku.shoulder_laser]
+			#If true, the power works on its key.
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 20.0
+			# Range: 0.0 ~ 100000.0
+			cost = 20.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 40
+			# Range: 0 ~ 72000
+			cooldown = 40
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 4
+			# Range: 0 ~ 200
+			windUp = 4
+			#How strong it is, compared to the default (1). Shoulder Laser: how hard its beam hits and how fast it melts (1 is 4 damage every half second).
+			# Default: 1.0
+			# Range: 0.0 ~ 100.0
+			strength = 1.0
+
+		#Its fifth power on the power key, World is Mine. It's the light's ultimate.
+		[lights.miku.world_is_mine]
+			#If true, the ultimate works on its key (while powers.ultimates is on).
+			enabled = true
+			#Energy it costs. A stronger bearer pays less.
+			# Default: 400.0
+			# Range: 0.0 ~ 100000.0
+			cost = 400.0
+			#How many ticks before it can be used again (20 a second).
+			# Default: 6000
+			# Range: 0 ~ 72000
+			cooldown = 6000
+			#How many ticks its light builds up in the bearer's hand before it's let go. On a
+			#server, players already in the world see a change to this straight away.
+			# Default: 40
+			# Range: 0 ~ 200
+			windUp = 40
+			#How strong it is, compared to the default (1). World is Mine: how far it reaches (1 is 32 blocks, from 8 to 96).
 			# Default: 1.0
 			# Range: 0.0 ~ 100.0
 			strength = 1.0
@@ -1750,8 +2779,9 @@
 	# Range: 1.0 ~ 10.0
 	times = 2.0
 
-#Weapons that Create's rotation drives. A weapon is a Weapon Mount, a Weapon Cog in front of it and a weapon in front
-#of that, all facing the same way. It needs rotation, a redstone signal and ammunition.
+#Weapons that Create's rotation drives. A weapon is a mount, a cog in front of it and the weapon in front of that, all
+#facing the same way. Each weapon has its own mount and cog. A Laser Rifle stands on a Weapon Cog and a Weapon Mount, and a
+#Boxing Glove on a Glove Cog and a Glove Mount. A weapon needs rotation and a redstone signal, and a laser needs ammunition.
 [weapons]
 	#If true, weapons work. If false, their parts never lock together and nothing fires.
 	enabled = true
@@ -1852,6 +2882,39 @@
 		# Default: 20
 		# Range: 0 ~ 1200
 		overpowerTicks = 20
+
+	#The Boxing Glove. It burns nothing. Each punch hurts what stands in front of the glove and pushes it away.
+	[weapons.glove]
+		#How fast the Glove Cog has to turn for the glove to punch, in RPM.
+		#Turning faster punches faster.
+		# Default: 16
+		# Range: 1 ~ 256
+		minimumSpeed = 16
+		#The load a glove puts on its Glove Cog, in su for each RPM. The load is there whenever the
+		#glove is locked together, punching or not.
+		# Default: 4.0
+		# Range: 0.0 ~ 1024.0
+		stress = 4.0
+		#How long one punch takes at minimumSpeed, in ticks (20 is a second). That is the wind up,
+		#the punch, the spring back and the rest before the next punch.
+		# Default: 55
+		# Range: 10 ~ 1200
+		punchTicks = 55
+		#How many times as fast the glove can punch. At twice minimumSpeed it punches twice as fast,
+		#up to this. A punch never comes sooner than half a second after the last, so each one hurts.
+		# Default: 4.0
+		# Range: 1.0 ~ 8.0
+		fastest = 4.0
+		#The harm of each punch (2 is a heart). It is the same at any speed.
+		# Default: 6.0
+		# Range: 0.0 ~ 1000.0
+		punchDamage = 6.0
+		#How hard a punch pushes what it hits away from the glove, in blocks a tick. A punch
+		#from a level glove also lifts it a little. Knockback resistance takes from the push. Players that knockback.scope covers
+		#are moved by that rule instead.
+		# Default: 1.0
+		# Range: 0.0 ~ 4.0
+		knockback = 1.0
 
 #With Create Cosmonautics installed. What a lit ring does for its bearer in space, and where ships come down from it.
 #A world without Create Cosmonautics won't have this section.

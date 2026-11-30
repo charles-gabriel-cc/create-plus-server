@@ -1,0 +1,86 @@
+[ad_astra_compatibility]
+	#Enable compatibility with Ad Astra?
+	adAstraCompatibility = true
+	#Energy the ring burns each second keeping its bearer breathing and protected there. A stronger bearer pays less.
+	# Default: 0.3
+	# Range: 0.0 ~ 1000.0
+	protectionCost = 0.3
+	#Suit needed for protection against heat/cold?
+	suitNeededForProtection = false
+	#Height at which the planets menu appears.
+	# Default: 5000.0
+	# Range: 600.0 ~ 10000.0
+	spaceHeight = 5000.0
+	#Central Batteries recharge lanterns regardless of planets.
+	batteriesRechargeAnywhere = false
+
+[hardlight_machines_fuel]
+	#Are construct furnaces powered by the ring?
+	ringPoweredFurnaces = true
+
+[additions]
+	#Should this addon output debug info into the latest.log on schematic to construct import?
+	debugSchematics = true
+	#Disables fatigue/diminishing of deed points - not to be confused with emotionDecay!
+	disableFatigue = false
+	#Be able to carry lantern(s) in inventory.
+	lanternsInInventory = false
+
+[oaths]
+	#Does recharging from lantern cause you to recite the oath in the chat?
+	#Allowed Values: DISABLED, AREA, BROADCAST
+	oath = "AREA"
+
+		[oaths.chat_texts.green]
+			#Opening chat line for the green lantern oath.
+			start = "In brightest day, in blackest night, no evil shall escape my sight..."
+			#Closing chat line for the green lantern oath.
+			finish = "...Let those who worship evil's might, beware my power: GREEN LANTERN'S LIGHT!"
+
+		[oaths.chat_texts.yellow]
+			#Opening chat line for the yellow lantern oath.
+			start = "In blackest day, in brightest night, beware your fears made into light..."
+			#Closing chat line for the yellow lantern oath.
+			finish = "...Let those who try to stop what's right, burn like his power: SINESTRO'S MIGHT!"
+
+		[oaths.chat_texts.red]
+			#Opening chat line for the red lantern oath.
+			start = "With blood and rage of crimson red, ripped from a corpse so freshly dead..."
+			#Closing chat line for the red lantern oath.
+			finish = "...Together with our hellish hate, we'll burn you all: THAT IS YOUR FATE!"
+
+		[oaths.chat_texts.blue]
+			#Opening chat line for the blue lantern oath.
+			start = "In fearful day, in raging night, with strong hearts full, our souls ignite..."
+			#Closing chat line for the blue lantern oath.
+			finish = "...When all seems lost in the War of Light, look to the stars: FOR HOPE BURNS BRIGHT!"
+
+		[oaths.chat_texts.violet]
+			#Opening chat line for the violet lantern oath.
+			start = "For hearts long lost and full of fright, for those alone in blackest night..."
+			#Closing chat line for the violet lantern oath.
+			finish = "...Accept our ring and join our fight, for love conquers all: WITH VIOLET LIGHT!"
+
+		[oaths.chat_texts.orange]
+			#Opening chat line for the orange lantern oath.
+			start = "What's mine is mine and mine and mine, and mine and mine and mine..."
+			#Closing chat line for the orange lantern oath.
+			finish = "...NOT YOURS!"
+
+		[oaths.chat_texts.indigo]
+			#Opening chat line for the indigo lantern oath.
+			start = "Tor lorek san, bor nakka mur, natromo faan tornek wot ur..."
+			#Closing chat line for the indigo lantern oath.
+			finish = "...Ter lantern lo abiv kar!"
+
+		[oaths.chat_texts.black]
+			#Opening chat line for the black lantern oath.
+			start = "The Blackest Night falls from the skies, the darkness grows as all light dies..."
+			#Closing chat line for the black lantern oath.
+			finish = "...By my black hand, the dead shall rise!"
+
+		[oaths.chat_texts.white]
+			#Opening chat line for the white lantern oath.
+			start = "In brightest day, in darkest night, let there be light..."
+			#Closing chat line for the white lantern oath.
+			finish = "...LIVE!"

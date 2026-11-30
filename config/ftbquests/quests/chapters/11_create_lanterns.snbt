@@ -1,0 +1,101 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "11_create_lanterns"
+	group: "15B95E6D8C72FAAF"
+	icon: {
+		id: "createlanterns:power_ring"
+	}
+	id: "2BE7E6C0D9CDBB48"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [ "3EB3A4C619FB7563" ]
+			icon: {
+				id: "createlanterns:book_of_oa"
+			}
+			id: "3AAF67C5806BFA2D"
+			rewards: [
+				{
+					id: "504F330318E903B8"
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "432254869426E2E0"
+					item: {
+						count: 1
+						id: "createlanterns:book_of_oa"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3AAF67C5806BFA2D" ]
+			icon: {
+				id: "createlanterns:power_battery"
+			}
+			id: "30F84CCAA47CE0D6"
+			optional: true
+			rewards: [
+				{
+					id: "57CE1D669E94A3EB"
+					type: "xp"
+					xp: 70
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "481C8D080B5E673B"
+					item: {
+						count: 1
+						id: "createlanterns:power_battery"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "30F84CCAA47CE0D6" ]
+			icon: {
+				id: "createlanterns:power_ring"
+			}
+			id: "3E03074D23455775"
+			optional: true
+			rewards: [
+				{
+					id: "5426B2A25102852C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					id: "4222FE06C25BA677"
+					item: {
+						count: 1
+						id: "createlanterns:power_ring"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: 0.0d
+		}
+	]
+}

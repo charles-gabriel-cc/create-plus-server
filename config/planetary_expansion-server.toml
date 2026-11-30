@@ -1,0 +1,41 @@
+#Planet storms from Planetary Expansion
+[storms]
+	#Enable storms (Mars: dust storms, Ice World and Thalassa: blizzards, Venus: acid rain)
+	enabled = true
+	#Frequency multiplier. 2.0 = twice as many storms, 0.5 = half
+	# Default: 1.0
+	# Range: 0.05 ~ 20.0
+	frequency = 1.0
+	#Duration multiplier for each storm
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	duration = 1.0
+	#Wind strength multiplier on players, entities and ships. 0 = no push
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	windStrength = 1.0
+	#Wind pushes Sable physics structures that have wheels (vehicles).
+	#Structures without wheels resting on the ground (bases) never move.
+	pushShips = true
+	#Wind also pushes structures WITHOUT wheels while they are airborne (flying ships)
+	pushFlyingShips = true
+	#Damage of each rock hit in the dust storm (1.0 = half a heart). 0 = no damage
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	dustDamage = 1.0
+	#Blizzards freeze players who are outdoors
+	blizzardFreezing = true
+	#Outdoor Create windmills spin faster during storms (normal up to x1.6, severe up to x2.5)
+	windmillBoost = true
+	#Venus heat per second without Hazard Armor (1.0 = half a heart per second once the armor is worn out). 0 = no heat
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	venusHeat = 1.0
+	#Acid rain damage per second outdoors (1.0 = half a heart in severe rain, half that in normal rain). 0 = no damage
+	# Default: 1.0
+	# Range: 0.0 ~ 20.0
+	acidRainDamage = 1.0
+	#Acid rain destroys wool, wood and plants that are outdoors
+	acidRainCorrosion = true
+	#Lightning (visual only: no fire or damage) during severe acid rain
+	acidRainLightning = true

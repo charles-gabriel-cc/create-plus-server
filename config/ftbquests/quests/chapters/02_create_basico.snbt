@@ -1,0 +1,265 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "02_create_basico"
+	group: "134E8CD82A55EB32"
+	icon: {
+		id: "create:andesite_alloy"
+	}
+	id: "2B12840514F8295A"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "3E21B88C2B6DCA05"
+			rewards: [
+				{
+					id: "5EBD87AA1BF6D3FC"
+					type: "xp"
+					xp: 35
+				}
+				{
+					count: 8
+					id: "519505124A1025A1"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.3d
+			tasks: [
+				{
+					count: 8L
+					id: "499F98A048BF7B65"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [ "3E21B88C2B6DCA05" ]
+			icon: {
+				id: "create:wrench"
+			}
+			id: "356022102EB812E4"
+			rewards: [
+				{
+					id: "5BBF43218EAA17D3"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "5121C19175844D36"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4E9389AE8296EBB4"
+					item: {
+						count: 1
+						id: "create:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [ "3E21B88C2B6DCA05" ]
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "3CDF50862AD6CA39"
+			rewards: [
+				{
+					id: "5FA4930641FBCAA2"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 4
+					id: "5FEE809AB0448DC8"
+					item: {
+						count: 1
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "460B8C6958063B77"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [ "3CDF50862AD6CA39" ]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "3B73728DB3CA8972"
+			rewards: [
+				{
+					id: "506F8BC711DB2C7F"
+					type: "xp"
+					xp: 55
+				}
+				{
+					count: 4
+					id: "5189336C71DF39E6"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4C4B27263FA8D228"
+					item: {
+						count: 1
+						id: "create:mechanical_press"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [ "3B73728DB3CA8972" ]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "329F874B7F63B35F"
+			rewards: [
+				{
+					id: "53AD0CF2B54A7352"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "53AB09CBB7B9BE38"
+					item: {
+						count: 1
+						id: "create:basin"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4D927F7EC621B1B9"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [ "3CDF50862AD6CA39" ]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "339D8BAF376FD235"
+			optional: true
+			rewards: [
+				{
+					id: "5DE482A30D484830"
+					type: "xp"
+					xp: 45
+				}
+				{
+					count: 2
+					id: "56B7D8723E8EC170"
+					item: {
+						count: 1
+						id: "create:andesite_funnel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "4ADC179A89850150"
+					item: {
+						count: 1
+						id: "create:belt_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [ "3B73728DB3CA8972" ]
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "372A9C4118B48C44"
+			optional: true
+			rewards: [
+				{
+					id: "56B78B1B8742297B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [
+				{
+					id: "480D6AA05F886AD2"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 2.5d
+		}
+	]
+}

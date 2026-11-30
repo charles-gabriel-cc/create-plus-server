@@ -233,6 +233,8 @@
 		enableCommandNodes = true
 		#Allow Send Chat Message nodes to broadcast nearby: the same sub-level, or a centered 3x3 chunk area in the main world. Private messages remain available when disabled. The legacy config key is retained so existing opt-outs keep working.
 		allowGlobalChatBroadcast = true
+		#Experimental diagnostic feature. Not intended to be enabled. Collects graph and node timings only while a profiler sidebar is open; measurements add overhead while active.
+		nodeGraphProfiler = false
 
 	#Advanced Contraption Controller and Ship Control Module tuning
 	[server.ship_control]
