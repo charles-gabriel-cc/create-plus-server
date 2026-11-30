@@ -37,12 +37,14 @@ resourcepacks/*.zip
 !mods/clanternsadditions-1.4.2.jar
 !mods/compactgearbox-1.0.2.jar
 !mods/create_adventurers_harness-1.2-NeoForge-1.21.1.jar
+!mods/create_thaumaturgy-1.21.1-0.16.0.jar
 !mods/createlanterns-alpha-20.63.jar
 !mods/createplus-carryon-fix-1.0.0.jar
 !mods/createplus-harness-recipes-1.0.0.jar
 !mods/createplus-keybind-defaults-1.0.0.jar
 !mods/createplus-sculksaur-loot-1.0.0.jar
 !mods/createplus-sky-throttle-1.0.0.jar
+!mods/crush-depth-1.11.1.jar
 !mods/ftb-essentials-neoforge-2101.1.10.jar
 !mods/ftb-library-neoforge-2101.1.39.jar
 !mods/ftb-quests-neoforge-2101.1.38.jar

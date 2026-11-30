@@ -2500,6 +2500,11 @@ hash = "d6c17b9756d8b9491b1813a3a999f78918e268809f904e4739719a7eed82719b"
 metafile = true
 
 [[files]]
+file = "mods/artsandcrafts.pw.toml"
+hash = "9a23844ade250fbab5156335da02da6184e3256394ef7d8a146fbcd488111093"
+metafile = true
+
+[[files]]
 file = "mods/astemir-re-lib.pw.toml"
 hash = "4b3fc257c9fcae648740534219d3e1e6e3f3d2755ab0a0e8ad0d153e1a457261"
 metafile = true
@@ -2688,6 +2693,11 @@ hash = "d901f874a1e09747b8d0d072c38c426eceead1f29c8ba36680f8f0082996b152"
 metafile = true
 
 [[files]]
+file = "mods/cosmonautics-deep-air.pw.toml"
+hash = "ee0fdf638745dfff92320b76eceef0ada67b2ac1a270dcbb70bc1b309a999d5c"
+metafile = true
+
+[[files]]
 file = "mods/create-access-denied.pw.toml"
 hash = "681f6ca6f8189dfc2d802c1852d8b0d5fef63f9f314f299da96be2887301ec91"
 metafile = true
@@ -2785,6 +2795,11 @@ metafile = true
 [[files]]
 file = "mods/create-dragons-plus.pw.toml"
 hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
+metafile = true
+
+[[files]]
+file = "mods/create-encased.pw.toml"
+hash = "219c8225dfb1dd6096c1324993545041be6f6afabecf069f5074b75e0394c33b"
 metafile = true
 
 [[files]]
@@ -2892,6 +2907,10 @@ file = "mods/create_adventurers_harness-1.2-NeoForge-1.21.1.jar"
 hash = "ba6b2c5d9f446a4d0125cf5be90767a392a96e4f8f8cf164a38605287f574a5a"
 
 [[files]]
+file = "mods/create_thaumaturgy-1.21.1-0.16.0.jar"
+hash = "3f2b21b3c106065db0e22c5159cad1b42d4e1417ece311de453e31b72b2200c0"
+
+[[files]]
 file = "mods/createlanterns-alpha-20.63.jar"
 hash = "52181391f103bd735110dc8420e999d04105ce4236c23901e552bbfd69b19394"
 
@@ -2919,6 +2938,10 @@ hash = "1712e7b8e3cba95301e8264a0cd71824e01756e6dcbd0a7aa6e391e37b115acb"
 [[files]]
 file = "mods/createplus-sky-throttle-1.0.0.jar"
 hash = "86be7f8e2991323ada3f495498a12b0f707361983277f16d6b2bc9de121c0ed5"
+
+[[files]]
+file = "mods/crush-depth-1.11.1.jar"
+hash = "50b4b3f2a7851f1d2d08c547c08b719c2b14f598275f951a9e58a96082e5b678"
 
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
@@ -3209,6 +3232,11 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+metafile = true
+
+[[files]]
+file = "mods/jinxedlib.pw.toml"
+hash = "3e554dc66addcfd71cb63622490742566a640ff0ed45366814aa901945bb4ebc"
 metafile = true
 
 [[files]]
