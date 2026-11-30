@@ -69,6 +69,7 @@ KNOWN_CLIENT_PREFIXES = (
     "sodium-neoforge",
     "sounds-",
     "statuseffectbars",
+    "tipsmod-",
     "toomanyrecipeviewers",
     "voxy-",
     "yeetusexperimentus",
