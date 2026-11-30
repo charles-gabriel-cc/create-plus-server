@@ -27,7 +27,7 @@
 	chapter_group.15B95E6D8C72FAAF.title: "Poderes, Aventura \\& Combate"
 	chapter_group.17CD2441F7D04BF2.title: "Vida no Servidor"
 	chapter_group.1AE0315F6836BAA6.title: "Comece por Aqui"
-	file.0000000000000001.title: "Create+ | Guia \\& Quests"
+	file.0000000000000001.title: "Certamente é um servidor | Guia \\& Quests"
 	quest.309E9C99266E0F23.quest_desc: [
 		"Este livro foi organizado por objetivo — você não precisa decorar nomes de mods!"
 		"Siga os 6 cartões desta linha para dominar o básico em 2 minutos e depois escolha qualquer aba à esquerda."
@@ -36,7 +36,7 @@
 		"{\"text\": \"[★ Abrir menu /guia no chat]\", \"color\": \"gold\", \"bold\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia\"}, \"hoverEvent\": {\"action\": \"show_text\", \"value\": {\"text\": \"Clique para executar /guia no chat\", \"color\": \"yellow\"}}}"
 	]
 	quest.309E9C99266E0F23.quest_subtitle: "Seu ponto de partida no servidor"
-	quest.309E9C99266E0F23.title: "1. Bem-vindo ao Create+!"
+	quest.309E9C99266E0F23.title: "1. Bem-vindo ao Certamente é um servidor!"
 	quest.30A5FD7AF0743420.quest_desc: [
 		"Chega de perder níveis ou depender da sorte na mesa de encantamento!"
 		"Use o Blaze Enchanter com XP líquido para encantar ferramentas e livros de forma controlada."
@@ -247,7 +247,6 @@
 		"- Create: Lanterns: G (habilidades), R (alternar/recarregar), Alt + B (bateria)"
 		""
 		"Não tem botões laterais no mouse? Você pode trocar qualquer tecla livremente em Opções -> Controles!"
-		"{\"text\": \"[★ Ver resumo de teclas no chat]\", \"color\": \"gold\", \"bold\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia teclas\"}, \"hoverEvent\": {\"action\": \"show_text\", \"value\": {\"text\": \"Clique para executar /guia teclas no chat\", \"color\": \"yellow\"}}}"
 	]
 	quest.37EAF6A47CE672EB.quest_subtitle: "Mochila (O), Voz (Mouse 5), Zoom (Mouse 4) e Lanternas"
 	quest.37EAF6A47CE672EB.title: "4. Atalhos \\& Teclas Prontas"
@@ -269,8 +268,6 @@
 	quest.3AAF67C5806BFA2D.quest_desc: [
 		"Quer voar, criar construtos de energia e usar poderes das Tropas de Lanternas?"
 		"Comece pelo Livro de Oa (Book of Oa) para ver as receitas e diferenças de cada cor!"
-		""
-		"{\"text\": \"[★ Ver teclas dos Lanternas no chat]\", \"color\": \"gold\", \"bold\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia lanternas\"}, \"hoverEvent\": {\"action\": \"show_text\", \"value\": {\"text\": \"Clique para executar /guia lanternas no chat\", \"color\": \"yellow\"}}}"
 	]
 	quest.3AAF67C5806BFA2D.quest_subtitle: "Conheça as Tropas de Lanternas e suas receitas"
 	quest.3AAF67C5806BFA2D.title: "Livro de Oa (Book of Oa)"
@@ -331,8 +328,6 @@
 	quest.3E21B88C2B6DCA05.quest_desc: [
 		"Combine Andesito com Pepitas de Ferro ou Zinco na bancada."
 		"Dica: mais tarde, fazendo no Misturador Mecânico (Mixer) você gasta metade dos recursos!"
-		""
-		"{\"text\": \"[★ Ver guia rápido do Create no chat]\", \"color\": \"gold\", \"bold\": true, \"clickEvent\": {\"action\": \"run_command\", \"value\": \"/guia create\"}, \"hoverEvent\": {\"action\": \"show_text\", \"value\": {\"text\": \"Clique para executar /guia create no chat\", \"color\": \"yellow\"}}}"
 	]
 	quest.3E21B88C2B6DCA05.quest_subtitle: "A base de quase todas as máquinas do Create"
 	quest.3E21B88C2B6DCA05.title: "Liga de Andesito"

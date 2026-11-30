@@ -79,9 +79,6 @@ public final class ServerHelp {
                 .executes(ctx -> sendGuideMenu(ctx.getSource()))
                 .then(Commands.literal("comandos").executes(ctx -> sendHelp(ctx.getSource())))
                 .then(Commands.literal("claims").executes(ctx -> sendClaimsGuide(ctx.getSource())))
-                .then(Commands.literal("teclas").executes(ctx -> sendKeysGuide(ctx.getSource())))
-                .then(Commands.literal("create").executes(ctx -> sendCreateGuide(ctx.getSource())))
-                .then(Commands.literal("lanternas").executes(ctx -> sendLanternsGuide(ctx.getSource())))
         );
     }
 
@@ -110,7 +107,7 @@ public final class ServerHelp {
             .append(runBtn("/guia claims", "/guia claims", "Como proteger terrenos, criar party e proteger aeronaves", ChatFormatting.GREEN))
             .append(Component.literal(".\n").withStyle(ChatFormatting.GRAY))
             .append(Component.literal("  Use ").withStyle(ChatFormatting.GRAY))
-            .append(runBtn("/guia", "/guia", "Abrir menu interativo do servidor (comandos, claims, teclas, Create e Lanternas)", ChatFormatting.GOLD))
+            .append(runBtn("/guia", "/guia", "Abrir menu interativo do servidor (comandos e claims)", ChatFormatting.GOLD))
             .append(Component.literal(" ou ").withStyle(ChatFormatting.GRAY))
             .append(runBtn("/comandos", "/comandos", "Clique para ver todos os comandos", ChatFormatting.YELLOW))
             .append(Component.literal(" para ver detalhes.\n").withStyle(ChatFormatting.GRAY))
@@ -475,19 +472,13 @@ public final class ServerHelp {
         MutableComponent msg = Component.empty();
         msg.append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
             .append(Component.literal("  Guia Interativo ").withStyle(ChatFormatting.GOLD, ChatFormatting.BOLD))
-            .append(Component.literal("• Create+\n").withStyle(ChatFormatting.YELLOW))
+            .append(Component.literal("• Certamente é um servidor\n").withStyle(ChatFormatting.YELLOW))
             .append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
             .append(Component.literal("  Escolha um tema clicando abaixo:\n\n").withStyle(ChatFormatting.GRAY))
             .append(Component.literal("  "))
             .append(runBtn("[Comandos]", "/guia comandos", "Ver /sethome, /home, /tpa, /warp, /oclaims", ChatFormatting.AQUA))
             .append(Component.literal("  "))
             .append(runBtn("[Claims]", "/guia claims", "Proteger terrenos (Mapa M), Party e Aeronaves", ChatFormatting.GREEN))
-            .append(Component.literal("  "))
-            .append(runBtn("[Teclas]", "/guia teclas", "Mochila (O), Voz, Zoom, Ponder e Lanternas", ChatFormatting.YELLOW))
-            .append(Component.literal("\n  "))
-            .append(runBtn("[Create]", "/guia create", "Como começar a automatizar no Create", ChatFormatting.GOLD))
-            .append(Component.literal("  "))
-            .append(runBtn("[Lanternas]", "/guia lanternas", "Anéis de Poder, Baterias e atalhos G / R / Alt+B", ChatFormatting.LIGHT_PURPLE))
             .append(Component.literal("\n\n  Dica: abra o Livro de Quests (FTB) para o Guia Rápido por objetivo!\n")
                 .withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC))
             .append(Component.literal(DIVIDER).withStyle(ChatFormatting.DARK_GRAY));
@@ -512,64 +503,6 @@ public final class ServerHelp {
             .append(Component.literal("  "))
             .append(quickCmd("/oparties", "/oparties "))
             .append(Component.literal("  "))
-            .append(runBtn("[← Voltar ao /guia]", "/guia", "Voltar ao menu principal", ChatFormatting.GOLD))
-            .append(Component.literal("\n" + DIVIDER).withStyle(ChatFormatting.DARK_GRAY));
-
-        source.sendSuccess(() -> msg, false);
-        return 1;
-    }
-
-    private static int sendKeysGuide(CommandSourceStack source) {
-        MutableComponent msg = Component.empty();
-        msg.append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
-            .append(Component.literal("  Guia Rápido ").withStyle(ChatFormatting.GOLD, ChatFormatting.BOLD))
-            .append(Component.literal("• Teclas & Atalhos\n").withStyle(ChatFormatting.GREEN))
-            .append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
-            .append(bullet("O", "Abre sua Mochila (Sophisticated Backpacks) equipada nas costas"))
-            .append(bullet("W (segurar)", "Abre o tutorial 3D do Ponder sobre qualquer item/bloco"))
-            .append(bullet("Mouse 5", "Voice Chat (falar no servidor)"))
-            .append(bullet("Mouse 4", "Zoom"))
-            .append(bullet("G / R / Alt + B", "Create: Lanterns (habilidades, alternar/recarregar e bateria)"))
-            .append(Component.literal("\n  Sem botões laterais no mouse? Troque livremente em Opções -> Controles.\n")
-                .withStyle(ChatFormatting.GRAY, ChatFormatting.ITALIC))
-            .append(Component.literal("  "))
-            .append(runBtn("[← Voltar ao /guia]", "/guia", "Voltar ao menu principal", ChatFormatting.GOLD))
-            .append(Component.literal("\n" + DIVIDER).withStyle(ChatFormatting.DARK_GRAY));
-
-        source.sendSuccess(() -> msg, false);
-        return 1;
-    }
-
-    private static int sendCreateGuide(CommandSourceStack source) {
-        MutableComponent msg = Component.empty();
-        msg.append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
-            .append(Component.literal("  Guia Rápido ").withStyle(ChatFormatting.GOLD, ChatFormatting.BOLD))
-            .append(Component.literal("• Começando no Create\n").withStyle(ChatFormatting.YELLOW))
-            .append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
-            .append(bullet("1. Liga de Andesito", "Combine Andesito + Pepitas de Ferro/Zinco"))
-            .append(bullet("2. Energia (SU)", "Coloque uma Roda d'Água com água correndo ao redor"))
-            .append(bullet("3. Prensa & Misturador", "Faça chapas metálicas e ligas (Latão com Blaze Burner)"))
-            .append(bullet("4. Aprenda em 3D", "Segure W em qualquer peça no inventário ou EMI"))
-            .append(Component.literal("\n  "))
-            .append(runBtn("[← Voltar ao /guia]", "/guia", "Voltar ao menu principal", ChatFormatting.GOLD))
-            .append(Component.literal("\n" + DIVIDER).withStyle(ChatFormatting.DARK_GRAY));
-
-        source.sendSuccess(() -> msg, false);
-        return 1;
-    }
-
-    private static int sendLanternsGuide(CommandSourceStack source) {
-        MutableComponent msg = Component.empty();
-        msg.append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
-            .append(Component.literal("  Guia Rápido ").withStyle(ChatFormatting.GOLD, ChatFormatting.BOLD))
-            .append(Component.literal("• Create: Lanterns\n").withStyle(ChatFormatting.LIGHT_PURPLE))
-            .append(Component.literal(DIVIDER + "\n").withStyle(ChatFormatting.DARK_GRAY))
-            .append(bullet("Livro de Oa", "Crafte o Book of Oa para ver todas as cores de Tropas e receitas"))
-            .append(bullet("Bateria de Poder", "Recarregue seu Anel na Bateria da mesma cor"))
-            .append(bullet("Tecla G", "Roda / uso de habilidades do anel"))
-            .append(bullet("Tecla R", "Alternar modo / recarregar"))
-            .append(bullet("Alt + B", "Menu rápido da bateria / anel"))
-            .append(Component.literal("\n  "))
             .append(runBtn("[← Voltar ao /guia]", "/guia", "Voltar ao menu principal", ChatFormatting.GOLD))
             .append(Component.literal("\n" + DIVIDER).withStyle(ChatFormatting.DARK_GRAY));
 

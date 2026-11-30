@@ -1786,11 +1786,11 @@ hash = "5c6af00b8b5f814954bd82b6f92d9f0c2c05ef03993948a5700a778cd4ce9366"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa5b86993b9a1c48451081c7a891fbba9c1c85df394c1283d6a6ad6ff929536a"
+hash = "fb2676f14194df3e734be5cdfd75e8a107350c0cd091cd63168a7658955c3fe1"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "aa5b86993b9a1c48451081c7a891fbba9c1c85df394c1283d6a6ad6ff929536a"
+hash = "fb2676f14194df3e734be5cdfd75e8a107350c0cd091cd63168a7658955c3fe1"
 
 [[files]]
 file = "config/fzzy_config/keybinds.toml"

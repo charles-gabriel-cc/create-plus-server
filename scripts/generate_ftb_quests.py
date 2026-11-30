@@ -314,7 +314,7 @@ def build_chapters() -> list[ChapterSpec]:
         quests=[
             check_q(
                 "guia_boas_vindas",
-                "1. Bem-vindo ao Create+!",
+                "1. Bem-vindo ao Certamente é um servidor!",
                 "Seu ponto de partida no servidor",
                 "ftbquests:book",
                 0.0,
@@ -387,7 +387,6 @@ def build_chapters() -> list[ChapterSpec]:
                     "- Create: Lanterns: G (habilidades), R (alternar/recarregar), Alt + B (bateria)",
                     "",
                     "Não tem botões laterais no mouse? Você pode trocar qualquer tecla livremente em Opções -> Controles!",
-                    guia_btn("teclas", "Ver resumo de teclas no chat"),
                 ],
                 deps=["guia_ponder_jade"],
                 xp=25,
@@ -484,8 +483,6 @@ def build_chapters() -> list[ChapterSpec]:
                 [
                     "Combine Andesito com Pepitas de Ferro ou Zinco na bancada.",
                     "Dica: mais tarde, fazendo no Misturador Mecânico (Mixer) você gasta metade dos recursos!",
-                    "",
-                    guia_btn("create", "Ver guia rápido do Create no chat"),
                 ],
                 count=8,
                 xp=35,
@@ -1193,8 +1190,6 @@ def build_chapters() -> list[ChapterSpec]:
                 [
                     "Quer voar, criar construtos de energia e usar poderes das Tropas de Lanternas?",
                     "Comece pelo Livro de Oa (Book of Oa) para ver as receitas e diferenças de cada cor!",
-                    "",
-                    guia_btn("lanternas", "Ver teclas dos Lanternas no chat"),
                 ],
                 deps=["guia_ferro"],
                 xp=45,
@@ -1472,7 +1467,7 @@ def validate_and_emit(chapters: list[ChapterSpec], all_items: set[str], output_d
     ]
     group_ids: dict[str, str] = {}
     lang_entries: list[tuple[str, str | list[str]]] = [
-        ("file.0000000000000001.title", "Create+ | Guia & Quests"),
+        ("file.0000000000000001.title", "Certamente é um servidor | Guia & Quests"),
     ]
 
     for gkey, gtitle in groups_meta:
