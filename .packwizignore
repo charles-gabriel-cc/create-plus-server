@@ -27,6 +27,9 @@ config/spark/tmp
 config/spark/tmp/**
 config/spark/tmp-client
 config/spark/tmp-client/**
+config/emi-accelerator/stack-cache.emic
+config/euphoria_patcher/.data.json
+config/voicechat/username-cache.json
 .prelaunch_ok
 
 mods/*.jar

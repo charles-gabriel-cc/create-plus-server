@@ -1,0 +1,48 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+clientSideOnly = true
+
+[[mods]]
+modId = "punchy_sable_compat"
+version = "1.0.0"
+displayName = "Punchy x Sable & Lanterns Compat"
+description = '''Client-side compatibility fixes for Punchy / Punchy Moves with Sable (Create: Aeronautics airship walk animation), Create: Lanterns (duplicate first-person flight hands), and Thaumaturge (Thaumometer duplicate hands).'''
+
+[[mixins]]
+config = "punchy_sable_compat.mixins.json"
+
+[[dependencies.punchy_sable_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.punchy_sable_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.punchy_sable_compat]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.punchy_sable_compat]]
+modId = "punchy_moves"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[dependencies.punchy_sable_compat]]
+modId = "punchy"
+type = "required"
+versionRange = "[3.0,)"
+ordering = "AFTER"
+side = "CLIENT"

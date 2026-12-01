@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.compat.punchysable.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerMotionMixin",
+    "LocomotionControllerMixin",
+    "PunchyConfigMixin",
+    "PunchyArmRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

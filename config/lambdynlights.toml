@@ -1,6 +1,6 @@
 # LambDynamicLights configuration.
 # The dynamic lights mode
-mode = "fancy"
+mode = "fast"
 # The chunk rebuild scheduler mode (immediate, culling).
 chunk_rebuild_scheduler = "culling"
 
@@ -329,6 +329,12 @@ chunk_rebuild_scheduler = "culling"
 				propeller_bearing_contraption = true
 				gust = true
 
+			[light_sources.settings.entities.create_thaumaturgy]
+				grasp = true
+				colossus_cog = true
+				vat_plate = true
+				brass_colossus = true
+
 			[light_sources.settings.entities.create]
 				carriage_contraption = true
 				seat = true
@@ -339,6 +345,11 @@ chunk_rebuild_scheduler = "culling"
 				super_glue = true
 				crafting_blueprint = true
 				potato_projectile = true
+
+			[light_sources.settings.entities.arts_and_crafts]
+				floating_block = true
+				chest_boat = true
+				boat = true
 
 			[light_sources.settings.entities.paladins]
 				barrier = true
@@ -592,6 +603,91 @@ chunk_rebuild_scheduler = "culling"
 
 			[light_sources.settings.entities.farmersdelight]
 				rotten_tomato = true
+
+			[light_sources.settings.entities.alexscaves]
+				gammaroach = true
+				caniac = true
+				thrown_ice_cream_scoop = true
+				lanternfish = true
+				thrown_waste_drum = true
+				seeking_arrow = true
+				forsaken = true
+				tremorzilla = true
+				falling_guano = true
+				ink_bomb = true
+				atlatitan = true
+				cinder_brick = true
+				moving_metal_block = true
+				trilocaris = true
+				sugar_staff_hex = true
+				teletor = true
+				watcher = true
+				spinning_peppermint = true
+				quarry_smasher = true
+				gumbeeper = true
+				caramel_cube = true
+				candicorn = true
+				soda_bottle_rocket = true
+				tephra = true
+				brainiac = true
+				falling_tree_block = true
+				notor = true
+				depth_charge = true
+				magnetron = true
+				corrodent = true
+				crushed_block = true
+				sweetish_fish = true
+				extinction_spear = true
+				hullbreaker = true
+				luxtructosaurus = true
+				deep_one_mage = true
+				dark_arrow = true
+				gum_worm_segment = true
+				gumball = true
+				radgill = true
+				underzealot = true
+				wave = true
+				magnetic_weapon = true
+				submarine = true
+				gummy_bear = true
+				licowitch = true
+				guano = true
+				gum_worm = true
+				sea_pig = true
+				floater = true
+				vesper = true
+				beholder_eye = true
+				dinosaur_spirit = true
+				ferrouslime = true
+				candy_cane_hook = true
+				desolate_dagger = true
+				melted_caramel = true
+				water_bolt = true
+				limestone_spear = true
+				boundroid_winch = true
+				deep_one_knight = true
+				tripodfish = true
+				subterranodon = true
+				gossamer_worm = true
+				deep_one = true
+				gloomoth = true
+				nucleeper = true
+				mine_guardian = true
+				burrowing_arrow = true
+				mine_guardian_anchor = true
+				chest_boat = true
+				nuclear_explosion = true
+				boat = true
+				boundroid = true
+				falling_frostmint = true
+				vallumraptor = true
+				grottoceratops = true
+				tremorsaurus = true
+				relicheirus = true
+				raycat = true
+				gingerbread_man = true
+				frostmint_spear = true
+				nuclear_bomb = true
 
 			[light_sources.settings.entities.another_furniture]
 				seat = true

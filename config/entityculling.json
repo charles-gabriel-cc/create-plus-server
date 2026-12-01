@@ -72,7 +72,7 @@
     "cinematiccataclysm:ignis_cutscene"
   ],
   "disableF3": true,
-  "skipEntityCulling": true,
+  "skipEntityCulling": false,
   "skipBlockEntityCulling": false,
   "blockEntityFrustumCulling": true,
   "forceDisplayCulling": false,

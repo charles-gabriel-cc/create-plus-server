@@ -1561,10 +1561,6 @@ file = "config/emi-accelerator/reload-timings.json"
 hash = "c1c05ebf70a2926704a32a5eedacc09390a70e4a8dcb369481e3642a4c9416bf"
 
 [[files]]
-file = "config/emi-accelerator/stack-cache.emic"
-hash = "b75878680dc92f9a581ea95a71794a6a9b3ae7ed8d175f45ea82cf8dbf660da4"
-
-[[files]]
 file = "config/emi.css"
 hash = "554cebc5ff495d89baaa14845b932a14643468b74ef839e9850a1fb18ed01011"
 
@@ -1618,7 +1614,7 @@ hash = "bd66edf9d1a72cd717bbe9b17b41ffd16963b089493e5ddae3d3ad69153105ba"
 
 [[files]]
 file = "config/entityculling.json"
-hash = "443c304d3fadccc5a54f61cedcbc33f51f4907af22f62a038c4730a3ec2af59b"
+hash = "f5e95437baac9eded32545c13a5b7fc9dc3e3f4fb68a5b8c6ba7efb4499286dc"
 
 [[files]]
 file = "config/escalated-server.toml"
@@ -1627,10 +1623,6 @@ hash = "dc38be15cae51c0235f39c08d7055d09b5916234a7761270cc9035201d6cc788"
 [[files]]
 file = "config/etf_warnings.json"
 hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
-
-[[files]]
-file = "config/euphoria_patcher/.data.json"
-hash = "25abaed6d1d798b068294a0664ec09aee430781cf6d672f6fb9905e2e0e5f18f"
 
 [[files]]
 file = "config/euphoria_patcher/settings.toml"
@@ -1966,7 +1958,7 @@ hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
 
 [[files]]
 file = "config/lambdynlights.toml"
-hash = "9b505a32cad9cb1bb69580bcf7a92a48875e3c3c04d51fce593c0991e6e891d7"
+hash = "0224c525466183e7928ecd320d36ddbcd76c7fff5cef113941dbfb7f09fbb71c"
 
 [[files]]
 file = "config/let_it_walk-client.toml"
@@ -2102,7 +2094,7 @@ hash = "427b73dc77e029376b475557ee394c09d7aa3be4eb29d5c799b836ec4666dac7"
 
 [[files]]
 file = "config/nowheel.json"
-hash = "804a6ac8ecdd21bf40d1b91ad050891f284a580cddc703c2553f3e28824c2a68"
+hash = "c496610f769e4ae3d8acc9a4bca7c6421168e82c70c33ab1b18a78aad94b230d"
 
 [[files]]
 file = "config/numismatics-client.toml"
@@ -2499,10 +2491,6 @@ hash = "cd385ca1eeda4df612631e2713cc6d503793157ef8bd5518d736429e6c1ae474"
 [[files]]
 file = "config/voicechat/translations.properties"
 hash = "b258a94a5ed60fbf93b66c452c3d6e36b044f630741f90e5b13852a4805b235e"
-
-[[files]]
-file = "config/voicechat/username-cache.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"

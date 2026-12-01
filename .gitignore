@@ -6,6 +6,7 @@
 !/shaderpacks/
 !/config/
 !/scripts/
+!/custom-mods/
 !/.github/
 !/.gitignore
 !/.gitattributes
@@ -14,8 +15,6 @@
 !/.packwizignore
 !/README.md
 !/docs/
-/docs/*
-!/docs/MODS_PLANEJADOS.md
 !/sincronizar-github.bat
 !/packwiz-installer-bootstrap.jar
 !/atualizar-mods.bat
@@ -24,8 +23,10 @@
 /*.mrpack
 /.prelaunch_ok
 
-# Ignore Python bytecode cache
+# Ignore Python bytecode cache and custom mod build outputs
 /scripts/__pycache__/
+/custom-mods/*/build/
+/custom-mods/**/__pycache__/
 
 # Ignore disabled mods and connector cache inside mods/
 /mods/.connector/
@@ -46,6 +47,9 @@
 /config/xaero/
 /config/xaerohud.txt
 /config/xaeropatreon.txt
+/config/emi-accelerator/stack-cache.emic
+/config/euphoria_patcher/.data.json
+/config/voicechat/username-cache.json
 
 # Per-install config state the game regenerates on its own: kept out of Git and,
 # via sync_packwiz.align_config_index_with_git, out of the Packwiz index.

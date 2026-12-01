@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.1" />
   <img src="https://img.shields.io/badge/Loader-NeoForge%2021.1.265-E05A2B?style=for-the-badge" alt="NeoForge 21.1.265" />
-  <img src="https://img.shields.io/badge/Mods-265%20Client%20%2B%207%20Server-3B82F6?style=for-the-badge" alt="Mods" />
+  <img src="https://img.shields.io/badge/Mods-281%20Client%20%2B%208%20Server-3B82F6?style=for-the-badge" alt="Mods" />
   <img src="https://img.shields.io/badge/FTB%20Quests-458%20Quests%20%7C%2013%20Cap%C3%ADtulos-F59E0B?style=for-the-badge" alt="FTB Quests" />
   <img src="https://img.shields.io/badge/Deploy-EnxadaHost%20%2B%20AutoModpack-8B5CF6?style=for-the-badge" alt="EnxadaHost + AutoModpack" />
 </p>
@@ -46,13 +46,18 @@
 
 O servidor roda mods próprios desenvolvidos especificamente para o **Create+**, sem exigir instalações extras fora do pack:
 
-| Módulo | Onde fica | Função |
+| Módulo | Código-fonte / Destino | Função |
 | :--- | :--- | :--- |
-| **`createplus-keybind-defaults`** | `mods/` | Aplica automaticamente as teclas padrão do Create+ (inclusive em instalações existentes, respeitando teclas já personalizadas pelo jogador) e ajusta o botão *Reset* dos Controles. |
-| **`sculksaur-loot`** | `scripts/sculksaur-loot/` | Faz o Sculksaur dropar também o loot do Warden. |
-| **`sky-throttle`** | `scripts/sky-throttle/` | Otimização de desempenho do céu do Cosmonautics. |
-| **`createplus-required-packs`** | `server-mods/` | Gerenciamento de packs obrigatórios no servidor. |
-| **`createplus-server-help`** | `server-mods/` | Mensagem de boas-vindas ao entrar, comandos `/comandos` e `/ajuda`, feedback no `/tpaccept` e tradução PT-BR das mensagens do FTB Essentials. |
+| **`createplus-carryon-fix`** | [`custom-mods/carryon-fix/`](custom-mods/carryon-fix/) → `mods/` | Corrige slowness infinito ao desmontar no Carry On e estabiliza a renderização de mobs carregados. |
+| **`createplus-harness-recipes`** | [`custom-mods/harness-recipes/`](custom-mods/harness-recipes/) → `mods/` | Mantém apenas as versões Create do Adventurer's Harness craftáveis, oculta os demais no EMI e ajusta receitas/guia. |
+| **`createplus-keybind-defaults`** | [`custom-mods/keybind-defaults/`](custom-mods/keybind-defaults/) → `mods/` | Aplica automaticamente as teclas padrão do Create+ (em instalações novas e existentes, preservando teclas já personalizadas) e ajusta o botão *Reset* dos Controles. |
+| **`createplus-lantern-compat`** | [`custom-mods/lantern-compat/`](custom-mods/lantern-compat/) → `mods/` | Alimenta o Hard Light Adventurer's Harness e Backtanks do Create diretamente pelo anel de Lanterna e aplica visual Hard Light. |
+| **`punchy-sable-compat`** | [`custom-mods/punchy-sable-compat/`](custom-mods/punchy-sable-compat/) → `mods/` | Corrige animações de caminhada do Punchy Moves em aeronaves do Sable e mãos duplicadas com Create: Lanterns, Thaumaturge e Cobblemon. |
+| **`createplus-sculksaur-loot`** | [`custom-mods/sculksaur-loot/`](custom-mods/sculksaur-loot/) → `mods/` | Faz o Sculksaur dropar também o loot do Warden (incluindo *Heart of the Deep* e *Warden Carapace*). |
+| **`createplus-sky-throttle`** | [`custom-mods/sky-throttle/`](custom-mods/sky-throttle/) → `mods/` | Reduz a taxa de redesenho do plasma estelar do Cosmonautics (4 Hz em vez de 20 Hz) para ganhar FPS. |
+| **`createplus-required-packs`** | [`custom-mods/required-packs/`](custom-mods/required-packs/) → `server-mods/` | Envia aos jogadores ao entrar os resource packs extras definidos em `config/createplus_required_packs.json`. |
+| **`createplus-sable-homes`** | [`custom-mods/sable-homes/`](custom-mods/sable-homes/) → `server-mods/` | Integra `/sethome`, `/home`, `/delhome` e warps do FTB Essentials com construções móveis (sublevels) do Sable. |
+| **`createplus-server-help`** | [`custom-mods/server-help/`](custom-mods/server-help/) → `server-mods/` | Mensagem de boas-vindas ao entrar, comandos `/comandos` e `/ajuda`, feedback no `/tpaccept` e tradução PT-BR das mensagens do FTB Essentials. |
 | **Segurança & Infra** | `server-mods/` | `DirectAuth` (autenticação), `AntiXray`, `MinerTrack`, `FTB Essentials` e `friendsandfoes-statue-fix`. |
 
 ---
@@ -97,7 +102,7 @@ O modpack conta com um guia completo em português com **5 grupos**, **13 capít
 
 ## ⌨️ Teclas Padrão do Servidor (Create: Lanterns)
 
-Para evitar conflitos com os atalhos do **Create: Lanterns**, o modpack já aplica estas teclas por padrão tanto em instalações novas ([`configureddefaults/options.txt`](configureddefaults/options.txt)) quanto em instalações existentes ([`scripts/keybind-defaults`](scripts/keybind-defaults/src/main/java/com/createplus/keybinddefaults/KeybindDefaults.java)):
+Para evitar conflitos com os atalhos do **Create: Lanterns**, o mod [`custom-mods/keybind-defaults`](custom-mods/keybind-defaults/src/main/java/com/createplus/keybinddefaults/KeybindDefaults.java) aplica automaticamente estas teclas padrão tanto em instalações novas quanto em instalações existentes (preservando alterações já feitas pelo jogador):
 
 ### 💚 Create: Lanterns (originais mantidas)
 
@@ -136,8 +141,9 @@ Para evitar conflitos com os atalhos do **Create: Lanterns**, o modpack já apli
 ## 🎨 Resource Packs & Shaders Inclusos
 
 <details>
-<summary><b>📦 Resource Packs (9)</b></summary>
+<summary><b>📦 Resource Packs (12)</b></summary>
 
+- `Bare Bones 1.21.11.zip` + `Bare Bones x Fresh Animations 1.10.4.zip` + `Bare Bones x Mods.zip`
 - `FreshAnimations_v1.10.4.zip` + `FA+Quivers-v2.2.zip`
 - `HyperPunchy-v2.8.zip`
 - `Modded Swords x Punchy! 1.21.1 v1.3.2.zip`
@@ -210,5 +216,5 @@ Repositório sincronizado diretamente com o perfil **Create+** (`D:\Modrinth\pro
 | [`sincronizar-github.bat`](sincronizar-github.bat) | Sincroniza o Packwiz, cria commit e faz `git push origin main` (dispara deploy na EnxadaHost). |
 | `python scripts/sync_packwiz.py` | Sincroniza manualmente os metadados do Packwiz (`*.pw.toml`, `index.toml`, `pack.toml`). |
 | `python scripts/generate_ftb_quests.py` | Regera o livro de FTB Quests a partir dos mods instalados. |
-| `python scripts/keybind-defaults/build.py` | Recompila `mods/createplus-keybind-defaults-1.0.0.jar`. |
-| `python scripts/server-help/build.py` | Recompila `server-mods/createplus-server-help-1.0.0.jar`. |
+| `python custom-mods/keybind-defaults/build.py` | Recompila `mods/createplus-keybind-defaults-1.0.0.jar`. |
+| `python custom-mods/server-help/build.py` | Recompila `server-mods/createplus-server-help-1.0.0.jar`. |

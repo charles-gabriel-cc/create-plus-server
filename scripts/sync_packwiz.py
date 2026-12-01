@@ -593,6 +593,9 @@ def write_packwizignore(repo_root: str) -> None:
         "config/spark/tmp/**",
         "config/spark/tmp-client",
         "config/spark/tmp-client/**",
+        "config/emi-accelerator/stack-cache.emic",
+        "config/euphoria_patcher/.data.json",
+        "config/voicechat/username-cache.json",
         ".prelaunch_ok",
         "",
         "mods/*.jar",
@@ -609,6 +612,12 @@ def write_packwizignore(repo_root: str) -> None:
 
 
 def _is_ignored_config_rel(rel_path: str) -> bool:
+    if rel_path in {
+        "config/emi-accelerator/stack-cache.emic",
+        "config/euphoria_patcher/.data.json",
+        "config/voicechat/username-cache.json",
+    }:
+        return True
     parts = rel_path.split("/")
     if rel_path.endswith(".bak"):
         return True
