@@ -1997,6 +1997,10 @@ file = "config/lootr-common.toml"
 hash = "6813be512414c62f873395e189598ba693bb607eeeb799252e0525efd67c45b1"
 
 [[files]]
+file = "config/lss-server-config.yaml"
+hash = "bdcf6f16236080c763da254e0b41e290409831bb47e0dbfce058493e2605cda8"
+
+[[files]]
 file = "config/map_atlases-client.toml"
 hash = "67d3e1fbe5975da5234e47f8e154af4c1824c94f719a5a20aad7122e3af764ce"
 
@@ -3388,6 +3392,11 @@ metafile = true
 [[files]]
 file = "mods/loconautics.pw.toml"
 hash = "310b6b4073500a52c4f5162d6808b8e3153b1d48de665782e7adfedc88985e9b"
+metafile = true
+
+[[files]]
+file = "mods/lod-server-support.pw.toml"
+hash = "3d956e0ef1597e4c4a04757cbb5d3d29a9a07a2b0d84b5a6242cf57edaa10960"
 metafile = true
 
 [[files]]

@@ -1,0 +1,29 @@
+config_version: 1
+service:
+  enabled: true
+  require_permission: false
+lod:
+  distance:
+    default_chunks: 128
+    by_dimension:
+      "minecraft:overworld": 256
+      "minecraft:the_nether": 64
+      "minecraft:the_end": 128
+generation:
+  enabled: false
+network:
+  bandwidth:
+    per_player_mib_per_second: 10
+    global_mib_per_second: 30
+storage:
+  lod_store:
+    enabled: true
+    max_size_mib: 1024
+    backfill:
+      enabled: true
+      columns_per_second: 150
+privacy:
+  xray:
+    mode: "auto"
+far_players:
+  mode: "on"
