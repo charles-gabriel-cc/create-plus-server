@@ -2038,7 +2038,7 @@ hash = "ce17e22174f8d796e792c87dbe7c2cff8360686edfb59080adf905e26df144ea"
 
 [[files]]
 file = "config/moreculling.toml"
-hash = "cbae23a6b1c07273a79cbfb2f30a52844c30412001cabecac05b8aaa414a97a5"
+hash = "2150cb6f22353c6af99d5b8e31a813ac6f87b3c6ad8011b66ee5a1ffc5721cc3"
 
 [[files]]
 file = "config/mowziesmobs-client.toml"
@@ -2102,7 +2102,7 @@ hash = "427b73dc77e029376b475557ee394c09d7aa3be4eb29d5c799b836ec4666dac7"
 
 [[files]]
 file = "config/nowheel.json"
-hash = "c496610f769e4ae3d8acc9a4bca7c6421168e82c70c33ab1b18a78aad94b230d"
+hash = "e3f580e8412053f0923e4ff5024ad9180efe6d076d9a145a366ee69364d0083a"
 
 [[files]]
 file = "config/numismatics-client.toml"

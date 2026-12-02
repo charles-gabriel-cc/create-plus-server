@@ -1,6 +1,6 @@
 {
   "overrideEntityCulling": true,
   "tickCulling": true,
-  "distanceCulling": true,
+  "distanceCulling": false,
   "forceRemoving": false
 }

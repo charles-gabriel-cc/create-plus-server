@@ -22,10 +22,10 @@ Todas as configurações abaixo são **100% client-side** — não alteram o fun
 `Esc → Mods → Nowheel → Config`
 
 - **Tick culling:** `ON` (`"tickCulling": true`)
-- **Distance culling:** `ON` (`"distanceCulling": true`)
+- **Distance culling:** **MANTER EM `OFF`** (`"distanceCulling": false`)
 - **Override Entity Culling limits:** `ON` (`"overrideEntityCulling": true`)
 
-> O Nowheel 2.1.1 pausa o `clientTick` e renderização distante de block entities do Create fora da visão, possuindo compatibilidade nativa com o **Sable** (`SableCompat`).
+> O Nowheel 2.1.1 pausa o `clientTick` de block entities do Create fora da visão. O `SableCompat` do Nowheel 2.1.1 cobre apenas `Entity` (não `BlockEntity`), então `distanceCulling: true` oculta baús, ícones de *Redstone Link* e textos de placas dentro de dirigíveis do **Sable**.
 
 ### 2. EntityCulling (ocultar entidades da farm sem quebrar players no Sable)
 `Esc → Mods → EntityCulling → Config → General`
@@ -39,7 +39,12 @@ Todas as configurações abaixo são **100% client-side** — não alteram o fun
 
 - **Use Entity Culling:** **MANTER EM `OFF`** (`"use_entity_culling": false`)
 
-### 4. Flywheel / Colorwheel (modo `instancing` obrigatório)
+### 4. MoreCulling (placas em aeronaves do Sable)
+`Esc → Options → Video Settings → More Culling`
+
+- **Sign Text Culling:** **MANTER EM `OFF`** (`signTextCulling = false`) — evita que o texto de placas em dirigíveis do Sable suma dependendo da direção em que a placa está virada.
+
+### 5. Flywheel / Colorwheel (modo `instancing` obrigatório)
 
 > [!IMPORTANT]
 > **O modo `instancing` (`colorwheel:instancing`) DEVE permanecer ativado.** Não troque para `flywheel:indirect` nem desative o instancing.
@@ -49,18 +54,18 @@ Em `config/flywheel-client.toml` (ou via `/flywheel backend`):
 - `limitUpdates = true`
 - `lightSmoothness = "FLAT"`
 
-### 5. Better Biome Blend (custo de rebuild de chunks)
+### 6. Better Biome Blend (custo de rebuild de chunks)
 `Esc → Options → Video Settings → Quality`
 
 - Reduzir **Biome Blend** de `29x29` (raio `14`) para **`5x5` ou `7x7`** (raio `2`–`3`).
 - Com raio `14`, cada rebuild de chunk perto de uma farm calcula uma grade de 29×29 (841 blocos) para suavização de cor de bioma.
 
-### 6. LambDynamicLights
+### 7. LambDynamicLights
 `Esc → Options → Video Settings → Dynamic Lights` *(ou `Mods → LambDynamicLights → Config`)*
 
 - Trocar o modo de **`Fancy`** para **`Fast`** (ou **`Off`**).
 
-### 7. Ajustes opcionais (deixar ligados por padrão)
+### 8. Ajustes opcionais (deixar ligados por padrão)
 
 Os itens abaixo podem permanecer ligados normalmente e só precisam ser ajustados caso um perfil do Spark indique gargalo específico:
 
@@ -130,3 +135,13 @@ Se o FPS continuar baixo em algum ponto específico da base:
 ### 8. Avisos esperados na inicialização (não são erro)
 - **`Sable` + `Flywheel`:** o log exibe `NOTE: Sable is loaded with Flywheel. Sable contains extensive shader overrides and a full light-storage replacement.` — aviso esperado no modpack.
 - **`PowerGrid`:** o log exibe `Native backend failed to load. Accelerated solver will not be available!` — fallback automático para o solver em Java.
+
+### 9. Baús invisíveis, ícones do Redstone Link e texto de placas sumindo em aeronaves (`Sable` + `Nowheel`)
+- **Sintoma:** baús ficam invisíveis, ícones de filtro/itens em *Redstone Links* somem e textos de placas desaparecem dentro de dirigíveis/sub-levels do **Sable**.
+- **Causa:** o `Distance culling` do Nowheel 2.1.1 (`nowheel-2.1.1`) compara o `BlockPos` bruto do *plot* do Sable (a milhares de chunks do jogador) contra o raio de 8 chunks em volta do jogador. O `SableCompat` do Nowheel 2.1.1 só registra whitelist dinâmica para `Entity`, esquecendo `BlockEntity`, fazendo o `BlockEntityRenderDispatcherMixin` cancelar a renderização de todos os *Block Entities* da aeronave (e pausando o `clientTick` dos blocos do Create nela).
+- **Solução aplicada:** manter `"distanceCulling": false` em `config/nowheel.json` (`Esc → Mods → Nowheel → Config → Distance culling: OFF`). `tickCulling` e `overrideEntityCulling` continuam ligados.
+
+### 10. Texto de placas sumindo conforme a direção na aeronave (`Sable` + `MoreCulling`)
+- **Sintoma:** mesmo com o `Distance culling` do Nowheel desligado, algumas placas no dirigível ficam sem texto enquanto outras (viradas para outra direção) mostram o texto normalmente.
+- **Causa:** o `SignRenderer_textMixin` do MoreCulling (`signTextCulling = true`) decide se o jogador está na frente ou atrás da placa comparando `camera.getPosition()` (mundo normal) com `blockPos.getCenter()` (coordenadas brutas do *plot* do Sable) e `FACING`. Placas viradas para o lado oposto à direção do *plot* são consideradas "de costas" e têm o texto ocultado.
+- **Solução aplicada:** manter `signTextCulling = false` em `config/moreculling.toml` (`Esc → Options → Video Settings → More Culling → Sign Text Culling: OFF`).
