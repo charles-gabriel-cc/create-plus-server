@@ -1809,10 +1809,6 @@ file = "config/gpu_booster_config.txt"
 hash = "1acae2efaa53ddb3f8f785ef69586b305e1a1d40804622af9d7b0b9501b459da"
 
 [[files]]
-file = "config/grassiergrass-client.toml"
-hash = "392ec03ba31d21ef36b9af1208424060f9d9d862071d7792da0684c14f9bf2c7"
-
-[[files]]
 file = "config/handson_delight-book.properties"
 hash = "0aa2235c96976c2edb2c717ae2d65ba117b4c3f8be24863b6366b22429843f19"
 
@@ -2231,10 +2227,6 @@ hash = "eea524144bfc33a3b6df081b88ca1c1701cdb7b0d1052e6db543286b174de31a"
 [[files]]
 file = "config/roxy-compat.json"
 hash = "f14d224829b8f5af5ab2199afe226fd1237a3821677c782f394805155c3444a1"
-
-[[files]]
-file = "config/rustling_leaves-client.toml"
-hash = "30e33d06ffe8fc8d6bbfd959dd556d8aff117bd1522717a4bd77aa8d757d5835"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -3301,11 +3293,6 @@ hash = "772ca226b885e1dd59f2ad34501727798be4edcc8fcf151e3b8c2a0943c59d19"
 metafile = true
 
 [[files]]
-file = "mods/grassier-grass.pw.toml"
-hash = "43b824f4aa5834bbec2488986bbe3b637e20affc8e4d2c4ae52c516130aa44ee"
-metafile = true
-
-[[files]]
 file = "mods/handson-delight.pw.toml"
 hash = "f4bd317d6781995c6ea89566dbb997652d77af53d842a9451563f60a323deca3"
 metafile = true
@@ -3642,11 +3629,6 @@ metafile = true
 [[files]]
 file = "mods/rpl.pw.toml"
 hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
-metafile = true
-
-[[files]]
-file = "mods/rustling-leaves.pw.toml"
-hash = "1ead3fd124049e7f567595e3b995734463fa55a29e7288cdd91309a33e52fe6b"
 metafile = true
 
 [[files]]
