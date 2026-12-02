@@ -1,0 +1,20 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "createplus_voxy_tint_fix"
+version = "1.0.0"
+displayName = "Create+ Voxy Tint Fix"
+description = "Guards Loconautics CeriseneTint against non-cerisene BlockStates and resets Roxy's cached BlockColors IdMapper on world load."
+clientSideOnly = true
+
+[[mixins]]
+config = "createplus_voxy_tint_fix.mixins.json"
+
+[[dependencies.createplus_voxy_tint_fix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "CLIENT"

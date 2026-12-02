@@ -49,6 +49,7 @@ resourcepacks/*.zip
 !mods/createplus-lantern-compat-1.0.0.jar
 !mods/createplus-sculksaur-loot-1.0.0.jar
 !mods/createplus-sky-throttle-1.0.0.jar
+!mods/createplus-voxy-tint-fix-1.0.0.jar
 !mods/crush-depth-1.11.1.jar
 !mods/ftb-essentials-neoforge-2101.1.10.jar
 !mods/ftb-library-neoforge-2101.1.39.jar
@@ -63,4 +64,5 @@ resourcepacks/*.zip
 !mods/simplyspeakers-neoforge-1.21.1-0.10.2.jar
 !mods/spectral_hub-v4.jar
 !mods/toomanyrecipeviewers-0.9.0\+mc.21.1.jar
+!mods/whitecap-2.4.2-neoforge-1.21.1.jar
 !shaderpacks/Bliss_v2.1.2_\(Chocapic13_Shaders_edit\) \+ Clrwl_1.0.5.zip

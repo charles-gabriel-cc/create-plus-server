@@ -1809,6 +1809,10 @@ file = "config/gpu_booster_config.txt"
 hash = "1acae2efaa53ddb3f8f785ef69586b305e1a1d40804622af9d7b0b9501b459da"
 
 [[files]]
+file = "config/grassiergrass-client.toml"
+hash = "392ec03ba31d21ef36b9af1208424060f9d9d862071d7792da0684c14f9bf2c7"
+
+[[files]]
 file = "config/handson_delight-book.properties"
 hash = "0aa2235c96976c2edb2c717ae2d65ba117b4c3f8be24863b6366b22429843f19"
 
@@ -1995,6 +1999,10 @@ hash = "357f0894238cfe86e6804acfa41184b6293d161747db411535f81a746b31a8b2"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "6813be512414c62f873395e189598ba693bb607eeeb799252e0525efd67c45b1"
+
+[[files]]
+file = "config/lss-client-config.yaml"
+hash = "84d298b56e296bd6ffe84f933ddc33d86513df114a65c2fd3f3a9dee2280ea78"
 
 [[files]]
 file = "config/lss-server-config.yaml"
@@ -2223,6 +2231,10 @@ hash = "eea524144bfc33a3b6df081b88ca1c1701cdb7b0d1052e6db543286b174de31a"
 [[files]]
 file = "config/roxy-compat.json"
 hash = "f14d224829b8f5af5ab2199afe226fd1237a3821677c782f394805155c3444a1"
+
+[[files]]
+file = "config/rustling_leaves-client.toml"
+hash = "30e33d06ffe8fc8d6bbfd959dd556d8aff117bd1522717a4bd77aa8d757d5835"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -2507,6 +2519,14 @@ hash = "463b2a2eae356e13dd63e76ee18d6a948e8f4f7efcd61c5c9ec1887addcda856"
 [[files]]
 file = "config/voxy-config.json"
 hash = "058f5141b2dfc06861c19d4bba13ac1e005721186d1241d80e454a7e90207f7f"
+
+[[files]]
+file = "config/whitecap-server.json"
+hash = "c6a5d0fbf1fe2ae54794828b9989d03ba3933bcc795ac18ed81e6a1d618d030a"
+
+[[files]]
+file = "config/whitecap.json"
+hash = "d79a715e3d58932d3fa994a4fd3a56eb06d02fb69df64fd9b7213a5b184b7283"
 
 [[files]]
 file = "config/yacl.json5"
@@ -3037,6 +3057,10 @@ file = "mods/createplus-sky-throttle-1.0.0.jar"
 hash = "86be7f8e2991323ada3f495498a12b0f707361983277f16d6b2bc9de121c0ed5"
 
 [[files]]
+file = "mods/createplus-voxy-tint-fix-1.0.0.jar"
+hash = "fdac5a924a81a6140ff4df29e587c691bf7aa7cd36a1ec43a0458fcf20f281e2"
+
+[[files]]
 file = "mods/crush-depth-1.11.1.jar"
 hash = "a8e8ff7ba66d4b6be42c615d7a075f30960e8d29cdfa9ca66bcd80eafec881ff"
 
@@ -3274,6 +3298,11 @@ metafile = true
 [[files]]
 file = "mods/gputape.pw.toml"
 hash = "772ca226b885e1dd59f2ad34501727798be4edcc8fcf151e3b8c2a0943c59d19"
+metafile = true
+
+[[files]]
+file = "mods/grassier-grass.pw.toml"
+hash = "43b824f4aa5834bbec2488986bbe3b637e20affc8e4d2c4ae52c516130aa44ee"
 metafile = true
 
 [[files]]
@@ -3616,6 +3645,11 @@ hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
 metafile = true
 
 [[files]]
+file = "mods/rustling-leaves.pw.toml"
+hash = "1ead3fd124049e7f567595e3b995734463fa55a29e7288cdd91309a33e52fe6b"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "fadb5c9cfe145e51992894fe57209fc8f1696ef892ee9702a24c6205f042e9b2"
 metafile = true
@@ -3821,6 +3855,10 @@ metafile = true
 file = "mods/voxy.pw.toml"
 hash = "1b15aa249e728fe7af88899bfa08ca4a7a629b0f440750138f74a9b36c607292"
 metafile = true
+
+[[files]]
+file = "mods/whitecap-2.4.2-neoforge-1.21.1.jar"
+hash = "788f6c883ba0cd40f469272b601889401fdb52518ebffd42160d38175cffa87e"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
