@@ -1553,6 +1553,10 @@ file = "config/ecologics-common.toml"
 hash = "14803e0c4286bc70d16c7af884c9ca46a195a364f636017171f81915a5b1ea80"
 
 [[files]]
+file = "config/electroenergetics-client.toml"
+hash = "293fdb5ea76cbc836941ec0a6c0045e1f9beaf12b7d89b5ab427663ef0326fdf"
+
+[[files]]
 file = "config/emi-accelerator/emi-accelerator.txt"
 hash = "d63546ebd2ff82ab251d4af1ab82c4ef9348076b2cd9978c14ce7c6c011e98ba"
 
@@ -2414,7 +2418,7 @@ hash = "a8a09363154cb398dacd5a3707f705ad8333d95b2ba8021abd9af7eb360fd7ef"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "0ada5178c0fa6287cd7cc8df9d81c57ba7d79deeb465def909be0a9c6d0a6903"
+hash = "1651d4d9440b6178f7cf3f4bf3d3f76dc7b8ea424692b1a7184d86e7e0839636"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2918,11 +2922,6 @@ metafile = true
 [[files]]
 file = "mods/create-frogport-reworked.pw.toml"
 hash = "469da9fe2ba890f64b9e140c180958f8038ef2f170ac3c4ec883113c5167e642"
-metafile = true
-
-[[files]]
-file = "mods/create-infinite-railways.pw.toml"
-hash = "f82644ee36bea1e229da32fd94333fe5fb27b54c6a97c7acab89e603983c8a33"
 metafile = true
 
 [[files]]
@@ -3567,11 +3566,6 @@ metafile = true
 [[files]]
 file = "mods/quick-pack.pw.toml"
 hash = "ef76fa776885e31eb3334c39351c34c8c6a5cc463ee1a69e3f07e4684f1ef020"
-metafile = true
-
-[[files]]
-file = "mods/railways-untold.pw.toml"
-hash = "219a3f10bd28afdacd61638da2eb491b4143fc354953173433ef59dcbb9a81ef"
 metafile = true
 
 [[files]]

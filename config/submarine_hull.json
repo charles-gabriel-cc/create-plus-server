@@ -20277,6 +20277,390 @@
     "maxWaterDepth": 18,
     "implosionChance": 0.57176787
   },
+  "electroenergetics:accumulator": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:alternator_brushes": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:alternator_rotor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:ammeter": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:black_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:black_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:blue_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:blue_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:broken_bulb": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:broken_fuse": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:brown_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:brown_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:bulb": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:buzzer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:capacitor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:catenary_holder": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:concrete_pole": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:converter": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:creative_battery": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:creative_resistor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:current_transformer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:cut_off_switch": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:cyan_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:cyan_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:diode": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "electroenergetics:double_connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:double_switch": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:duplex_wire_termination": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:electric_pump": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "electroenergetics:electric_shock_sign": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:emergency_stop_button": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:energy_meter": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:frequency_meter": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:fuse": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:fuse_holder": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:gray_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:gray_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:green_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:green_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:ground_rod": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:grounding_sign": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:high_voltage_capacitor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:high_voltage_sign": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:high_voltage_switch": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:indicator_bulb": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:inductor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:insulator": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:light_blue_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:light_blue_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:light_gray_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:light_gray_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:lime_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:lime_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:magenta_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:magenta_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:magnet": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:momentary_switch": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:orange_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:orange_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:pantograph": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "electroenergetics:pink_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:pink_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:plant_oil": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "electroenergetics:pole_mount": {
+    "maxWaterDepth": 85,
+    "implosionChance": 0.25540897
+  },
+  "electroenergetics:potentiometer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:purple_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:purple_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:quad_connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:radiator_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:rail_contact_shoe": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "electroenergetics:red_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:red_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:redstone_potentiometer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:redstone_relay": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:redstone_variac": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:relay": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:resistive_heater": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:resistor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:stator": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:sulfur_hexafluoride_breaker": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:synchroscope": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:three_phase_alternator_brushes": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:transformer": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:transformer_core": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:transformer_oil": {
+    "maxWaterDepth": 400,
+    "implosionChance": 0.05
+  },
+  "electroenergetics:tri_polar_energy_meter": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:triple_connector": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:variac": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:voltage_regulator": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:voltmeter": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:white_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:white_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:yellow_electric_motor": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
+  "electroenergetics:yellow_electrical_panel": {
+    "maxWaterDepth": 68,
+    "implosionChance": 0.330409
+  },
   "ends_delight:chorus_fruit_crate": {
     "maxWaterDepth": 44,
     "implosionChance": 0.36137056
@@ -29205,306 +29589,6 @@
     "maxWaterDepth": 191,
     "implosionChance": 0.05
   },
-  "powergrid:acid": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
-  "powergrid:alarm_bell": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:andesite_encased_crt": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:basin_heater": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:battery": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:brass_encased_crt": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:carbon_pile": {
-    "maxWaterDepth": 96,
-    "implosionChance": 0.15540898
-  },
-  "powergrid:carbon_pile_coil": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:ceiling_tile": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:ceiling_tile_connector": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:ceiling_tile_junction": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:ceiling_tile_lamp": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:ceiling_tile_solar": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:circuit_board": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:circuit_design_table": {
-    "maxWaterDepth": 45,
-    "implosionChance": 0.3497237
-  },
-  "powergrid:conductive_casing": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:constant_speed_motor": {
-    "maxWaterDepth": 101,
-    "implosionChance": 0.15540898
-  },
-  "powergrid:contactor": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:copper_plating": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:copper_plating_slab": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:copper_plating_stairs": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:cord_junction": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:creative_current_source": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:creative_resistor": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:creative_voltage_source": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:crt": {
-    "maxWaterDepth": 28,
-    "implosionChance": 0.55876356
-  },
-  "powergrid:current_gauge": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:device_connector": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.6
-  },
-  "powergrid:electric_fan": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:electric_motor": {
-    "maxWaterDepth": 101,
-    "implosionChance": 0.15540898
-  },
-  "powergrid:electric_pump": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:electromagnet": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:energy_meter": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:factory_light": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:fe_inverter": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.6
-  },
-  "powergrid:fuse_holder": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:generator_clutch": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:generator_commutator": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:generator_housing": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:generator_induction_rotor": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:generator_large_induction_rotor": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:generator_vertical_commutator": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:grounding_rod": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:heating_coil": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:heavy_wire_connector": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:hv_breaker": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:hv_switch": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:light_fixture": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:lv_button": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:lv_switch": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:modular_display": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:mv_switch": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:nether_transformer": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:plotter": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:portable_battery": {
-    "maxWaterDepth": 101,
-    "implosionChance": 0.15540898
-  },
-  "powergrid:potato_battery": {
-    "maxWaterDepth": 15,
-    "implosionChance": 0.6
-  },
-  "powergrid:power_gauge": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:power_resistor": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
-  "powergrid:punch_card_reader": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:redstone_converter": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.6
-  },
-  "powergrid:rheostat": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:servo": {
-    "maxWaterDepth": 101,
-    "implosionChance": 0.15540898
-  },
-  "powergrid:socket": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.6
-  },
-  "powergrid:solar_panel": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:solar_panel_bearing": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:spark_gap": {
-    "maxWaterDepth": 41,
-    "implosionChance": 0.39013878
-  },
-  "powergrid:thermometer": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:transformer_core": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:transformer_medium": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:transformer_small": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:variac": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:vertical_generator_housing": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:voltage_gauge": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:winding": {
-    "maxWaterDepth": 85,
-    "implosionChance": 0.25540897
-  },
-  "powergrid:wire_connector": {
-    "maxWaterDepth": 68,
-    "implosionChance": 0.330409
-  },
   "quark:acacia_bookshelf": {
     "maxWaterDepth": 37,
     "implosionChance": 0.43337092
@@ -37380,6 +37464,14 @@
   "railways:yellow_wrapped_locometal_smokebox": {
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
+  },
+  "railwaysuntold:dead_end": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
+  "railwaysuntold:start": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
   },
   "rocketnautics:booster_thruster": {
     "maxWaterDepth": 101,
