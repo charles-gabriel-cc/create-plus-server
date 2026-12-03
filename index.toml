@@ -3763,7 +3763,7 @@ metafile = true
 
 [[files]]
 file = "mods/thaumaturge.pw.toml"
-hash = "2a69c51a520dea3c6446b38ec7f81f8e43b2bdbd4a5a9169e09e95835669ebe5"
+hash = "3a0ee81efd2c5b5ab27045ed3ea9bcca5ae2f7afd8bcbc9468dc5f7a11153377"
 metafile = true
 
 [[files]]
@@ -3812,7 +3812,7 @@ metafile = true
 
 [[files]]
 file = "mods/vista.pw.toml"
-hash = "d57b36761ef46a2a0646820f8ee3bda0f235e76e21f3a889435eb02f56f6bc6a"
+hash = "7a804e3e82852d8694eefdd0052efa4eb521ea22f3c6ecbe1ea42806bf14117a"
 metafile = true
 
 [[files]]
