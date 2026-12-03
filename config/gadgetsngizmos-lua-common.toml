@@ -1,5 +1,5 @@
-#LuaJ character dimensions; terminal.attach() or term.attach() still controls visibility.
-#Sizes are bounded to 160 columns, 80 rows and 8192 cells.
+#Lua runtime selection and LuaJ terminal defaults.
+#LuaJ sizes are bounded to 160 columns, 80 rows and 8192 cells.
 [lua]
 	#Default terminal columns for new LuaJ instances. CC:Tweaked defaults to 51.
 	# Default: 51
@@ -17,3 +17,7 @@
 	# Default: 0
 	# Range: 0 ~ 80
 	monitorHeight = 0
+	#Lua Runtime: CC_TWEAKED_AUTO uses CC:Tweaked when installed, otherwise LuaJ.
+	#LUAJ always uses LuaJ (Internal), even when CC:Tweaked is installed. Restart the world to apply.
+	#Allowed Values: CC_TWEAKED_AUTO, LUAJ
+	runtime = "CC_TWEAKED_AUTO"

@@ -18877,6 +18877,10 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
+  "createthrusters:blackstone_pipe": {
+    "maxWaterDepth": 44,
+    "implosionChance": 0.4806853
+  },
   "createthrusters:camera": {
     "maxWaterDepth": 64,
     "implosionChance": 0.39013878
@@ -18886,6 +18890,10 @@
     "implosionChance": 0.31137055
   },
   "createthrusters:claw": {
+    "maxWaterDepth": 71,
+    "implosionChance": 0.31137055
+  },
+  "createthrusters:compute_module": {
     "maxWaterDepth": 71,
     "implosionChance": 0.31137055
   },
@@ -37465,14 +37473,6 @@
     "maxWaterDepth": 85,
     "implosionChance": 0.25540897
   },
-  "railwaysuntold:dead_end": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.6
-  },
-  "railwaysuntold:start": {
-    "maxWaterDepth": 25,
-    "implosionChance": 0.6
-  },
   "rocketnautics:booster_thruster": {
     "maxWaterDepth": 101,
     "implosionChance": 0.15540898
@@ -39861,6 +39861,10 @@
     "maxWaterDepth": 25,
     "implosionChance": 0.6
   },
+  "thaumaturge:potted_ethereal_bloom": {
+    "maxWaterDepth": 25,
+    "implosionChance": 0.6
+  },
   "thaumaturge:potted_sapling_greatwood": {
     "maxWaterDepth": 25,
     "implosionChance": 0.6
@@ -40304,6 +40308,10 @@
   "vista:mirror": {
     "maxWaterDepth": 28,
     "implosionChance": 0.55876356
+  },
+  "vista:projector": {
+    "maxWaterDepth": 124,
+    "implosionChance": 0.05
   },
   "vista:television": {
     "maxWaterDepth": 37,

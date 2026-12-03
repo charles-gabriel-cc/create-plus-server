@@ -526,7 +526,7 @@ hash = "82a6f62735029515da3c6af6881cf1ca44b346c2836ec3921ede9cde76aace4a"
 
 [[files]]
 file = "config/amendments-client.toml"
-hash = "c7f7fc40d757cbf21eaea1ab38eda77f4e1dd5f80a50ed6f059cd1f49a4d309b"
+hash = "cb76be3951ecc4be3c6f43c993b61fa4e46ce3ebf77d4385af1f552ce63f88e6"
 
 [[files]]
 file = "config/amendments-common.toml"
@@ -1410,7 +1410,7 @@ hash = "bd7194849785c9704eb361f82d084f3e92e2374f518946e786c5016ce027e9e4"
 
 [[files]]
 file = "config/createrailwaysnavigator-client.toml"
-hash = "9bbbc131d3334aba0a4f7f57943cbcc918e526b9691ee98e1ae6eb7e5ace379b"
+hash = "cb0df1049286a2517ed3afde9a38ba24e98ea8e024cb25d7b57f7a485628de4e"
 
 [[files]]
 file = "config/createrailwaysnavigator-common.toml"
@@ -1434,7 +1434,7 @@ hash = "9e74e5b40c36e4a20e769dcdf7c4fc28563f36fce0c1fbd94920d4c1e4b63954"
 
 [[files]]
 file = "config/createthrusters-common.toml"
-hash = "89682a7242a06c7c81388cb246da9543bf0fc9e7651be4edddb4a82be7a57800"
+hash = "d035b9ef19ddcb8cfcd9c0934a3d63024867b60685952fce505fc775e38fade7"
 
 [[files]]
 file = "config/createthrusters-fuels.json"
@@ -1487,6 +1487,10 @@ hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
 [[files]]
 file = "config/deeperdarker-common.toml"
 hash = "6fc0146c17f0e2c53509f79dd77a6d1d8e6a50a122ceee0bd0cd24befc4e2e26"
+
+[[files]]
+file = "config/deployer-client.toml"
+hash = "0dae0f3e5957a4f0179e028e3f2af8c01808e8ace38dc89cea51f9e083cea86c"
 
 [[files]]
 file = "config/deployer-server.toml"
@@ -1802,7 +1806,11 @@ hash = "23d3a3cf02344039f18f32db8b3f917ac029fe9ea8713b278a2a8d04ba2470e1"
 
 [[files]]
 file = "config/gadgetsngizmos-lua-common.toml"
-hash = "b0b8df25ca06f2657502969e2e954512160486682e2f46f19c918498f1fcfe41"
+hash = "b38e3cee728c8d2d492208024467772eb52df159c766c7e51ee92184ef7baa91"
+
+[[files]]
+file = "config/gadgetsngizmos-overlay-client.toml"
+hash = "2b73d3db71bede37296633f23f6ae6cef8b20407a8cb761ec0b507e0bb5bb263"
 
 [[files]]
 file = "config/gadgetsngizmos-server.toml"
@@ -2030,7 +2038,7 @@ hash = "ee24e2b1bc100942a1c605f996255742cd6a5bb3662877aa906bc301100ccf27"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "21cbfcf94f4d2e308b5be1a374745fa864438efbe22f7e5d4abfc91d709f1c63"
+hash = "803cb25847d4ac8ea93c5941561c97b51dfccb5c5727ccbba9aa3e759c17409d"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -2313,6 +2321,10 @@ file = "config/sliceanddice-common.toml"
 hash = "2243b6025389c25e688c28231f4a68342da76f14d1d2da9e601c275203d6708f"
 
 [[files]]
+file = "config/smart_bounds-client.toml"
+hash = "574c22a0e46325d6517ab0372d1c360a54abdfc08c9a59e453dd9678daa84944"
+
+[[files]]
 file = "config/smartblockplacement.json"
 hash = "5acf3ff77b4420677b5923071f303facaba7a9273a346284a667a275df325146"
 
@@ -2418,7 +2430,7 @@ hash = "a8a09363154cb398dacd5a3707f705ad8333d95b2ba8021abd9af7eb360fd7ef"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "1651d4d9440b6178f7cf3f4bf3d3f76dc7b8ea424692b1a7184d86e7e0839636"
+hash = "67ea3f1022b4e5f1d40dff69849a9cc413fd45203e56bfc5f7bda6e220e612eb"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2438,11 +2450,11 @@ hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
 
 [[files]]
 file = "config/thaumaturge-client.toml"
-hash = "27bcb77d1e3fcfc65e2cd48d389e19259c1d8f66ba4099e704f0eddc8a509349"
+hash = "2ee97319675efce47f449069af7a2031a02adfd8a1a0231ee8432c282a53a34a"
 
 [[files]]
 file = "config/thaumaturge-common.toml"
-hash = "5c959d5b99eca3f28d793f634b40b3c64ff3365a414c086d44fd143a28178c53"
+hash = "0dee404e4354548d099ecc6f58e76c962d961713b31064d33095ddd3de477d5b"
 
 [[files]]
 file = "config/tipsmod.json"
@@ -2470,11 +2482,11 @@ hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
 file = "config/vista-client.toml"
-hash = "cc72dfde33869e377ad7c8b9324fc347221a8eb7dca20149f1b2ff267587497b"
+hash = "73b92546c9f0f88049c65ec5facc0920ab6c8bf1ae9f7a9cee0839b83dc65aa5"
 
 [[files]]
 file = "config/vista-common.toml"
-hash = "74fced48f7b3186196635faf5b3ffb898580d4fe62238a61382298866039fba5"
+hash = "951b5db90683eb2b6e4f194cea611b3194882dda214db6c503b3212fa9fe33ea"
 
 [[files]]
 file = "config/visualworkbench-client.toml"
@@ -3951,12 +3963,12 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations-quivers.pw.toml"
-hash = "6bad5be14b889798ec8bb2c42661bd32ce43417accebdb4538d7ec4d34e3834a"
+hash = "a516f14bbde45f128086050dd497a5747bfc42e4b2dbe4bb8150c9a126a30eb7"
 metafile = true
 
 [[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
-hash = "742f4b07528ec106652d911587cc261a8f1a9d9c1fb1fa378058185a5f2f9ca9"
+hash = "6a1556a0e4fcb411b33efafc3382b4abd9a6e671f140dc0d42e9aad2808e24f3"
 metafile = true
 
 [[files]]
@@ -3971,7 +3983,7 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/punchy-compatibility.pw.toml"
-hash = "8f27a917ccf74dbc2a525375ebedba8f40082f16ebd1d0873201ff3a7ae1133f"
+hash = "360b5ed02d5f7d12eb6133917e71e65bb3e266df80b6eabc4ca34d12b2083098"
 metafile = true
 
 [[files]]

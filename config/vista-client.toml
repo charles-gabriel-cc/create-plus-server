@@ -128,3 +128,17 @@
 	iris_warn_screen_off = false
 	#Disables the warning screen shown when Veil is installed without Veil Bonk
 	veil_warn_screen_off = true
+
+[projector]
+	#Block entity render distance for projectors
+	# Default: 96
+	# Range: 1 ~ 2048
+	render_distance = 96
+	#Distance from a projector after which the feed will update in real time
+	# Default: 32.0
+	# Range: 1.0 ~ 512.0
+	update_distance = 32.0
+	#Brightness of the projected image
+	# Default: 0.6499999761581421
+	# Range: 0.0 ~ 4.0
+	intensity = 0.6499999761581421
