@@ -1,13 +1,13 @@
 name = "Hands-On Delight"
-filename = "handson_delight-neoforge-1.21.1-1.7.2.jar"
+filename = "handson_delight-neoforge-1.21.1-1.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/akw8BJFr/versions/YeyKY46N/handson_delight-neoforge-1.21.1-1.7.2.jar"
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/afaHvoyQ/handson_delight-neoforge-1.21.1-1.8.0.jar"
 hash-format = "sha512"
-hash = "56192e0619824e0ec9805e4203301728f62970943afaf51f28df302f75c9e1c9cd9eda0d513f0eb8110f23863b763f160982d3dce19df6de1984d769b670b32f"
+hash = "94408e7694f5abb7ba43bfc73ce367ff128e4af3bc0da8bacaa8655116b9680d0ab269c6fd043360c17670aba94eec22cdd53c922f0515b47c0d37787dbd509d"
 
 [update]
 [update.modrinth]
 mod-id = "akw8BJFr"
-version = "YeyKY46N"
+version = "afaHvoyQ"
