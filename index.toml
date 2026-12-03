@@ -1482,7 +1482,7 @@ hash = "16bc1f998738810cae793b1dc272122dde8b246bffa408f227357803e16ba692"
 
 [[files]]
 file = "config/cwb.json"
-hash = "f32b4b2393e6c45ef71fcce3486dda23733a49c250ba0c998783e5c222587393"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
 
 [[files]]
 file = "config/deeperdarker-common.toml"
@@ -1726,55 +1726,55 @@ hash = "27d381216ff17f42eb7b3792c782d4291560d9223d827037e9e5c8dc893842e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/01_guia_rapido.snbt"
-hash = "f84649a17ee53945f0584dc37483d5462fb03f133c0904953cf3c41c5acf889f"
+hash = "6ae641fefa91e4cb1dd0ff88a88f6278fa8b7363df8e309aca7b0b57454099d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/02_create_basico.snbt"
-hash = "74655a18256dc90faded6f331212793dcd0747f1f6c8cf39dff79a8315fd0b9a"
+hash = "629a8cf7ea3b9289e0c37a9aee145d0ecacc04d13fbac0f33f2bdb39ef363b84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/03_latao_logistica_trens.snbt"
-hash = "1ac87d66f802c70360069a13c4434912971b502effa67998b12df4259bb82308"
+hash = "3ec3fbcc613a9891dcf7116d3097e8d5e68c6471989c306e5ca7989d88c32deb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/04_energia_pesada.snbt"
-hash = "12b3075eb99ecba85573e92096bc1dc5ed01e57f04240a729b8386e3ad8145fb"
+hash = "f36fbb1ccc8718c351ed6cbcf494c3a5a69cda3d06d52da67c7a016b627a0f94"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/05_veiculos_ar_e_mar.snbt"
-hash = "674335a9f57d3eed88cc9fb0effcc77c3e0d000f697235e1ce3852f56415c5e1"
+hash = "1c7ae14c8a946761c0346446df903b6b9500d33c0d1aa515f39056d2029b12c0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/06_artilharia_e_radares.snbt"
-hash = "b14ac56cb93c143d39ae5db768f79aba069c0f899d1e1bd58c7227810e33534f"
+hash = "e7063b9cce40d11b78f128c0ff40bcca497a3bfa33e459f93472ad1eeed12012"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/07_cozinha_e_fazendas.snbt"
-hash = "7cd777c840cb8927656d615b290faf3e17600c2bd7083af63eae476db740ff04"
+hash = "5cc6d9b1c082eb60a11b1b0313a735ea40d717cac45e50db19f178e03a9be132"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/08_economia_e_lojas.snbt"
-hash = "bf96f363815fc08232ce772c65725dc83ef60c79b55e3450f72c54105840a4c2"
+hash = "c452d6888797b7ee97ec2b71ba537c813c71244e77d19985d52093be498b3765"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/09_construcao_e_decoracao.snbt"
-hash = "3d6eb253fe3ac3e12e22d43e33ace6fefa5f80cf6479c46271928a3f2e618758"
+hash = "bae47b77940b7a098d55578a0d84efbe27b631d98319ad81f16cdb9546877945"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/10_encantamentos_industriais.snbt"
-hash = "18e646c990c0c60e7944da6f0e451420369f209a3d351ed1f15d41a2b10138d6"
+hash = "c80a6540776e2061bf1414a6744be320d184eeeb71970f9c517027f8ba2e66c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/11_create_lanterns.snbt"
-hash = "46a7d6c7e0f228bcba11f5cea64640523bd35e194920cf4f2b11441f900a53f0"
+hash = "699ffc0b25a3b9a6d9dd57a107f76874a4d4b3b2df2dbb200f7350ae639ce94a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/12_exploracao_e_chefes.snbt"
-hash = "ba964d30ac142edca50e5c587463569fe0b052383919158af21534d546e6ddb8"
+hash = "a5c3e8be42b59905724412794e6c9233000ba99502e1d4bb87152eb3e2beac4a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "5c6af00b8b5f814954bd82b6f92d9f0c2c05ef03993948a5700a778cd4ce9366"
+hash = "14a0b2f2528d39f6e7c330c97626092aba9ebd08d64d9ebe9aaab51f32ba134f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
@@ -2155,18 +2155,6 @@ hash = "c2f45de170ffc7c03b3667f1f8da1a8e2e4482a669f21833a3db201cf0dfa9e3"
 [[files]]
 file = "config/ponder-client.toml"
 hash = "3d42c864796437f2ea682fbba45d51d1c4f8dc24d27c032fe78fea160a9806a2"
-
-[[files]]
-file = "config/powergrid-client.toml"
-hash = "727d1a70c9f9ea9993c639d979c8f3b68a2deed0e13a26312128d998019ee266"
-
-[[files]]
-file = "config/powergrid-common.toml"
-hash = "353ff57e22aba1ad258de34ff0ffce3a229bebeaec909e1b2501326cc55d73f1"
-
-[[files]]
-file = "config/powergrid-server.toml"
-hash = "b52b975029db72b81a75708891860a413e32b34e224ace013da7cbac66a8bce1"
 
 [[files]]
 file = "config/progresspeek.toml"
@@ -2898,6 +2886,11 @@ hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
 metafile = true
 
 [[files]]
+file = "mods/create-electro-energetics.pw.toml"
+hash = "d9da6eb607351b0667e98eca68ff3fe3e5106cded14cb9c089147528d2fc35bb"
+metafile = true
+
+[[files]]
 file = "mods/create-encased.pw.toml"
 hash = "219c8225dfb1dd6096c1324993545041be6f6afabecf069f5074b75e0394c33b"
 metafile = true
@@ -2928,6 +2921,11 @@ hash = "469da9fe2ba890f64b9e140c180958f8038ef2f170ac3c4ec883113c5167e642"
 metafile = true
 
 [[files]]
+file = "mods/create-infinite-railways.pw.toml"
+hash = "f82644ee36bea1e229da32fd94333fe5fb27b54c6a97c7acab89e603983c8a33"
+metafile = true
+
+[[files]]
 file = "mods/create-nowheel.pw.toml"
 hash = "b5c4217d430af59d3243e8717ad09398864b726272e1ded301f182604d704a45"
 metafile = true
@@ -2935,11 +2933,6 @@ metafile = true
 [[files]]
 file = "mods/create-pattern-schematics.pw.toml"
 hash = "faddfa6807d11014c93bbfd8e543e8843e6d44e53f70d54e0b7e3e95766d2021"
-metafile = true
-
-[[files]]
-file = "mods/create-power-chip.pw.toml"
-hash = "d1954d851d6e9b632b497704d242f7689d31d8b9db8aae4b6b5c9f9ab6d2f520"
 metafile = true
 
 [[files]]
@@ -3538,11 +3531,6 @@ hash = "c6a7aed316916b0e830ec7fcdae79a947374c4d43c6b360dea45402a0a0722e2"
 metafile = true
 
 [[files]]
-file = "mods/power-grid.pw.toml"
-hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
-metafile = true
-
-[[files]]
 file = "mods/prickle.pw.toml"
 hash = "c99c5bac469e8d6ece5aae80f08635e3bbb8367f0c586b6288573c725faefe69"
 metafile = true
@@ -3579,6 +3567,11 @@ metafile = true
 [[files]]
 file = "mods/quick-pack.pw.toml"
 hash = "ef76fa776885e31eb3334c39351c34c8c6a5cc463ee1a69e3f07e4684f1ef020"
+metafile = true
+
+[[files]]
+file = "mods/railways-untold.pw.toml"
+hash = "219a3f10bd28afdacd61638da2eb491b4143fc354953173433ef59dcbb9a81ef"
 metafile = true
 
 [[files]]

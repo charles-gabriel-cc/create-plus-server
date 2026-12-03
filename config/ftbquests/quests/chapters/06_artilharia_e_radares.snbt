@@ -8,40 +8,33 @@
 	}
 	id: "27CA253560DF3694"
 	images: [ ]
-	order_index: 5
+	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [ "399ADAE63BCD1A99" ]
+			dependencies: ["399ADAE63BCD1A99"]
 			icon: {
 				id: "createbigcannons:cannon_mount"
 			}
 			id: "31273775D1397094"
 			optional: true
-			rewards: [
-				{
-					id: "5F74E0A788410046"
-					type: "xp"
-					xp: 80
-				}
-			]
+			rewards: [{
+				id: "5F74E0A788410046"
+				type: "xp"
+				xp: 80
+			}]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "411EF2FBBC0DBBC2"
-					item: {
-						count: 1
-						id: "createbigcannons:cannon_mount"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "411EF2FBBC0DBBC2"
+				item: { count: 1, id: "createbigcannons:cannon_mount" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
-			dependencies: [ "31273775D1397094" ]
+			dependencies: ["31273775D1397094"]
 			icon: {
 				id: "create_radar:radar_bearing"
 			}
@@ -64,16 +57,11 @@
 			]
 			shape: "rsquare"
 			size: 1.0d
-			tasks: [
-				{
-					id: "43932EC0EB5535A5"
-					item: {
-						count: 1
-						id: "create_radar:radar_bearing"
-					}
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "43932EC0EB5535A5"
+				item: { count: 1, id: "create_radar:radar_bearing" }
+				type: "item"
+			}]
 			x: 2.5d
 			y: 0.0d
 		}
