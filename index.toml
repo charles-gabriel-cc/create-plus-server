@@ -905,10 +905,6 @@ file = "config/create_cardboarded_conveynience-common.toml"
 hash = "4bf687bc0c7a53e91efe6c5f4d49f58adb33cd5f0f9f5c8c4e0cb3b5e4691ce1"
 
 [[files]]
-file = "config/create_deep_dark-common.toml"
-hash = "613452e58a23d20a098f59d5f3cfc023b399a8b73c57bb719aefef09c5a45a8d"
-
-[[files]]
 file = "config/create_dragons_plus-client.toml"
 hash = "a3888f58a510d8e33e3caf8444af00c726f895f75f1d85f5b99c20c6ca420290"
 
@@ -2430,7 +2426,7 @@ hash = "a8a09363154cb398dacd5a3707f705ad8333d95b2ba8021abd9af7eb360fd7ef"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "67ea3f1022b4e5f1d40dff69849a9cc413fd45203e56bfc5f7bda6e220e612eb"
+hash = "f72d963580559055b095cf16647fd5dec5fe24882be90f31d37c8f71f949fb0d"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2879,11 +2875,6 @@ metafile = true
 [[files]]
 file = "mods/create-cosmonatics.pw.toml"
 hash = "1f2d7a0dbc88261f7849be33a7418e5f59ac8408580fbce27b972e2021d87596"
-metafile = true
-
-[[files]]
-file = "mods/create-deep-dark.pw.toml"
-hash = "59ca697b09cd2339e6bbd524828fed73fa842083846e950a555aa081fedb6c63"
 metafile = true
 
 [[files]]

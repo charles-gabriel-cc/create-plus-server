@@ -10857,14 +10857,6 @@
     "maxWaterDepth": 68,
     "implosionChance": 0.330409
   },
-  "create_deep_dark:echo_block": {
-    "maxWaterDepth": 92,
-    "implosionChance": 0.21021047
-  },
-  "create_deep_dark:molten_echo": {
-    "maxWaterDepth": 400,
-    "implosionChance": 0.05
-  },
   "create_dragons_plus:arts_and_crafts_bleached_dye": {
     "maxWaterDepth": 400,
     "implosionChance": 0.05
