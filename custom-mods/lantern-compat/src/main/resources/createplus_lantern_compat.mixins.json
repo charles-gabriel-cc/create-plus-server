@@ -5,7 +5,8 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "HarnessFuelMixin",
-    "BacktankUtilMixin"
+    "BacktankUtilMixin",
+    "RingServiceMixin"
   ],
   "client": [
     "client.HarnessBodyLayerMixin",

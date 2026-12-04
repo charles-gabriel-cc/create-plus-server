@@ -11,6 +11,7 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.common.NeoForge;
 
 @Mod("createplus_lantern_compat")
 public final class LanternCompat {
@@ -21,6 +22,8 @@ public final class LanternCompat {
     public static final float BACKTANK_ENERGY_PER_AIR = 0.5f;
 
     public LanternCompat() {
+        NeoForge.EVENT_BUS.addListener(RingAccess::onLogin);
+        NeoForge.EVENT_BUS.addListener(RingAccess::beforeTick);
     }
 
     /**
