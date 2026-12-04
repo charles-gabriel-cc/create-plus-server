@@ -36,13 +36,13 @@
   "waterClarity": 12.0,
   "refraction": 1.0,
   "oceanSounds": 1.0,
-  "radius": 512,
-  "quality": 3,
+  "radius": 256,
+  "quality": 2,
   "shaderPackWaves": true,
   "shaderPackFoam": true,
   "shaderPackShading": 0.3,
   "distantWaves": true,
-  "distantWaveRange": 2048,
+  "distantWaveRange": 1024,
   "streamCurrents": true,
   "chatNotices": true
 }

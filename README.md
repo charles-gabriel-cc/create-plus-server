@@ -54,7 +54,7 @@ O servidor roda mods próprios desenvolvidos especificamente para o **Create+**,
 | **`createplus-lantern-compat`** | [`custom-mods/lantern-compat/`](custom-mods/lantern-compat/) → `mods/` | Alimenta o Hard Light Adventurer's Harness e Backtanks do Create diretamente pelo anel de Lanterna e aplica visual Hard Light. |
 | **`punchy-sable-compat`** | [`custom-mods/punchy-sable-compat/`](custom-mods/punchy-sable-compat/) → `mods/` | Corrige animações de caminhada do Punchy Moves em aeronaves do Sable e mãos duplicadas com Create: Lanterns, Thaumaturge e Cobblemon. |
 | **`createplus-sculksaur-loot`** | [`custom-mods/sculksaur-loot/`](custom-mods/sculksaur-loot/) → `mods/` | Faz o Sculksaur dropar também o loot do Warden (incluindo *Heart of the Deep* e *Warden Carapace*). |
-| **`createplus-sky-throttle`** | [`custom-mods/sky-throttle/`](custom-mods/sky-throttle/) → `mods/` | Reduz a taxa de redesenho do plasma estelar do Cosmonautics (4 Hz em vez de 20 Hz) para ganhar FPS. |
+| **`createplus-sky-throttle`** | [`custom-mods/sky-throttle/`](custom-mods/sky-throttle/) → `mods/` | Pula o redesenho contínuo do plasma estelar do Cosmonautics abaixo de `Y = 320` em dimensões vanilla e reduz para `1 Hz` no espaço/alta altitude (em vez de `20 Hz`) para ganhar FPS. |
 | **`createplus-required-packs`** | [`custom-mods/required-packs/`](custom-mods/required-packs/) → `server-mods/` | Envia aos jogadores ao entrar os resource packs extras definidos em `config/createplus_required_packs.json`. |
 | **`createplus-sable-homes`** | [`custom-mods/sable-homes/`](custom-mods/sable-homes/) → `server-mods/` | Integra `/sethome`, `/home`, `/delhome` e warps do FTB Essentials com construções móveis (sublevels) do Sable. |
 | **`createplus-server-help`** | [`custom-mods/server-help/`](custom-mods/server-help/) → `server-mods/` | Mensagem de boas-vindas ao entrar, comandos `/comandos` e `/ajuda`, feedback no `/tpaccept` e tradução PT-BR das mensagens do FTB Essentials. |
@@ -172,7 +172,7 @@ Para evitar conflitos com os atalhos do **Create: Lanterns**, o mod [`custom-mod
 
 1. **Baixe a versão mais recente do `Create+.mrpack`** na página de [Releases (`latest`)](https://github.com/charles-gabriel-cc/create-plus-server/releases/latest) do repositório.
 2. **Importe no Modrinth App** (recomendado) ou **Prism Launcher**.
-3. **Aloque entre 6 GB e 8 GB de RAM** nas configurações da instância (Java 21).
+3. **Aloque entre 8 GB e 10 GB de RAM** nas configurações da instância (Java 21) — veja [`docs/OTIMIZACAO_FPS.md`](docs/OTIMIZACAO_FPS.md) para argumentos ZGC recomendados.
 4. *(Opcional, mas recomendado)* **Atualização automática antes de abrir o jogo (Pre-launch):**
    - O `.mrpack` já inclui [`packwiz-installer-bootstrap.jar`](packwiz-installer-bootstrap.jar) e [`atualizar-mods.bat`](atualizar-mods.bat).
    - **Modrinth App** (*Settings → Hooks → Pre-launch*):

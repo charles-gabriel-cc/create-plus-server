@@ -19,10 +19,19 @@ public abstract class SkyHandlerMixin {
 
     @Inject(method = "ensureStarPlasmaTexture", at = @At("HEAD"), cancellable = true)
     private static void createplus$throttle(CallbackInfo ci) {
-        ClientLevel level = Minecraft.getInstance().level;
-        if (level != null
-            && SkyThrottle.skipRedraw(STAR_PLASMA_TEXTURE_ID != null, level.getGameTime(), lastPlasmaUpdateTick)) {
-            ci.cancel();
+        Minecraft mc = Minecraft.getInstance();
+        ClientLevel level = mc.level;
+        if (level != null) {
+            boolean inGroundVanillaDim = "minecraft".equals(level.dimension().location().getNamespace())
+                && mc.player != null
+                && mc.player.getY() < 320.0;
+            if (SkyThrottle.skipRedraw(
+                STAR_PLASMA_TEXTURE_ID != null,
+                level.getGameTime(),
+                lastPlasmaUpdateTick,
+                inGroundVanillaDim)) {
+                ci.cancel();
+            }
         }
     }
 }
