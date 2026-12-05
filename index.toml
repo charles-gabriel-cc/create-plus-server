@@ -2481,6 +2481,10 @@ file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
+file = "config/vanillabackport-common.toml"
+hash = "ef99ad528b5673dbcc0683887b88b095a5a7f2c2c826fc578842fb486cbea52f"
+
+[[files]]
 file = "config/vista-client.toml"
 hash = "73b92546c9f0f88049c65ec5facc0920ab6c8bf1ae9f7a9cee0839b83dc65aa5"
 
