@@ -2522,11 +2522,11 @@ hash = "43c570dd828a764adcc3cd740257732282ca6eb453b2be9d27d3111ca7c1d5d9"
 
 [[files]]
 file = "config/whitecap-server.json"
-hash = "c6a5d0fbf1fe2ae54794828b9989d03ba3933bcc795ac18ed81e6a1d618d030a"
+hash = "fc419372613d9fe18626c92c4d9d37bacaf304de5ca8719c1433e06421fe14a6"
 
 [[files]]
 file = "config/whitecap.json"
-hash = "7a6030bcdcf9e3716c16ba7db0ec6d6cb4d9dcd8d6cf0eced04514c2e8a154bc"
+hash = "5088865040ceb1354c9e3411ad760921efcba430ef686e8750be5e49320b17da"
 
 [[files]]
 file = "config/yacl.json5"
