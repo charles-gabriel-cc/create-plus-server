@@ -357,7 +357,7 @@ def main():
                     with open(local_cfg, "rb") as f:
                         client.write_file_bytes(f"/{rel_norm}", f.read())
 
-    ssrd_command = "gamerule ssrdMaxRenderDistance 32"
+    ssrd_command = "gamerule ssrdMaxRenderDistance 128"
     print(f"SSRD server rule: {ssrd_command}")
     if not dry_run:
         client.send_command(ssrd_command).raise_for_status()
