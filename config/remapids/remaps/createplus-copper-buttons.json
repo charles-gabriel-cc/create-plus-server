@@ -1,0 +1,44 @@
+{
+  "remaps": [
+    {
+      "source": "copperagebackport:copper_button",
+      "target": "friendsandfoes:copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:exposed_copper_button",
+      "target": "friendsandfoes:exposed_copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:weathered_copper_button",
+      "target": "friendsandfoes:weathered_copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:oxidized_copper_button",
+      "target": "friendsandfoes:oxidized_copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:waxed_copper_button",
+      "target": "friendsandfoes:waxed_copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:waxed_exposed_copper_button",
+      "target": "friendsandfoes:waxed_exposed_copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:waxed_weathered_copper_button",
+      "target": "friendsandfoes:waxed_weathered_copper_button",
+      "types": ["block", "item"]
+    },
+    {
+      "source": "copperagebackport:waxed_oxidized_copper_button",
+      "target": "friendsandfoes:waxed_oxidized_copper_button",
+      "types": ["block", "item"]
+    }
+  ]
+}

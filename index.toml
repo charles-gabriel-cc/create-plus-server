@@ -2201,6 +2201,10 @@ file = "config/reliable_advancements_layout.json"
 hash = "9ae0415061af98e1f99bbde7045b4178da0cbfc663c51a6ff076abbe965f89e6"
 
 [[files]]
+file = "config/remapids/remaps/createplus-copper-buttons.json"
+hash = "14f7fb7100cc03a0d25f807af7c92668a321a49cfb462a7941581f0ad4bdabea"
+
+[[files]]
 file = "config/remi/remi.json"
 hash = "1978277625d44e86737ffadce28c9731be57ac3302908e42f60e8f37e8e9ddb6"
 
@@ -2627,11 +2631,6 @@ metafile = true
 [[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "a14aa30b199bcc4fb3b382327be7cabb22ce03d8e780f68c3b8307136f0589d7"
-metafile = true
-
-[[files]]
-file = "mods/backport-copper-age.pw.toml"
-hash = "af9a5e8ab68afb107f5fd808b25171ce09096c98b6f5865d8b688ca3148cd516"
 metafile = true
 
 [[files]]
@@ -3518,6 +3517,11 @@ file = "mods/planetary_expansion-1.0.4.1.jar"
 hash = "1a4195c821efa6f985c04a9ad206bfa7eac654811e84bb8449b4152df712dafd"
 
 [[files]]
+file = "mods/platform.pw.toml"
+hash = "a76b6068b10171b1fc244d5cb0a9dfbd0694b33e25c62eeeb5726c73d297cd3d"
+metafile = true
+
+[[files]]
 file = "mods/playeranimator.pw.toml"
 hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
@@ -3594,6 +3598,11 @@ metafile = true
 [[files]]
 file = "mods/reliable-emi.pw.toml"
 hash = "f1c1e0956cda95832d82c6cc9cd1c71ecf903ec5bcba39bc6f3dd6c991c8296e"
+metafile = true
+
+[[files]]
+file = "mods/remap-ids.pw.toml"
+hash = "3aa911c63c0c12f5e480c6b82d045a907f0627c714bea603964e7bb467084387"
 metafile = true
 
 [[files]]
@@ -3811,6 +3820,11 @@ metafile = true
 [[files]]
 file = "mods/updating-world-icon.pw.toml"
 hash = "049242d53616cd1cafd66ef3f122ab9faa52c9e0713cb5ad751e1a9339ba94a1"
+metafile = true
+
+[[files]]
+file = "mods/vanillabackport.pw.toml"
+hash = "0ea8ab3c8eebc336062f5e2da28c50f460fdc555913a9a66e4f27972c3a5e1ef"
 metafile = true
 
 [[files]]
