@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "steam_alembic"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 2
+    }
+  ],
+  "key": {
+    "A": {
+      "item": "thaumaturge:alembic"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "T": {
+      "item": "thaumaturge:plate_thaumium"
+    },
+    "U": {
+      "item": "thaumaturge:tube"
+    }
+  },
+  "pattern": [
+    " B ",
+    "TAG",
+    " U "
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:steam_alembic"
+  },
+  "result": {
+    "id": "create_thaumaturgy:steam_alembic",
+    "count": 1
+  },
+  "vis": 40
+}

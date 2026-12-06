@@ -7,7 +7,7 @@
 	#20 ticks = 1 second
 	# Default: 3600
 	# Range: 100 ~ 5000
-	uranium_rod_lifetime_ticks = 3600
+	uranium_rod_lifetime_ticks = 36000
 	#.
 	#Changing these values may unbalance reactor behavior.
 	#Heat bonus applied when uranium rods are adjacent.
@@ -31,7 +31,7 @@
 	#20 ticks = 1 second
 	# Default: 3600
 	# Range: 100 ~ 5000
-	graphite_rod_lifetime_ticks = 3600
+	graphite_rod_lifetime_ticks = 36000
 	#.
 	#Changing these values may unbalance reactor behavior.
 	#Heat penalty applied when graphite rods are adjacent.
@@ -55,7 +55,7 @@
 	#20 ticks = 1 second
 	# Default: 3600
 	# Range: 100 ~ 5000
-	"Thorium rod lifetime (in ticks)" = 3600
+	"Thorium rod lifetime (in ticks)" = 36000
 	#.
 	#Changing these values may unbalance reactor behavior.
 	#Bonus heat applied when thorium rods are adjacent

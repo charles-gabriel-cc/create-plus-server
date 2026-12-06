@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "lunar_regolith_brick_slab",
+  "key": {
+    "X": {
+      "item": "rocketnautics:lunar_regolith_brick"
+    }
+  },
+  "pattern": [
+    "XXX"
+  ],
+  "result": {
+    "count": 6,
+    "id": "rocketnautics:lunar_regolith_brick_slab"
+  }
+}

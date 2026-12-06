@@ -6,7 +6,7 @@
 	# Range: 0.0 ~ 1000.0
 	protectionCost = 0.3
 	#Suit needed for protection against heat/cold?
-	suitNeededForProtection = false
+	suitNeededForProtection = true
 	#Height at which the planets menu appears.
 	# Default: 5000.0
 	# Range: 600.0 ~ 10000.0

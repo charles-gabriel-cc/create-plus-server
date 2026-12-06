@@ -143,14 +143,14 @@
 		"Enable Charcoal Block" = true
 		"Enable Sugar Cane Block" = true
 		"Enable Cactus Block" = true
-		"Enable Chorus Fruit Block" = true
+		"Enable Chorus Fruit Block" = false
 		"Enable Stick Block" = true
 		"Enable Apple Crate" = true
 		"Enable Golden Apple Crate" = true
-		"Enable Potato Crate" = true
-		"Enable Carrot Crate" = true
+		"Enable Potato Crate" = false
+		"Enable Carrot Crate" = false
 		"Enable Golden Carrot Crate" = true
-		"Enable Beetroot Crate" = true
+		"Enable Beetroot Crate" = false
 		"Enable Cocoa Bean Sack" = true
 		"Enable Nether Wart Sack" = true
 		"Enable Gunpowder Sack" = true
@@ -1883,8 +1883,8 @@
 					"Is Blacklist" = true
 
 [oddities]
-	Backpack = true
-	Crate = true
+	Backpack = false
+	Crate = false
 	Magnets = true
 	"Matrix Enchanting" = false
 	Pipes = true

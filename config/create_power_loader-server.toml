@@ -24,7 +24,7 @@
 	stressImpact = 16.0
 	#.
 	#Whether the chunk loader functions on the ground when given rotational power
-	enableStatic = true
+	enableStatic = false
 	#.
 	#Chunk loading radius on contraptions. 1 = 1 chunk, 2 = 9 chunks. Contraptions require a minimum radius of 2 for reliable loading
 	# Default: 2

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ABI",
+    "SPS",
+    "SCS"
+  ],
+  "key": {
+    "A": {
+      "item": "electroenergetics:accumulator"
+    },
+    "B": {
+      "tag": "c:plates/platinum"
+    },
+    "I": {
+      "item": "electroenergetics:inductor"
+    },
+    "S": {
+      "item": "create:sturdy_sheet"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "C": {
+      "item": "create:chute"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "createpropulsion:ion_thruster"
+  }
+}

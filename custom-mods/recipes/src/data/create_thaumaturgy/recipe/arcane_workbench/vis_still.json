@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "vis_still"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "key": {
+    "S": {
+      "item": "create:shaft"
+    },
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "A": {
+      "item": "thaumaturge:alembic"
+    },
+    "T": {
+      "item": "thaumaturge:plate_thaumium"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    }
+  },
+  "pattern": [
+    " S ",
+    "BAB",
+    "TPT"
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:vis_still"
+  },
+  "result": {
+    "id": "create_thaumaturgy:vis_still",
+    "count": 1
+  },
+  "vis": 40
+}

@@ -73,3 +73,101 @@ type = "required"
 versionRange = "[1.0,)"
 ordering = "AFTER"
 side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "rocketnautics"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "minersdelight"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "cataclysm"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "brick_and_mortar"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "friendsandfoes"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "thaumaturge"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "create_thaumaturgy"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "electroenergetics"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "createthrusters"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "createpropulsion"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "createdieselgenerators"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "quark"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "ends_delight"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_recipes]]
+modId = "aileron"
+type = "optional"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"

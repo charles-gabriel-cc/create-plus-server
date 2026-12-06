@@ -63,6 +63,40 @@ DISABLED_PATHS = (
     "data/createlanterns/recipe/dust/whatsapp_dust_smoking.json",
     "data/createlanterns/recipe/dust/xbox_dust_smelting.json",
     "data/createlanterns/recipe/dust/xbox_dust_smoking.json",
+    # Thaumaturge: duplicate brass & zinc-free crucible bypass
+    "data/thaumaturge/recipe/crucible/ingot_brass.json",
+    "data/thaumaturge/recipe/ingot_brass_from_block.json",
+    "data/thaumaturge/recipe/metal_brass.json",
+    "data/thaumaturge/recipe/nugget_brass.json",
+    "data/thaumaturge/recipe/nugget_brass_from_nuggets.json",
+    "data/thaumaturge/recipe/plate_brass.json",
+    # Electro Energetics: duplicate plant_oil compacting
+    "data/electroenergetics/recipe/compacting/plant_oil.json",
+    # Create Thrusters: duplicate electrical blocks (use Electro Energetics)
+    "data/createthrusters/recipe/alternator.json",
+    "data/createthrusters/recipe/andesite_cable.json",
+    "data/createthrusters/recipe/industrial_motor.json",
+    # Create Diesel Generators: Overworld lava & cheap gapple/gcarrot shortcuts
+    "data/createdieselgenerators/recipe/bulk_fermenting/lava.json",
+    "data/createdieselgenerators/recipe/basin_fermenting/golden_apple.json",
+    "data/createdieselgenerators/recipe/basin_fermenting/golden_carrot.json",
+    # Friends & Foes: duplicate waxed/oxidized lightning rods (VanillaBackport provides vanilla ones)
+    "data/friendsandfoes/recipe/waxed_lightning_rod_from_honeycomb.json",
+    "data/friendsandfoes/recipe/waxed_exposed_lightning_rod_from_honeycomb.json",
+    "data/friendsandfoes/recipe/waxed_weathered_lightning_rod_from_honeycomb.json",
+    "data/friendsandfoes/recipe/waxed_oxidized_lightning_rod_from_honeycomb.json",
+    # Quark: disabled backpack, crate, and duplicate crop/chorus compressed blocks
+    "data/quark/recipe/oddities/crafting/backpack.json",
+    "data/quark/recipe/oddities/crafting/backpack_no_hide.json",
+    "data/quark/recipe/oddities/crafting/crate.json",
+    "data/quark/recipe/building/crafting/compressed/beetroot_crate.json",
+    "data/quark/recipe/building/crafting/compressed/beetroot_crateuncompress.json",
+    "data/quark/recipe/building/crafting/compressed/carrot_crate.json",
+    "data/quark/recipe/building/crafting/compressed/carrot_crateuncompress.json",
+    "data/quark/recipe/building/crafting/compressed/potato_crate.json",
+    "data/quark/recipe/building/crafting/compressed/potato_crateuncompress.json",
+    "data/quark/recipe/building/crafting/compressed/chorus_fruit_block.json",
+    "data/quark/recipe/building/crafting/compressed/chorus_fruit_blockuncompress.json",
 )
 
 
@@ -401,6 +435,248 @@ CUSTOM_RECIPES = {
             "P": {"item": "create:precision_mechanism"},
         },
     ),
+    # Cosmonautics (rocketnautics): fix 3 lunar slabs mistakenly using stairs pattern
+    "data/rocketnautics/recipe/lunar_regolith_slab.json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "building",
+        "group": "lunar_regolith_slab",
+        "key": {"X": {"item": "rocketnautics:lunar_regolith"}},
+        "pattern": ["XXX"],
+        "result": {"count": 6, "id": "rocketnautics:lunar_regolith_slab"},
+    },
+    "data/rocketnautics/recipe/lunar_regolith_brick_slab.json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "building",
+        "group": "lunar_regolith_brick_slab",
+        "key": {"X": {"item": "rocketnautics:lunar_regolith_brick"}},
+        "pattern": ["XXX"],
+        "result": {"count": 6, "id": "rocketnautics:lunar_regolith_brick_slab"},
+    },
+    "data/rocketnautics/recipe/lunar_shattered_regolith_slab.json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "building",
+        "group": "lunar_shattered_regolith_slab",
+        "key": {"X": {"item": "rocketnautics:lunar_shattered_regolith"}},
+        "pattern": ["XXX"],
+        "result": {"count": 6, "id": "rocketnautics:lunar_shattered_regolith_slab"},
+    },
+    # Miner's Delight: port legacy 1.20 Create filling/emptying recipes to 1.21.1 schema
+    "data/minersdelight/recipe/create/emptying/empty_milk_cup.json": {
+        "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "minersdelight"}],
+        "type": "create:emptying",
+        "ingredients": [{"item": "minersdelight:milk_cup"}],
+        "results": [
+            {"id": "minersdelight:copper_cup"},
+            {"amount": 1000, "id": "minecraft:milk"},
+        ],
+    },
+    "data/minersdelight/recipe/create/emptying/empty_water_cup.json": {
+        "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "minersdelight"}],
+        "type": "create:emptying",
+        "ingredients": [{"item": "minersdelight:water_cup"}],
+        "results": [
+            {"id": "minersdelight:copper_cup"},
+            {"amount": 1000, "id": "minecraft:water"},
+        ],
+    },
+    "data/minersdelight/recipe/create/filling/fill_milk_cup.json": {
+        "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "minersdelight"}],
+        "type": "create:filling",
+        "ingredients": [
+            {"item": "minersdelight:copper_cup"},
+            {"type": "neoforge:tag", "amount": 1000, "tag": "c:milk"},
+        ],
+        "results": [{"id": "minersdelight:milk_cup"}],
+    },
+    "data/minersdelight/recipe/create/filling/fill_water_cup.json": {
+        "neoforge:conditions": [{"type": "neoforge:mod_loaded", "modid": "minersdelight"}],
+        "type": "create:filling",
+        "ingredients": [
+            {"item": "minersdelight:copper_cup"},
+            {"type": "neoforge:single", "amount": 1000, "fluid": "minecraft:water"},
+        ],
+        "results": [{"id": "minersdelight:water_cup"}],
+    },
+    # Cataclysm vs Brick & Mortar: use 2x2 purpur_pillar for cataclysm:purpur_tiles
+    "data/cataclysm/recipe/purpur_bricks.json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "building",
+        "pattern": ["##", "##"],
+        "key": {"#": {"item": "minecraft:purpur_pillar"}},
+        "result": {"id": "cataclysm:purpur_tiles", "count": 4},
+    },
+    # Create: Thaumaturgy: accept #c:plates/brass instead of hardcoded thaumaturge:plate_brass
+    "data/create_thaumaturgy/recipe/arcane_workbench/aura_churner.json": {
+        "neoforge:conditions": [{"type": "create_thaumaturgy:feature", "feature": "aura_churner"}],
+        "type": "thaumaturge:arcane_workbench_shaped",
+        "crystals": [
+            {"aspect": "thaumaturge:aer", "amount": 3},
+            {"aspect": "thaumaturge:ordo", "amount": 3},
+        ],
+        "key": {
+            "P": {"tag": "c:plates/brass"},
+            "S": {"item": "thaumaturge:stone_arcane"},
+            "M": {"item": "create:mechanical_bearing"},
+        },
+        "pattern": [" P ", "SMS", " S "],
+        "research": {"entry": "create_thaumaturgy:aura_churner"},
+        "result": {"id": "create_thaumaturgy:aura_churner", "count": 1},
+        "vis": 30,
+    },
+    "data/create_thaumaturgy/recipe/arcane_workbench/brass_gutter_plate.json": {
+        "neoforge:conditions": [{"type": "create_thaumaturgy:feature", "feature": "instability_siphon"}],
+        "type": "thaumaturge:arcane_workbench_shaped",
+        "crystals": [{"aspect": "thaumaturge:aqua", "amount": 1}],
+        "key": {
+            "W": {"item": "thaumaturge:plank_greatwood"},
+            "P": {"tag": "c:plates/brass"},
+        },
+        "pattern": ["WPW"],
+        "research": {"entry": "create_thaumaturgy:instability_siphon"},
+        "result": {"id": "create_thaumaturgy:brass_gutter_plate", "count": 2},
+        "vis": 5,
+    },
+    "data/create_thaumaturgy/recipe/arcane_workbench/primal_distiller.json": {
+        "neoforge:conditions": [{"type": "create_thaumaturgy:feature", "feature": "primal_distiller"}],
+        "type": "thaumaturge:arcane_workbench_shaped",
+        "crystals": [
+            {"aspect": "thaumaturge:aqua", "amount": 3},
+            {"aspect": "thaumaturge:ignis", "amount": 3},
+            {"aspect": "thaumaturge:ordo", "amount": 2},
+        ],
+        "key": {
+            "B": {"tag": "c:plates/brass"},
+            "C": {"item": "create_thaumaturgy:arcane_casing"},
+            "G": {"item": "minecraft:glass_pane"},
+            "P": {"item": "create:fluid_pipe"},
+            "W": {"item": "create:whisk"},
+        },
+        "pattern": ["BGB", "PCP", "BWB"],
+        "research": {"entry": "create_thaumaturgy:primal_distiller"},
+        "result": {"id": "create_thaumaturgy:primal_distiller", "count": 1},
+        "vis": 40,
+    },
+    "data/create_thaumaturgy/recipe/arcane_workbench/steam_alembic.json": {
+        "neoforge:conditions": [{"type": "create_thaumaturgy:feature", "feature": "steam_alembic"}],
+        "type": "thaumaturge:arcane_workbench_shaped",
+        "crystals": [
+            {"aspect": "thaumaturge:aer", "amount": 3},
+            {"aspect": "thaumaturge:aqua", "amount": 2},
+            {"aspect": "thaumaturge:ignis", "amount": 2},
+        ],
+        "key": {
+            "A": {"item": "thaumaturge:alembic"},
+            "B": {"tag": "c:plates/brass"},
+            "G": {"item": "minecraft:glass_pane"},
+            "T": {"item": "thaumaturge:plate_thaumium"},
+            "U": {"item": "thaumaturge:tube"},
+        },
+        "pattern": [" B ", "TAG", " U "],
+        "research": {"entry": "create_thaumaturgy:steam_alembic"},
+        "result": {"id": "create_thaumaturgy:steam_alembic", "count": 1},
+        "vis": 40,
+    },
+    "data/create_thaumaturgy/recipe/arcane_workbench/vis_still.json": {
+        "neoforge:conditions": [{"type": "create_thaumaturgy:feature", "feature": "vis_still"}],
+        "type": "thaumaturge:arcane_workbench_shaped",
+        "crystals": [
+            {"aspect": "thaumaturge:ignis", "amount": 3},
+            {"aspect": "thaumaturge:aqua", "amount": 3},
+            {"aspect": "thaumaturge:ordo", "amount": 3},
+        ],
+        "key": {
+            "S": {"item": "create:shaft"},
+            "B": {"tag": "c:plates/brass"},
+            "A": {"item": "thaumaturge:alembic"},
+            "T": {"item": "thaumaturge:plate_thaumium"},
+            "P": {"item": "create:fluid_pipe"},
+        },
+        "pattern": [" S ", "BAB", "TPT"],
+        "research": {"entry": "create_thaumaturgy:vis_still"},
+        "result": {"id": "create_thaumaturgy:vis_still", "count": 1},
+        "vis": 40,
+    },
+    # Legacy 1:1 conversions for existing Thaumaturge brass & Friends&Foes waxed rod stocks
+    "data/createplus_recipes/recipe/convert_thaumaturge_ingot_brass.json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [{"item": "thaumaturge:ingot_brass"}],
+        "result": {"id": "create:brass_ingot", "count": 1},
+    },
+    "data/createplus_recipes/recipe/convert_thaumaturge_plate_brass.json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [{"item": "thaumaturge:plate_brass"}],
+        "result": {"id": "create:brass_sheet", "count": 1},
+    },
+    "data/createplus_recipes/recipe/convert_thaumaturge_nugget_brass.json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [{"item": "thaumaturge:nugget_brass"}],
+        "result": {"id": "create:brass_nugget", "count": 1},
+    },
+    "data/createplus_recipes/recipe/convert_thaumaturge_metal_brass.json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "misc",
+        "ingredients": [{"item": "thaumaturge:metal_brass"}],
+        "result": {"id": "create:brass_block", "count": 1},
+    },
+    "data/createplus_recipes/recipe/convert_friendsandfoes_waxed_lightning_rod.json": {
+        "type": "minecraft:crafting_shapeless",
+        "category": "redstone",
+        "ingredients": [{"item": "friendsandfoes:waxed_lightning_rod"}],
+        "result": {"id": "minecraft:waxed_lightning_rod", "count": 1},
+    },
+    # Thrusters progression alignment (Titanium RCS + Platinum & Electro Energetics Ion Thruster)
+    "data/createthrusters/recipe/rcs_thruster.json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": [" I ", "IBI", " S "],
+        "key": {
+            "I": {"tag": "c:plates/titanium"},
+            "B": {"item": "createthrusters:blackstone_alloy"},
+            "S": {"item": "create:shaft"},
+        },
+        "result": {"id": "createthrusters:rcs_thruster", "count": 1},
+    },
+    "data/createpropulsion/recipe/crafting/ion_thruster.json": {
+        "type": "minecraft:crafting_shaped",
+        "category": "misc",
+        "pattern": ["ABI", "SPS", "SCS"],
+        "key": {
+            "A": {"item": "electroenergetics:accumulator"},
+            "B": {"tag": "c:plates/platinum"},
+            "I": {"item": "electroenergetics:inductor"},
+            "S": {"item": "create:sturdy_sheet"},
+            "P": {"item": "create:precision_mechanism"},
+            "C": {"item": "create:chute"},
+        },
+        "result": {"count": 1, "id": "createpropulsion:ion_thruster"},
+    },
+}
+
+CUSTOM_TAGS = {
+    "data/createnuclear/tags/item/anti_radiation_armor.json": {
+        "replace": False,
+        "values": [
+            {"id": "alexscaves:hazmat_mask", "required": False},
+            {"id": "alexscaves:hazmat_chestplate", "required": False},
+            {"id": "alexscaves:hazmat_leggings", "required": False},
+            {"id": "alexscaves:hazmat_boots", "required": False},
+        ],
+    },
+    "data/createnuclear/tags/item/anti_radiation_helmet.json": {
+        "replace": False,
+        "values": [
+            {"id": "alexscaves:hazmat_mask", "required": False},
+        ],
+    },
+    "data/aileron/tags/item/elytra.json": {
+        "replace": False,
+        "values": [
+            {"id": "cataclysm:ignitium_elytra_chestplate", "required": False},
+        ],
+    },
 }
 
 HIDDEN_ITEMS = (
@@ -438,6 +714,59 @@ HIDDEN_ITEMS = (
     "createlanterns:xbox_liquid_light_bucket",
     "createlanterns:xbox_power_battery",
     "createlanterns:xbox_power_ring",
+    # Thaumaturge duplicate brass
+    "thaumaturge:ingot_brass",
+    "thaumaturge:plate_brass",
+    "thaumaturge:nugget_brass",
+    "thaumaturge:metal_brass",
+    # Electro Energetics duplicate plant_oil bucket
+    "electroenergetics:plant_oil_bucket",
+    # Create Thrusters duplicate electrical items
+    "createthrusters:alternator",
+    "createthrusters:andesite_cable",
+    "createthrusters:industrial_motor",
+    # Friends & Foes duplicate lightning rods
+    "friendsandfoes:exposed_lightning_rod",
+    "friendsandfoes:weathered_lightning_rod",
+    "friendsandfoes:oxidized_lightning_rod",
+    "friendsandfoes:waxed_lightning_rod",
+    "friendsandfoes:waxed_exposed_lightning_rod",
+    "friendsandfoes:waxed_weathered_lightning_rod",
+    "friendsandfoes:waxed_oxidized_lightning_rod",
+    # Quark disabled backpack, crate, and duplicate compressed crop/chorus blocks
+    "quark:backpack",
+    "quark:crate",
+    "quark:beetroot_crate",
+    "quark:carrot_crate",
+    "quark:potato_crate",
+    "quark:chorus_fruit_block",
+    # Create Nuclear 16 dyed anti-radiation armor variants (keep default_* visible)
+    *(
+        f"createnuclear:{color}_anti_radiation_{piece}"
+        for color in (
+            "black",
+            "blue",
+            "brown",
+            "cyan",
+            "gray",
+            "green",
+            "light_blue",
+            "light_gray",
+            "lime",
+            "magenta",
+            "orange",
+            "pink",
+            "purple",
+            "red",
+            "white",
+            "yellow",
+        )
+        for piece in ("helmet", "chestplate", "leggings", "boots")
+    ),
+)
+
+HIDDEN_FLUIDS = (
+    "electroenergetics:plant_oil",
 )
 
 
@@ -462,10 +791,24 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(json.dumps(recipe, indent=2) + "\n", encoding="utf-8")
 
+    for rel, tag_data in CUSTOM_TAGS.items():
+        target = SOURCE / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(json.dumps(tag_data, indent=2) + "\n", encoding="utf-8")
+
     emi_hide = SOURCE / "assets/emi/index/stacks/createplus_recipes_hidden.json"
     emi_hide.parent.mkdir(parents=True, exist_ok=True)
     emi_hide.write_text(
-        json.dumps({"removed": [f"item:{item}" for item in HIDDEN_ITEMS]}, indent=2) + "\n",
+        json.dumps(
+            {
+                "removed": [
+                    *(f"item:{item}" for item in HIDDEN_ITEMS),
+                    *(f"fluid:{fluid}" for fluid in HIDDEN_FLUIDS),
+                ]
+            },
+            indent=2,
+        )
+        + "\n",
         encoding="utf-8",
     )
 

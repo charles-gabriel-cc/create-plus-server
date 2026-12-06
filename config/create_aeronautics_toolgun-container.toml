@@ -1,10 +1,10 @@
 [containerCapture]
 	#Limit how many placed blocks a reusable or single-use vehicle container can pack. Applies to all players, including creative mode. Does not restrict releasing vehicles already stored.
-	limitCaptureBlocks = false
+	limitCaptureBlocks = true
 	#Maximum blocks per packed vehicle when limitCaptureBlocks is true. Includes connected sublevels and supported moving contraptions; excludes inventory contents. A vehicle exactly at the limit is allowed.
 	# Default: 4096
 	# Range: > 1
-	maxCaptureBlocks = 4096
+	maxCaptureBlocks = 2048
 	#Require holding use to pack a vehicle. Sneaking speeds up packing; movement slows or reverses progress. Disabling the timer makes packing instant; placing remains instant.
 	timedCapture = true
 	#Physical blocks packed per second while standing still, including connected structures and moving Create contraptions. Sneaking doubles this speed.

@@ -41,7 +41,7 @@
 	mostRings = 2
 	#If true, a lit ring keeps its bearer breathing underwater, whether they're flying, riding or walking the
 	#bottom (their air never runs out while it's lit, suit or no suit). If false, they hold their breath like anyone else.
-	waterBreathing = true
+	waterBreathing = false
 	#Energy the ring burns each second keeping its bearer breathing underwater. A stronger bearer pays
 	#less.
 	# Default: 0.2
@@ -210,11 +210,11 @@
 	#carries the gears up to it, it's the last gear. On a server, players already in the world get a change to this straight away.
 	# Default: 1000
 	# Range: 5 ~ 1000
-	topSpeed = 100
+	topSpeed = 55
 	#The speed of a flier's first gears, in blocks a second (each from 5 to 1000), slowest first. Every flight
 	#starts in first gear. Double tap forward to shift up one, tap back to shift down one. Past the last one listed
 	#they keep going up by gearStep until topSpeed. A gear listed faster than topSpeed flies at topSpeed. On a server, players already in the world get a change to this straight away.
-	gears = [25, 50, 75, 100]
+	gears = [20, 35, 55]
 	#How much faster each gear past the listed gears is than the one before, in blocks a second, up to topSpeed
 	#(by default: 25, 50, 75, 100, 150, 200, 300, then up by a hundred to 1000). 0 means no gears past the listed ones.
 	#You never get more than 64 gears. On a server, players already in the world get a change to this straight away.
@@ -597,11 +597,11 @@
 	#The share of each hit the suit takes for a new bearer.
 	# Default: 0.5
 	# Range: 0.0 ~ 1.0
-	protectionUntried = 0.5
+	protectionUntried = 0.0
 	#The share of each hit it takes for a master (in between, it scales with their emotional strength).
 	# Default: 0.8
 	# Range: 0.0 ~ 1.0
-	protectionMaster = 0.8
+	protectionMaster = 0.0
 	#Energy to form the suit. A stronger bearer pays less.
 	# Default: 12.0
 	# Range: 0.0 ~ 100000.0
@@ -609,11 +609,11 @@
 	#Energy a second to keep the suit on.
 	# Default: 0.15
 	# Range: 0.0 ~ 100000.0
-	upkeepPerSecond = 0.15
+	upkeepPerSecond = 0.0
 	#Energy for each point of damage the suit takes instead of its bearer.
 	# Default: 2.5
 	# Range: 0.0 ~ 100000.0
-	costPerDamage = 2.5
+	costPerDamage = 0.0
 	#How much it steadies its bearer against knockback from hits and blasts (0 none,
 	#1 all). It kicks in when a suit forms.
 	# Default: 0.6
@@ -688,7 +688,7 @@
 		beamWidth = 0.75
 		#If true, the beam melts the blocks it touches, like the Laser Rifle's. It asks as its bearer, so claims
 		#hold. It never melts what can't be broken, and it obeys griefing.worldChanges and griefing.followMobGriefing. If false, it only hurts.
-		breakBlocks = true
+		breakBlocks = false
 		#How fast the beam melts blocks. At 1 it melts as fast as a Laser Rifle charged once.
 		# Default: 0.5
 		# Range: 0.0 ~ 100.0

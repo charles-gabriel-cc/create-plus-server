@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "primal_distiller"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 2
+    }
+  ],
+  "key": {
+    "B": {
+      "tag": "c:plates/brass"
+    },
+    "C": {
+      "item": "create_thaumaturgy:arcane_casing"
+    },
+    "G": {
+      "item": "minecraft:glass_pane"
+    },
+    "P": {
+      "item": "create:fluid_pipe"
+    },
+    "W": {
+      "item": "create:whisk"
+    }
+  },
+  "pattern": [
+    "BGB",
+    "PCP",
+    "BWB"
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:primal_distiller"
+  },
+  "result": {
+    "id": "create_thaumaturgy:primal_distiller",
+    "count": 1
+  },
+  "vis": 40
+}

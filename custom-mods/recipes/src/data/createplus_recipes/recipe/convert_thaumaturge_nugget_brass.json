@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumaturge:nugget_brass"
+    }
+  ],
+  "result": {
+    "id": "create:brass_nugget",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "thaumaturge:metal_brass"
+    }
+  ],
+  "result": {
+    "id": "create:brass_block",
+    "count": 1
+  }
+}

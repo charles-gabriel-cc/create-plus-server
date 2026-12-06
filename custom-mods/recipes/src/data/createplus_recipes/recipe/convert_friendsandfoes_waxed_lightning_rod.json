@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    {
+      "item": "friendsandfoes:waxed_lightning_rod"
+    }
+  ],
+  "result": {
+    "id": "minecraft:waxed_lightning_rod",
+    "count": 1
+  }
+}

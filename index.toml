@@ -130,7 +130,7 @@ hash = "496e0dc3aae66369be68a810f9bb3a24c84c335aad2157d595a6bdb9e49765b0"
 
 [[files]]
 file = "config/alexscaves-general.toml"
-hash = "8325d0c258d789c893f71988e35b6663498bb6f47c2cce64fadeca94858da07f"
+hash = "61e744e21fd6345f30b1c525d943ff5aebeadf0f1c3e6f066b47deed3ad38b4b"
 
 [[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"
@@ -762,7 +762,7 @@ hash = "c3cbcb17ade590daf230373d51457732bc8d9dd1039f7947b6bf564e38df1d9c"
 
 [[files]]
 file = "config/carryon-common.toml"
-hash = "64b3a9808f98d547bfc461f41e159cab6ef3c7525a98479e06adcbf65b027997"
+hash = "0705e2e2a60d3156edf55e091198882220884c822888911dea21428baab13681"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -810,7 +810,7 @@ hash = "040bb9a621301e04d3331e0cea6978ffe527bb3811bd3b048c26f39d50bfc649"
 
 [[files]]
 file = "config/clanternsadditions-server.toml"
-hash = "abcba0b76ffa9571c19f415a290de20d43c4b821c614c12463381a05890aa830"
+hash = "966a8d7c29d2689a5e24e0012dfcaaf93d394af601bc4349c8aef71538a03523"
 
 [[files]]
 file = "config/codxlib.json"
@@ -870,7 +870,7 @@ hash = "1c632f62c30f4e1223669267196d2ff1a2c03e400bf565ff4fe81e20c7cd2bdf"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "6996d95c1df2028b0fd06517fa22afb63507e8036cc54ebcd36a3bb7c6db1bd1"
+hash = "99d7251a5d7f12df3bd47ab12011e34c400d8c420433248357c0450b5ef2e5be"
 
 [[files]]
 file = "config/create_adventurers_harness-client.toml"
@@ -894,7 +894,7 @@ hash = "54ae18b9c579b463b9ffefc0afbbeddfee0b05ca35b63c507d6b707b957dc497"
 
 [[files]]
 file = "config/create_aeronautics_toolgun-container.toml"
-hash = "2d359c3727fe82c97f7e6b7656e79ee3c9a82d6975758895746d6f295e225a05"
+hash = "70ced01980ec363ff8f3bf50cb5a1fb20108151e7b9d1cee4ab8de1a79844f02"
 
 [[files]]
 file = "config/create_aeronautics_toolgun-server.toml"
@@ -954,7 +954,7 @@ hash = "bb73f17b6cdc1848fd8ab35edc0f7aaac388acea6ab1a1bf71a98282690265d8"
 
 [[files]]
 file = "config/create_power_loader-server.toml"
-hash = "1f4b0b0c376b660a33567301e8df9923ef1f10de85c1791c9cd8dc19acd88a65"
+hash = "422c8958e40c49f67fdb39a3f2fb1f3a9afffe0294d440b29fa5280f39fd15ff"
 
 [[files]]
 file = "config/create_radar-client.toml"
@@ -1038,7 +1038,7 @@ hash = "84fb94d093a477f2a32993eb47417ae34ce9516a0fee0349af873dffd9f058a8"
 
 [[files]]
 file = "config/createlanterns-server.toml"
-hash = "b4779c537bbac24ded90b8688154eaa9d4acd836457b27271a989860ffd0a471"
+hash = "acdef02b33d4c6bd823ba9b90f617f91052b7c515e9bcd6f4fd88a1d45921613"
 
 [[files]]
 file = "config/createlanterns/recipes/README.md"
@@ -1378,7 +1378,7 @@ hash = "ef9b50ce5f607ca8cd2ee3ad7335c120857b1da899d260efacf97a43622bce64"
 
 [[files]]
 file = "config/createnuclear-server.toml"
-hash = "89fba436253fe8463baac8a71a69e3f4ed1d673197d535eaba0e5f216d0cea4f"
+hash = "7d72e1dd80ab6fc8e6894fee1339c8314a432638cac8cc0c1b08ccc1007bdb67"
 
 [[files]]
 file = "config/createnuclear-telemetry-environment.toml"
@@ -1438,7 +1438,7 @@ hash = "353bcb98eeae849e3a22eded467e0bd234e5e41936c1e3c36319d94f2960e57d"
 
 [[files]]
 file = "config/createthrusters-server.toml"
-hash = "dd7232241d190f6daf19338d69a0b5617897c525271c73906559c4ff680ca31b"
+hash = "13182d4ff74eab1624c847690c12335acb0a7caf9f3048f3db2235556cd18c6c"
 
 [[files]]
 file = "config/createthrusters-tablet-apps-server.toml"
@@ -1462,7 +1462,7 @@ hash = "ad3563674a885a17df45612c24a0e882bcbd42786f024c06ce1cd5e29f3f1109"
 
 [[files]]
 file = "config/crush_depth-common.toml"
-hash = "bc155fd8f1f1671c09c0bdb5449c85e6a8baff23c0457047943b324fa2dc033b"
+hash = "fa715270ed331521c3b280c9fdc58e02cacd6a77468b77d44058291d550d76f4"
 
 [[files]]
 file = "config/curios-client.toml"
@@ -2146,7 +2146,7 @@ hash = "c6c119b93848914cb21a9d37c3459807d51cbfe2bbc945994768a1f6b1c8576b"
 
 [[files]]
 file = "config/openpartiesandclaims-server.toml"
-hash = "9f3b2262b3f90498e90aa61240c4e7a6d03b32f2350067212fb8b969ba5d7950"
+hash = "dd78ceb79894290bb4dde4096d8c5c7867cc887df0b14f79e371f8db318ce788"
 
 [[files]]
 file = "config/particle_effects.json5"
@@ -2178,7 +2178,7 @@ hash = "f951deb1d4a2d82c5b337c61adce55a124284b05906efe79f5b2bd49ac29ca92"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "498563b667902c8f5f0352f0701072a9ec9c46090410f765f07c4b6a41dd61e0"
+hash = "816de07ae847747aff90c9838059961b2b3c6257cbd3963af8b021410587100a"
 
 [[files]]
 file = "config/quick-pack.json"
@@ -3040,7 +3040,7 @@ hash = "3799ccf426c61a2aac5f72f205af90ec27e0a53e3d05331a365567691ff3308b"
 
 [[files]]
 file = "mods/createplus-recipes-1.0.0.jar"
-hash = "13b2daea0406fb458ebaea4eb58e76b08771b797aea1fc5b43dbf591145d61df"
+hash = "2cabca35b62331b4958cbbc614618abbf24743b78258529bb802ae345dda6b86"
 
 [[files]]
 file = "mods/createplus-sculksaur-loot-1.0.0.jar"

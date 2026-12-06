@@ -1,0 +1,34 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "instability_siphon"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 1
+    }
+  ],
+  "key": {
+    "W": {
+      "item": "thaumaturge:plank_greatwood"
+    },
+    "P": {
+      "tag": "c:plates/brass"
+    }
+  },
+  "pattern": [
+    "WPW"
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:instability_siphon"
+  },
+  "result": {
+    "id": "create_thaumaturgy:brass_gutter_plate",
+    "count": 2
+  },
+  "vis": 5
+}

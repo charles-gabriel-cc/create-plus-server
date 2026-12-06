@@ -111,7 +111,7 @@
 			#Allow shipping manifest on this server. Existing content is not removed automatically.
 			shipping_manifest = true
 			#Allow alternator on this server. Existing content is not removed automatically.
-			alternator = true
+			alternator = false
 			#Allow claw on this server. Existing content is not removed automatically.
 			claw = true
 			#Allow entity launcher anchor on this server. Existing content is not removed automatically.
@@ -123,9 +123,9 @@
 			#Allow launcher endpoint on this server. Existing content is not removed automatically.
 			launcher_endpoint = true
 			#Allow andesite cable on this server. Existing content is not removed automatically.
-			andesite_cable = true
+			andesite_cable = false
 			#Allow industrial motor on this server. Existing content is not removed automatically.
-			industrial_motor = true
+			industrial_motor = false
 			#Allow variable transmission on this server. Existing content is not removed automatically.
 			variable_transmission = true
 			#Allow physics gantry carriage on this server. Existing content is not removed automatically.

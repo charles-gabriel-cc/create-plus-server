@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "create_thaumaturgy:feature",
+      "feature": "aura_churner"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "key": {
+    "P": {
+      "tag": "c:plates/brass"
+    },
+    "S": {
+      "item": "thaumaturge:stone_arcane"
+    },
+    "M": {
+      "item": "create:mechanical_bearing"
+    }
+  },
+  "pattern": [
+    " P ",
+    "SMS",
+    " S "
+  ],
+  "research": {
+    "entry": "create_thaumaturgy:aura_churner"
+  },
+  "result": {
+    "id": "create_thaumaturgy:aura_churner",
+    "count": 1
+  },
+  "vis": 30
+}
