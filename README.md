@@ -48,9 +48,8 @@ O servidor roda mods próprios desenvolvidos especificamente para o **Create+**,
 
 | Módulo | Código-fonte / Destino | Função |
 | :--- | :--- | :--- |
-| **`createplus-balance-recipes`** | [`custom-mods/balance-recipes/`](custom-mods/balance-recipes/) → `mods/` | Remove bypass de aço do Create Nuclear, integra upgrades de mochila ao Create, endurece Nuclear Bomb e oculta itens banidos/meme no EMI. |
 | **`createplus-carryon-fix`** | [`custom-mods/carryon-fix/`](custom-mods/carryon-fix/) → `mods/` | Corrige slowness infinito ao desmontar no Carry On e estabiliza a renderização de mobs carregados. |
-| **`createplus-harness-recipes`** | [`custom-mods/harness-recipes/`](custom-mods/harness-recipes/) → `mods/` | Mantém apenas as versões Create do Adventurer's Harness craftáveis, oculta os demais no EMI e ajusta receitas/guia. |
+| **`createplus-recipes`** | [`custom-mods/recipes/`](custom-mods/recipes/) → `mods/` | Unifica receitas do servidor (Adventurer's Harness só Create + guia, aço unificado do Alloyed, upgrades de mochila via Create, Nuclear Bomb endurecida) e oculta itens banidos/meme no EMI. |
 | **`createplus-keybind-defaults`** | [`custom-mods/keybind-defaults/`](custom-mods/keybind-defaults/) → `mods/` | Aplica automaticamente as teclas padrão do Create+ (em instalações novas e existentes, preservando teclas já personalizadas) e ajusta o botão *Reset* dos Controles. |
 | **`createplus-lantern-compat`** | [`custom-mods/lantern-compat/`](custom-mods/lantern-compat/) → `mods/` | Alimenta o Hard Light Adventurer's Harness e Backtanks do Create diretamente pelo anel de Lanterna e aplica visual Hard Light. |
 | **`punchy-sable-compat`** | [`custom-mods/punchy-sable-compat/`](custom-mods/punchy-sable-compat/) → `mods/` | Corrige animações de caminhada do Punchy Moves em aeronaves do Sable e mãos duplicadas com Create: Lanterns, Thaumaturge e Cobblemon. |

@@ -433,12 +433,12 @@
 	#If true, engines, blaze burners and boilers on a construct run off the bearer's ring instead of fuel,
 	#and its water wheels turn without water. The ring pays machineFuelCost a second for each one. If false, they only burn
 	#what's put in them, and wheels only turn in water.
-	ringFuelsMachines = false
+	ringFuelsMachines = true
 	#Energy a second for each engine, burner, boiler or water wheel the ring keeps going. A stronger bearer pays
 	#less.
 	# Default: 0.2
 	# Range: 0.0 ~ 1000.0
-	machineFuelCost = 0.2
+	machineFuelCost = 1.0
 	#If true, a construct's fires (campfires, magma, fire, lava, hot-air burners) set fire to whatever
 	#touches them, burning in the light of the ring that made it. If false, they just burn what's in them.
 	fireSetsAlight = true

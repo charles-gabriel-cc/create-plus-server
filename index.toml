@@ -1038,7 +1038,7 @@ hash = "84fb94d093a477f2a32993eb47417ae34ce9516a0fee0349af873dffd9f058a8"
 
 [[files]]
 file = "config/createlanterns-server.toml"
-hash = "c369785ce074efaa97657e6a3fa41e09a91803b272b2a15c6a63f5900990495a"
+hash = "b4779c537bbac24ded90b8688154eaa9d4acd836457b27271a989860ffd0a471"
 
 [[files]]
 file = "config/createlanterns/recipes/README.md"
@@ -3027,16 +3027,8 @@ hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
 metafile = true
 
 [[files]]
-file = "mods/createplus-balance-recipes-1.0.0.jar"
-hash = "c22b691cac979dc91253c2cf473aea11c74e7f20869695888891b2df5828e5fe"
-
-[[files]]
 file = "mods/createplus-carryon-fix-1.0.0.jar"
 hash = "2472d82d807a2592b1c0e8adc9a3814abc67607ac854be4763a63230b2f89247"
-
-[[files]]
-file = "mods/createplus-harness-recipes-1.0.0.jar"
-hash = "09fc7c9337eff40d2af1a548998adbf29d3964793f3c65d8f0960ad1525e661b"
 
 [[files]]
 file = "mods/createplus-keybind-defaults-1.0.0.jar"
@@ -3045,6 +3037,10 @@ hash = "9b28d712eab2d04f5480b6c398027c0cd9e263f895e8d0c2ba2b303e5930dd78"
 [[files]]
 file = "mods/createplus-lantern-compat-1.0.0.jar"
 hash = "3799ccf426c61a2aac5f72f205af90ec27e0a53e3d05331a365567691ff3308b"
+
+[[files]]
+file = "mods/createplus-recipes-1.0.0.jar"
+hash = "13b2daea0406fb458ebaea4eb58e76b08771b797aea1fc5b43dbf591145d61df"
 
 [[files]]
 file = "mods/createplus-sculksaur-loot-1.0.0.jar"
