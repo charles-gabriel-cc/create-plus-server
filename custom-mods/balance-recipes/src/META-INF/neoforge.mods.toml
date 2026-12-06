@@ -1,0 +1,58 @@
+modLoader = "lowcodefml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "createplus_balance_recipes"
+version = "1.0.0"
+displayName = "Create+ Balance Recipes"
+description = "Removes Create Nuclear steel bypass, integrates Sophisticated Backpacks upgrades with Create, hardens Alex's Caves Nuclear Bomb, and hides banned/meme items in EMI."
+
+[[dependencies.createplus_balance_recipes]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_balance_recipes]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_balance_recipes]]
+modId = "alloyed"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_balance_recipes]]
+modId = "createnuclear"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_balance_recipes]]
+modId = "sophisticatedbackpacks"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_balance_recipes]]
+modId = "createlanterns"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createplus_balance_recipes]]
+modId = "alexscaves"
+type = "required"
+versionRange = "[1.0,)"
+ordering = "AFTER"
+side = "BOTH"

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SUS",
+    "UFE",
+    "SRS"
+  ],
+  "key": {
+    "S": {
+      "tag": "c:storage_blocks/steel"
+    },
+    "U": {
+      "item": "alexscaves:block_of_uranium"
+    },
+    "F": {
+      "item": "alexscaves:fissile_core"
+    },
+    "E": {
+      "item": "createnuclear:enriched_yellowcake"
+    },
+    "R": {
+      "item": "alexscaves:uranium_rod"
+    }
+  },
+  "result": {
+    "id": "alexscaves:nuclear_bomb",
+    "count": 1
+  }
+}

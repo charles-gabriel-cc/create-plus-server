@@ -1,0 +1,30 @@
+{
+  "removed": [
+    "item:sophisticatedbackpacks:stack_upgrade_omega_tier",
+    "item:sophisticatedbackpacks:inception_upgrade",
+    "item:createnuclear:steel_ingot",
+    "item:createnuclear:steel_block",
+    "item:createnuclear:steel_nugget",
+    "item:createlanterns:miku_dust",
+    "item:createlanterns:miku_leek",
+    "item:createlanterns:miku_liquid_light_bucket",
+    "item:createlanterns:miku_power_battery",
+    "item:createlanterns:miku_power_ring",
+    "item:createlanterns:playstation_dust",
+    "item:createlanterns:playstation_liquid_light_bucket",
+    "item:createlanterns:playstation_power_battery",
+    "item:createlanterns:playstation_power_ring",
+    "item:createlanterns:steam_dust",
+    "item:createlanterns:steam_liquid_light_bucket",
+    "item:createlanterns:steam_power_battery",
+    "item:createlanterns:steam_power_ring",
+    "item:createlanterns:whatsapp_dust",
+    "item:createlanterns:whatsapp_liquid_light_bucket",
+    "item:createlanterns:whatsapp_power_battery",
+    "item:createlanterns:whatsapp_power_ring",
+    "item:createlanterns:xbox_dust",
+    "item:createlanterns:xbox_liquid_light_bucket",
+    "item:createlanterns:xbox_power_battery",
+    "item:createlanterns:xbox_power_ring"
+  ]
+}

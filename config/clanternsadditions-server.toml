@@ -16,7 +16,7 @@
 
 [hardlight_machines_fuel]
 	#Are construct furnaces powered by the ring?
-	ringPoweredFurnaces = true
+	ringPoweredFurnaces = false
 
 [additions]
 	#Should this addon output debug info into the latest.log on schematic to construct import?

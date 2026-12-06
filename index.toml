@@ -130,7 +130,7 @@ hash = "496e0dc3aae66369be68a810f9bb3a24c84c335aad2157d595a6bdb9e49765b0"
 
 [[files]]
 file = "config/alexscaves-general.toml"
-hash = "4d019d55412c5db22c45836efce0d84d7d403d76f2d567939807be15e8e55ee7"
+hash = "8325d0c258d789c893f71988e35b6663498bb6f47c2cce64fadeca94858da07f"
 
 [[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"
@@ -810,7 +810,7 @@ hash = "040bb9a621301e04d3331e0cea6978ffe527bb3811bd3b048c26f39d50bfc649"
 
 [[files]]
 file = "config/clanternsadditions-server.toml"
-hash = "74ea6976d3bda44d1e77ba6a4b93989028c00952bfde453caa5522e07d1448d9"
+hash = "abcba0b76ffa9571c19f415a290de20d43c4b821c614c12463381a05890aa830"
 
 [[files]]
 file = "config/codxlib.json"
@@ -930,7 +930,7 @@ hash = "c758403d22c507ca6c7c3e52460ac2668127b9a20ee2cd85e0e2aed1d252f35b"
 
 [[files]]
 file = "config/create_enchantment_industry-server.toml"
-hash = "9920298fd39d60a55eeba4bf00036c48c26ca67028f53d002f39e5f3d9113f1c"
+hash = "48f1c3da48d58b631ff1b273beae9ccf3ae91d556ac6abf791bfb2d2d3f25a4d"
 
 [[files]]
 file = "config/create_flight_control-server.toml"
@@ -1038,7 +1038,7 @@ hash = "84fb94d093a477f2a32993eb47417ae34ce9516a0fee0349af873dffd9f058a8"
 
 [[files]]
 file = "config/createlanterns-server.toml"
-hash = "e5d77612a4d4e59060b39bbbe06c18130f605052701195f5a11b71e711e881c1"
+hash = "c369785ce074efaa97657e6a3fa41e09a91803b272b2a15c6a63f5900990495a"
 
 [[files]]
 file = "config/createlanterns/recipes/README.md"
@@ -1534,7 +1534,7 @@ hash = "643de42a3b9cd02a9c0d82d2b2119daa3373d51b7394baeba6b98332de6ecb8d"
 
 [[files]]
 file = "config/easyanvils-server.toml"
-hash = "61228450bef35c2871f9438b12f4dfba2f52aa740038a8a27ffbf2fc659592a2"
+hash = "59f85d4644089856fdb42564ace664538914ceee42ca2e29dc134017c64b4d52"
 
 [[files]]
 file = "config/easymagic-client.toml"
@@ -1543,6 +1543,10 @@ hash = "541675df333589853c40092d5d978861fa9dd3ba134e5670f8179ce363462698"
 [[files]]
 file = "config/easymagic-common.toml"
 hash = "1831109fee7afc163f381d19d57f45db6ad9a8574da583437f5a1e91beb85478"
+
+[[files]]
+file = "config/easymagic-server.toml"
+hash = "74022dc68311d7d703aa2ed56e8c936e1b4b10e876d361523b7d139a1d4f4338"
 
 [[files]]
 file = "config/ec_ad/server_config.json"
@@ -2174,7 +2178,7 @@ hash = "f951deb1d4a2d82c5b337c61adce55a124284b05906efe79f5b2bd49ac29ca92"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "defd6db08767d4f21603b081269548f676ba90d27104fa18654c0a02823429da"
+hash = "498563b667902c8f5f0352f0701072a9ec9c46090410f765f07c4b6a41dd61e0"
 
 [[files]]
 file = "config/quick-pack.json"
@@ -2366,7 +2370,7 @@ hash = "ce60ba4ebdbb1ba959f3ee6be206f84f2221b8dc436140c92cda412ef33f10e6"
 
 [[files]]
 file = "config/sophisticatedbackpacks-server.toml"
-hash = "e263b31877a562e3f10cbeb430876d4ed58bd81866c3a52b88331280abe514db"
+hash = "beca8e732d258c764ad14486d002f17a97ce7e9b0881725688373e9ec323a51a"
 
 [[files]]
 file = "config/sophisticatedcore-client.toml"
@@ -2374,7 +2378,7 @@ hash = "467c9ffc84322873121a2e109258245030ec4d0608b7181a739681ce685a63c9"
 
 [[files]]
 file = "config/sophisticatedcore-common.toml"
-hash = "2087aea16a10130a3dbc4bb48ebc42d8e48902ae5879b417348a2c9b9f411eed"
+hash = "a0e60d6dbf1dd48c6c4bb87d2a216fda626c6a7822507088b92d3e2bcd90ccf9"
 
 [[files]]
 file = "config/sounds/chat.json"
@@ -3023,6 +3027,10 @@ hash = "446a3631f3fd84dfc49d79102149cc9ef42ae6bcdfd771ea6391b496db3649a2"
 metafile = true
 
 [[files]]
+file = "mods/createplus-balance-recipes-1.0.0.jar"
+hash = "c22b691cac979dc91253c2cf473aea11c74e7f20869695888891b2df5828e5fe"
+
+[[files]]
 file = "mods/createplus-carryon-fix-1.0.0.jar"
 hash = "2472d82d807a2592b1c0e8adc9a3814abc67607ac854be4763a63230b2f89247"
 
@@ -3316,11 +3324,6 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
-file = "mods/infinite-trading.pw.toml"
-hash = "82559cf0861f03002f2c1d65f22f27029e1bd9f8f8f95ad15140fa85d714d78d"
-metafile = true
-
-[[files]]
 file = "mods/iris-bonk.pw.toml"
 hash = "fa8ac6e19b3845b641386b8ef6e1b2a139592a9c5faf8aa1c07c2e1ba6e638ac"
 metafile = true
@@ -3533,11 +3536,6 @@ metafile = true
 [[files]]
 file = "mods/polytone.pw.toml"
 hash = "9d937a18c45d97e551c97677f5ed65c0a31837ba63e3767dbca7a498dadb9d58"
-metafile = true
-
-[[files]]
-file = "mods/potion-stacks.pw.toml"
-hash = "c6a7aed316916b0e830ec7fcdae79a947374c4d43c6b360dea45402a0a0722e2"
 metafile = true
 
 [[files]]

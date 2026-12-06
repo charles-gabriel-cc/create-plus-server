@@ -321,7 +321,7 @@
 	#the Blaze Burners it keeps lit.
 	# Default: 64.0
 	# Range: 2.0 ~ 256.0
-	radius = 64.0
+	radius = 32.0
 	#How much charge it holds (100000 is ten Lanterns' worth at the default battery.capacity). A Power Core
 	#comes full, and keeps its charge when you break it and place it again.
 	# Default: 100000.0
@@ -350,11 +350,11 @@
 	#How fast (RPM) it turns the drive under its core while it's whole and has charge. 0 means it doesn't turn.
 	# Default: 64
 	# Range: 0 ~ 256
-	rpm = 64
+	rpm = 0
 	#The stress (su) its drive can take at that speed. That's how much Create's machines on it can use.
 	# Default: 2048.0
 	# Range: 0.0 ~ 1000000.0
-	stressCapacity = 2048.0
+	stressCapacity = 0.0
 	#How much charge its drive costs each second at full load (less at a lighter load, nothing when
 	#nothing's running on it). If it runs dry, the drive stops until it's back to a twentieth of its capacity.
 	# Default: 8.0
@@ -362,7 +362,7 @@
 	driveCostPerSecond = 8.0
 	#If true, it keeps every Blaze Burner in reach lit. Kindled, or superheated where a Blaze Cake set it
 	#seething, using Create's heat levels (a burner burning its own fuel gets left alone). If false, it doesn't heat any.
-	heatsBurners = true
+	heatsBurners = false
 	#How much charge each burner it keeps kindled costs it each second.
 	# Default: 1.0
 	# Range: 0.0 ~ 1000000.0
@@ -433,7 +433,7 @@
 	#If true, engines, blaze burners and boilers on a construct run off the bearer's ring instead of fuel,
 	#and its water wheels turn without water. The ring pays machineFuelCost a second for each one. If false, they only burn
 	#what's put in them, and wheels only turn in water.
-	ringFuelsMachines = true
+	ringFuelsMachines = false
 	#Energy a second for each engine, burner, boiler or water wheel the ring keeps going. A stronger bearer pays
 	#less.
 	# Default: 0.2
@@ -1990,7 +1990,7 @@
 	[lights.xbox]
 		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
 		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
-		enabled = true
+		enabled = false
 		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
 		# Default: 1.0
 		# Range: 0.1 ~ 100.0
@@ -2127,7 +2127,7 @@
 	[lights.playstation]
 		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
 		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
-		enabled = true
+		enabled = false
 		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
 		# Default: 1.0
 		# Range: 0.1 ~ 100.0
@@ -2264,7 +2264,7 @@
 	[lights.steam]
 		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
 		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
-		enabled = true
+		enabled = false
 		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
 		# Default: 1.0
 		# Range: 0.1 ~ 100.0
@@ -2401,7 +2401,7 @@
 	[lights.whatsapp]
 		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
 		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
-		enabled = true
+		enabled = false
 		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
 		# Default: 1.0
 		# Range: 0.1 ~ 100.0
@@ -2538,7 +2538,7 @@
 	[lights.miku]
 		#If true, this light exists in the world. If false, its ring never comes to anyone and won't go on a hand
 		#(one that's already on comes off), its Lanterns don't charge anything, and neither its ring nor its Lantern can be made.
-		enabled = true
+		enabled = false
 		#How much charge a ring of this light holds, compared to ring.capacity (1 is the same).
 		# Default: 1.0
 		# Range: 0.1 ~ 100.0

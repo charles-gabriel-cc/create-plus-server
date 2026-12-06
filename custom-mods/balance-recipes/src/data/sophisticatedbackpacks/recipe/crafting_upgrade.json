@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "sophisticatedcore:item_enabled",
+      "itemRegistryName": "sophisticatedbackpacks:crafting_upgrade"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "M": {
+      "item": "create:mechanical_crafter"
+    },
+    "B": {
+      "item": "create:brass_sheet"
+    },
+    "U": {
+      "item": "sophisticatedbackpacks:upgrade_base"
+    },
+    "C": {
+      "tag": "c:chests"
+    }
+  },
+  "pattern": [
+    " M ",
+    "BUB",
+    " C "
+  ],
+  "result": {
+    "count": 1,
+    "id": "sophisticatedbackpacks:crafting_upgrade"
+  }
+}
