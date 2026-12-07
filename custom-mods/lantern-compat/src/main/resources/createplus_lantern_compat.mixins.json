@@ -6,11 +6,14 @@
   "mixins": [
     "HarnessFuelMixin",
     "BacktankUtilMixin",
-    "RingServiceMixin"
+    "RingServiceMixin",
+    "HeroLandingsMixin",
+    "RingTickerMixin"
   ],
   "client": [
     "client.HarnessBodyLayerMixin",
     "client.WarriorCoreLayerMixin",
-    "client.ArmRendererMixin"
+    "client.ArmRendererMixin",
+    "client.FlightPoseMixin"
   ]
 }

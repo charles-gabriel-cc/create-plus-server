@@ -1,6 +1,7 @@
 import argparse
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile
@@ -51,6 +52,14 @@ def main():
     if missing:
         raise SystemExit("Missing build dependencies:\n" + "\n".join(missing))
 
+    javac_bin = shutil.which("javac")
+    if not javac_bin:
+        fallback_javac = Path(r"C:\Program Files\Java\jdk-21\bin\javac.exe")
+        if fallback_javac.is_file():
+            javac_bin = str(fallback_javac)
+    if not javac_bin:
+        raise SystemExit("Missing JDK 21 javac executable on PATH or in C:\\Program Files\\Java\\jdk-21\\bin\\javac.exe")
+
     sources = sorted((SOURCE / "src/main/java").rglob("*.java"))
     resources = SOURCE / "src/main/resources"
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -59,7 +68,7 @@ def main():
         classes = build / "classes"
         classes.mkdir()
         subprocess.run([
-            "javac", "-encoding", "UTF-8", "--release", "21", "-proc:none",
+            javac_bin, "-encoding", "UTF-8", "--release", "21", "-proc:none",
             "-cp", os.pathsep.join(map(str, deps)), "-d", classes, *sources,
         ], check=True)
         artifact = build / args.output.name

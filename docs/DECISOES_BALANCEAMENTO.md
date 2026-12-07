@@ -76,6 +76,8 @@ Documento vivo que registra todas as diretrizes, ajustes já aplicados, itens pr
 ### 3.4 `Create: Lanterns` — Paridade com Armaduras, Submarinos e Espaço
 - [x] **Desabilitar bloqueio de dano do traje** (`config/createlanterns-server.toml` e `defaultconfigs/createlanterns-server.toml`, `[suit]`): `protectionUntried = 0.0`, `protectionMaster = 0.0`, `costPerDamage = 0.0`, `upkeepPerSecond = 0.0` (mantendo `enabled = true` para visual na tecla `H`).
 - [x] **Ajustar nichos** (`config/createlanterns-server.toml`, `defaultconfigs/createlanterns-server.toml` e `config/clanternsadditions-server.toml`): `ring.waterBreathing = false`, `powers.shoulderLaser.breakBlocks = false`, `flight.topSpeed = 55`, `flight.gears = [20, 35, 55]` e `suitNeededForProtection = true`.
+- [x] **Remover imunidade passiva a dano de queda fora do voo ativo** (`custom-mods/lantern-compat`: `HeroLandingsMixin` + `FlightPoseMixin`): `HeroLandings.absorbsFall` passa a retornar `false` quando `!RingFlight.carries(player)` (mantendo pousos suaves em voo ativo e restaurando dano de queda vanilla e pose normal a pé/em combate).
+- [x] **Dreno de energia perto de chefes do `Boss Checklist`** (`custom-mods/lantern-compat`: `BossRingDrain` + `RingTickerMixin`): carrega dinamicamente a lista completa do `Boss Checklist` (`boss_checklist:server_bosses_ids.json` + overrides/blacklist) e zera instantaneamente (`100% → 0%`) a energia do anel num raio de `36` blocos de qualquer boss vivo, suprimindo `willTrickle`/recarga e disparando `RingService.deplete`.
 
 ---
 

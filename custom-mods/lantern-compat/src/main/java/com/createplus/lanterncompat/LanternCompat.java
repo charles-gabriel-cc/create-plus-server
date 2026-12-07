@@ -24,6 +24,7 @@ public final class LanternCompat {
     public LanternCompat() {
         NeoForge.EVENT_BUS.addListener(RingAccess::onLogin);
         NeoForge.EVENT_BUS.addListener(RingAccess::beforeTick);
+        NeoForge.EVENT_BUS.addListener(BossRingDrain::onLogout);
     }
 
     /**

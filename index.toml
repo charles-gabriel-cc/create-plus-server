@@ -2434,7 +2434,7 @@ hash = "a8a09363154cb398dacd5a3707f705ad8333d95b2ba8021abd9af7eb360fd7ef"
 
 [[files]]
 file = "config/submarine_hull.json"
-hash = "f72d963580559055b095cf16647fd5dec5fe24882be90f31d37c8f71f949fb0d"
+hash = "5f37708f1284867433960d149be9c9f2d7bcb895634789fcd0deec89a7b9ed55"
 
 [[files]]
 file = "config/supplementaries-client.toml"
@@ -2483,6 +2483,10 @@ hash = "e206fb54c03e7d6c3c4661cf2e01b7c704b3265f9200cb382e5ed6aba2c18fb3"
 [[files]]
 file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
+
+[[files]]
+file = "config/vanillabackport-client.toml"
+hash = "4a259da07395109f6e8f85ce26551f3b2d514cbdeda3a9bb8b832a9f211aea88"
 
 [[files]]
 file = "config/vanillabackport-common.toml"
@@ -3036,7 +3040,7 @@ hash = "9b28d712eab2d04f5480b6c398027c0cd9e263f895e8d0c2ba2b303e5930dd78"
 
 [[files]]
 file = "mods/createplus-lantern-compat-1.0.0.jar"
-hash = "3799ccf426c61a2aac5f72f205af90ec27e0a53e3d05331a365567691ff3308b"
+hash = "32cf7dd1092eb462420f78f44c88b60d8d90a61efbf87ccb80cf16a1e5f307cc"
 
 [[files]]
 file = "mods/createplus-recipes-1.0.0.jar"
