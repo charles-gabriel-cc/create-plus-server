@@ -1,0 +1,12 @@
+name = "Cataclysm x YUNG's Better Nether Fortresses Compat"
+filename = "cataclysmfortresses-1.21.1-NeoForge.jar"
+side = "server"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7141/559/cataclysmfortresses-1.21.1-NeoForge.jar"
+hash-format = "sha512"
+hash = "eb78722dee6e98407d313040ec141f7e80fbc26ae471e8883c4bbc90006e1823347b5ae770aea221954d928e75fd204c74c05c7fa0098c45b8656b18da538b58"
+
+[update.curseforge]
+file-id = 7141559
+project-id = 1348970

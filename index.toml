@@ -2711,6 +2711,11 @@ hash = "5dd4552f1e29c6db54ea43a7c56e298de7f8e467bd5a61a211f9c3362b5528b2"
 metafile = true
 
 [[files]]
+file = "mods/cataclysm-x-yungs.pw.toml"
+hash = "3eaa80f623a037c9581f1ce92a4e21b1aa16e14cdce186075f1b18f55e81a9fb"
+metafile = true
+
+[[files]]
 file = "mods/cerbons-api.pw.toml"
 hash = "479dab388743fb59d3399d2d87a0a7dc0819a4184b74f734fa9cc1eecdd6f6f6"
 metafile = true
