@@ -1,0 +1,13 @@
+name = "Polyarmory: Combat Collection"
+filename = "polyarmory-neoforge-1.0.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7564/413/polyarmory-neoforge-1.0.0-1.21.1.jar"
+hash-format = "sha512"
+hash = "6261aba9750187ca9bd8914cb2ae0964f84b24063e267aed807a814e1f09dfb25b2a4ac079ccdd25690889687349edaf81cfbecd40332c48249fa04a94616bf4"
+
+[update]
+[update.curseforge]
+file-id = 7564413
+project-id = 1451788

@@ -3530,6 +3530,11 @@ hash = "93284ca7f2f23f0bb76d42b797cabf2aea1914ee9825bec82bf6ffe4c60dda0d"
 metafile = true
 
 [[files]]
+file = "mods/polyarmory-combat-collection.pw.toml"
+hash = "4d3f83aac33235960fc0b06f2eb6df37f4f65a158f751334355da827433154e5"
+metafile = true
+
+[[files]]
 file = "mods/polytone.pw.toml"
 hash = "9d937a18c45d97e551c97677f5ed65c0a31837ba63e3767dbca7a498dadb9d58"
 metafile = true
